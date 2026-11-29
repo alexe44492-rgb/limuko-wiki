@@ -33,6 +33,15 @@ try {
       return images.filter((img) => !img.naturalWidth).map((img) => img.src);
     });
     assert.deepEqual(broken, [], url.href);
+    if (slug === 'economy') {
+      assert.equal(await page.locator('img[src$="shop-buy.webp"], img[src$="shop-sell.webp"]').count(), 2);
+      const beef = page.locator('tr').filter({ hasText: 'Сырая говядина x16' });
+      assert.deepEqual(await beef.locator('td:nth-child(2)').allTextContents(), ['Купить', 'Продать']);
+    }
+    if (slug === 'craft') {
+      assert.equal(await page.locator('img[src$="craft-menu.webp"]').count(), 1);
+      assert.equal(await page.locator('.wiki-data-table').count(), 10);
+    }
     if (['', 'start', 'spawn', 'faq'].includes(slug)) {
       assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
     }

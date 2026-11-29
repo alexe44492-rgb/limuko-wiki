@@ -2,8 +2,7 @@
   "economy": {
     "npcGearTier": "T1",
     "exchangeRate": 5,
-    "feeRange": [5, 2400],
-    "menuStatus": "обновляется"
+    "feeRange": [5, 2400]
   },
   "research": {
     "status": "обновляется",

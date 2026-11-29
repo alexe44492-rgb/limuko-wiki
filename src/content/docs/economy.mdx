@@ -15,7 +15,18 @@ import { economy } from '../../data/world.json';
 
 **Гемы** — основная игровая валюта. **Кристаллы** — отдельная валюта, которую можно обменять через `/exchange`: 1 кристалл = **{economy.exchangeRate} гемов**.
 
-NPC продают экипировку только **{economy.npcGearTier}**. У них также есть расходники и отдельные материалы. Некоторые NPC скупают ресурсы; **снаряжение продавай через аукцион**, а не NPC. Чтобы получить T2 и выше, <WikiLink to="craft">крафти</WikiLink>, проверяй лоты игроков или ищи редкую добычу подземелий.
+NPC продают только экипировку **{economy.npcGearTier}** и расходники. Они также скупают ресурсы; **снаряжение продавай через аукцион**, а не NPC. Чтобы получить T2 и выше, <WikiLink to="craft">крафти</WikiLink>, проверяй лоты игроков или ищи редкую добычу подземелий.
+
+## Как пользоваться лавкой
+
+1. Нажми ПКМ по торговцу, например мяснику, рыбаку или мастеру брони.
+2. Открой **«Купить»**, чтобы потратить гемы, или **«Продать»**, чтобы обменять предметы на гемы.
+3. Перед сделкой проверь размер партии и цену за неё. Например, у мясника 16 единиц сырой говядины стоят **96 гемов** при покупке; за такую же партию он платит **14 гемов**.
+
+<div class="wiki-research-shots">
+  <figure><img src={import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/shop-buy.webp'} width="900" height="594" alt="Меню мясника на вкладке «Купить»" loading="lazy" /><figcaption>Лавка мясника · покупка</figcaption></figure>
+  <figure><img src={import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/shop-sell.webp'} width="900" height="594" alt="Меню мясника на вкладке «Продать»" loading="lazy" /><figcaption>Лавка мясника · продажа</figcaption></figure>
+</div>
 
 ## Аукцион
 
@@ -27,12 +38,12 @@ NPC продают экипировку только **{economy.npcGearTier}**. 
 
 ## Предложения лавок
 
-<span class="wiki-badge">Цены текущих лавок · меню {economy.menuStatus}</span>
+Справочные цены из каталога. Перед сделкой сверяй цену и наличие в меню торговца.
 
 {Object.entries(Object.groupBy(offers, (offer) => offer.panel)).map(([panel, rows]) => <details>
   <summary>{{alchemist_shop:'Маг-алхимик',armor_master_shop:'Мастер брони',blacksmith_shop:'Кузнец',blade_master_shop:'Мастер клинков',bowyer_shop:'Мастер луков',butcher_shop:'Мясник',crossbow_master_shop:'Мастер арбалетов',farmer_shop:'Фермер',fisherman_shop:'Рыбак',medic_shop:'Медик',paladin_shop:'Целитель',shield_master_shop:'Мастер щитов',tinkerer_shop:'Алхимик'}[panel] ?? panel.replace(/_shop$/, '')}</summary>
   <div class="wiki-data-table"><table>
     <thead><tr><th>Предмет</th><th>Действие игрока</th><th>Кол-во</th><th>Цена</th></tr></thead>
-    <tbody>{rows.map((offer) => <tr><td><ItemIcon icon={offer.icon} />{offer.name}</td><td>{offer.action === 'buy' ? 'Купить' : 'Продать'}</td><td>{offer.count}</td><td>{offer.price} {offer.currency === 'gems' ? 'гемов' : 'кристаллов'}</td></tr>)}</tbody>
+    <tbody>{rows.map((offer) => <tr><td><ItemIcon icon={offer.icon} />{offer.name}</td><td>{offer.action.startsWith('buy') ? 'Купить' : 'Продать'}</td><td>{offer.count}</td><td>{offer.price} {offer.currency === 'gems' ? 'гемов' : 'кристаллов'}</td></tr>)}</tbody>
   </table></div>
 </details>)}
