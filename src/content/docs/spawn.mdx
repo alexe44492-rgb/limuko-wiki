@@ -5,25 +5,53 @@ description: Где найти Королеву, торговцев, масте�
 
 import PageIntro from '../../components/PageIntro.astro';
 import WikiLink from '../../components/WikiLink.astro';
-import world from '../../data/world.json';
+import spawn from '../../data/spawn.json';
 
 <PageIntro section="01 / НАЧАЛО ПУТИ" description="Спавн — место, где начинается путь: задания, лавки, ремесло и выход к фракциям." />
 
-## Ориентиры
+## От фонтана к Королеве
 
-<span class="wiki-badge">Карта спавна · {world.spawn.status}</span>
+После входа ты появишься у фонтана ({spawn.arrival.join(', ')}). Следуй указателю **«Начать»** или введи `/nav guide`. Нажми ПКМ по Королеве, чтобы открыть задания или заглянуть в **«Что нового в Lumiko»**. Вернуться из города или другого мира можно через `/spawn`, а `/nav` покажет доступные ориентиры.
 
-Введи `/spawn`, затем `/nav` и выбери нужную точку. Для первой встречи с Королевой используй `/nav guide`. Если только вошёл, начни с её меню, а не с портала в PvP.
+## Куда идти от площади
 
-<div class="wiki-data-table">
-  <table>
-    <thead><tr><th>Кого или что искать</th><th>Навигация</th><th>Зачем идти</th></tr></thead>
-    <tbody>{world.spawn.points.map(([name, id, purpose]) => <tr><td>{name}</td><td><code>{'/nav ' + id}</code></td><td>{purpose}</td></tr>)}</tbody>
-  </table>
+- **На север — Рынок**, где продают стартовое снаряжение T1 и расходники. Дальше на север — **Подземелья**. Возьми ключ к порталу Странника или проверь другой вход в `/dungeon`.
+- **На юго-восток — Ремесло.** Мастера стоят в двух рядах; станки также доступны через `/destiny stations`.
+- **На юго-запад — Фракции.** Здесь можно найти представителей всех четырёх сторон.
+
+:::caution[Портал в Чёрные земли]
+Он находится **к западу от места появления**. Здесь начинается PvP-зона: при смерти можно потерять вещи.
+:::
+
+## Как выглядят районы
+
+Снимки сделаны в игровом клиенте на локальной копии спавна.
+
+<div class="spawn-gallery">
+  {[
+    ['arrival', 'Место появления: фонтан и указатель «Начать»'],
+    ['market', 'Рынок и торговые лавки'],
+    ['craft', 'Квартал ремесленников'],
+    ['factions', 'Площадка фракций'],
+    ['queen', 'Меню Королевы: «Что нового в Lumiko»'],
+  ].map(([file, caption]) => {
+    const src = import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/spawn/' + file + '.webp';
+    return <figure><a href={src}><img src={src} alt={caption} loading="lazy" width="1200" height="900" /></a><figcaption>{caption}</figcaption></figure>;
+  })}
 </div>
 
-## Маршрут по городу
+## Где стоят NPC
 
-**Королева → ремесленная лавка или целитель → фракции и портал**, если собираешься в Чёрные земли. Набор лавок и их размещение уточняются; навигация полезнее старых координат. Крафт можно открыть и без поиска мастера: `/destiny stations`.
+У всех персонажей высота **Y = {spawn.npcY}**. Координаты в таблицах — **X и Z**. Выбери нужный район, чтобы посмотреть список.
 
-Дальше: <WikiLink to="start">маршрут первого часа</WikiLink> · <WikiLink to="economy">экономика и торговля</WikiLink>.
+{spawn.districts.map(({ name, npcs }) => <details open={name === 'Площадь'}>
+  <summary>{name} · {npcs.length}</summary>
+  <div class="wiki-data-table">
+    <table>
+      <thead><tr><th>Персонаж</th><th>X</th><th>Z</th><th>Что открывает</th></tr></thead>
+      <tbody>{npcs.map(([id, role, x, z, interaction]) => <tr id={id}><td>{role}</td><td>{x}</td><td>{z}</td><td>{interaction}</td></tr>)}</tbody>
+    </table>
+  </div>
+</details>)}
+
+Дальше: <WikiLink to="start">первые шаги</WikiLink> · <WikiLink to="economy">экономика и торговля</WikiLink>.

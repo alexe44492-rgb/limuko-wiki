@@ -4,7 +4,7 @@ import { chromium } from 'playwright-core';
 
 const base = new URL(process.env.WIKI_PREVIEW_URL ?? 'http://localhost:4321/limuko-wiki/');
 const routes = ['', 'start', 'spawn', 'gear', 'builds', 'mastery', 'research', 'craft', 'economy', 'party', 'clans', 'blacklands', 'dungeons', 'commands', 'faq', 'glossary'];
-const shots = { '': 'home', start: 'pervye-shagi', gear: 'snaryazhenie', blacklands: 'chyornye-zemli', dungeons: 'podzemelya' };
+const shots = { '': 'home', start: 'pervye-shagi', spawn: 'spawn', gear: 'snaryazhenie', blacklands: 'chyornye-zemli', dungeons: 'podzemelya' };
 await mkdir('shots', { recursive: true });
 const browser = await chromium.launch();
 try {
@@ -32,6 +32,22 @@ try {
       return images.filter((img) => !img.naturalWidth).map((img) => img.src);
     });
     assert.deepEqual(broken, [], url.href);
+    if (['', 'start', 'spawn', 'faq'].includes(slug)) {
+      assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
+    }
+    if (slug === '') {
+      assert.equal(await page.getByRole('link', { name: /Первые шаги/ }).getAttribute('href'), new URL('start/', base).pathname);
+      assert.equal(await page.locator('.wiki-grid .wiki-jump').count(), 6);
+    }
+    if (slug === 'spawn') {
+      assert.equal(await page.locator('.spawn-gallery img').count(), 5);
+      assert.equal(await page.locator('.wiki-data-table tbody tr').count(), 29);
+      const market = page.locator('.sl-markdown-content details').filter({ hasText: 'Рынок · 14' });
+      await market.locator('summary').click();
+      assert.equal(await market.locator('tbody tr').first().isVisible(), true);
+      await market.locator('summary').click();
+      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    }
     if (slug === 'gear') {
       const tier = page.locator('.sl-markdown-content details').filter({ has: page.locator('summary .tier[data-tier=T2]') });
       const summary = tier.locator('summary');

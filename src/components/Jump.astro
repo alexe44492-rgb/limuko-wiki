@@ -1,9 +1,8 @@
 ---
-const { to, title, label, number } = Astro.props;
+const { to, title, label } = Astro.props;
 const href = import.meta.env.BASE_URL.replace(/\/$/, '') + '/' + to + '/';
 ---
 <a class="wiki-jump not-content" href={href}>
-  <span class="jump-index">{number}</span>
   <span><strong>{title}</strong><span class="jump-label">{label}</span></span>
   <span class="jump-arrow" aria-hidden="true">↗</span>
 </a>
