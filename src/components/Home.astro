@@ -1,0 +1,36 @@
+---
+import Jump from './Jump.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<div class="wiki-home not-content">
+  <section class="wiki-hero" aria-labelledby="wiki-hero-title">
+    <img class="hero-land" src={base + '/art/realm.svg'} alt="" width="1440" height="650" fetchpriority="high" />
+    <div class="hero-copy">
+      <div class="hero-kicker"><span>✦</span> MINECRAFT RPG <span>·</span> ПУТЕВОДИТЕЛЬ</div>
+      <h1 id="wiki-hero-title">Вики <em>Limuko</em></h1>
+      <p>Построй остров, собери свой билд и отправься туда, где за добычу ещё нужно побороться.</p>
+      <div class="hero-actions">
+        <a class="hero-primary" href={base + '/start/'}>Начать приключение <span aria-hidden="true">→</span></a>
+        <a class="hero-secondary" href={base + '/gear/'}>Смотреть снаряжение</a>
+      </div>
+    </div>
+    <span class="hero-caption">✦ &nbsp; НА ГРАНИЦЕ ЧЁРНЫХ ЗЕМЕЛЬ</span>
+  </section>
+  <div class="home-guide">
+    <div class="home-guide-head">
+      <span class="hero-kicker">✦ &nbsp; ПУТЕВОДИТЕЛЬ ПО LIMUKO</span>
+      <h2>Куда отправимся?</h2>
+      <p>Выбери, что хочется сделать сейчас. Менять путь можно в любой момент.</p>
+    </div>
+    <div class="wiki-grid">
+      <Jump number="01" to="start" title="Первые шаги" label="Королева, остров и первый час в игре" />
+      <Jump number="02" to="gear" title="Снаряжение и тиры" label="Посохи, оружие, броня и щиты" />
+      <Jump number="03" to="craft" title="Крафт и станки" label="Рецепты, материалы и плата мастеру" />
+      <Jump number="04" to="blacklands" title="Чёрные земли" label="Фракции, базы и добыча с риском" />
+      <Jump number="05" to="dungeons" title="Подземелья" label="Ключи, боссы и награды" />
+      <Jump number="06" to="commands" title="Команды" label="Быстрый справочник игрока" />
+    </div>
+    <p class="home-footer">LIMUKO &nbsp; ✦ &nbsp; ВИКИ ИГРОКА</p>
+  </div>
+</div>

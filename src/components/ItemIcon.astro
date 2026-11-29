@@ -1,0 +1,5 @@
+---
+const { icon } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+{icon && <img class="item-icon" src={base + '/icons/' + icon + '.png'} alt="" width="30" height="30" loading="lazy" />}
