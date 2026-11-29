@@ -96,6 +96,9 @@ body:has(.wiki-home) .pagination-links { display: none; }
 .wiki-research-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
 .wiki-research-shots figure { margin: 0; }
 .wiki-research-shots figcaption { color: var(--sl-color-gray-3); font-size: .85rem; }
+.wiki-armor-tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .5rem; }
+.sl-markdown-content .wiki-armor-tiers figure { margin: 0; padding: .55rem; text-align: center; border: 1px solid var(--wiki-rule); border-radius: .45rem; }
+.wiki-armor-tiers img { margin: .35rem auto 0; image-rendering: pixelated; }
 .spawn-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
 .sl-markdown-content .spawn-gallery figure { margin: 0; }
 .spawn-gallery img { border-radius: .45rem; }

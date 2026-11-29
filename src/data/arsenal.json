@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "frostbite_set:frostbiteboots",
-      "name": "Ботинки Ледяного",
+      "name": "Латные сапоги «Рунный» I",
       "tier": "T1",
       "category": "armor",
       "role": "none",
@@ -11,7 +11,7 @@
       "recipe_key": "frostbite_boots_t1",
       "icon": null,
       "abilities": [
-        "Сет: тяжёлая Frostbite",
+        "Сет: «Рунный» I",
         "Пассив 2+: −6% входящего урона"
       ],
       "stats": "Броня 2; прочность брони 0",
@@ -19,7 +19,7 @@
     },
     {
       "id": "frostbite_set:frostbitechestplate",
-      "name": "Нагрудник Ледяного",
+      "name": "Латный нагрудник «Рунный» I",
       "tier": "T1",
       "category": "armor",
       "role": "none",
@@ -28,7 +28,7 @@
       "recipe_key": "frostbite_chestplate_t1",
       "icon": null,
       "abilities": [
-        "Сет: тяжёлая Frostbite",
+        "Сет: «Рунный» I",
         "Пассив 2+: −6% входящего урона"
       ],
       "stats": "Броня 6; прочность брони 0",
@@ -36,7 +36,7 @@
     },
     {
       "id": "frostbite_set:frostbiteleggings",
-      "name": "Поножи Ледяного",
+      "name": "Латные поножи «Рунный» I",
       "tier": "T1",
       "category": "armor",
       "role": "none",
@@ -45,7 +45,7 @@
       "recipe_key": "frostbite_leggings_t1",
       "icon": null,
       "abilities": [
-        "Сет: тяжёлая Frostbite",
+        "Сет: «Рунный» I",
         "Пассив 2+: −6% входящего урона"
       ],
       "stats": "Броня 5; прочность брони 0",
@@ -53,7 +53,7 @@
     },
     {
       "id": "frostbite_set:frostbitehelmet",
-      "name": "Шлем Ледяного",
+      "name": "Латный шлем «Рунный» I",
       "tier": "T1",
       "category": "armor",
       "role": "none",
@@ -62,7 +62,7 @@
       "recipe_key": "frostbite_helmet_t1",
       "icon": "frostbitehelmet",
       "abilities": [
-        "Сет: тяжёлая Frostbite",
+        "Сет: «Рунный» I",
         "Пассив 2+: −6% входящего урона"
       ],
       "stats": "Броня 2; прочность брони 0",
@@ -232,7 +232,7 @@
     },
     {
       "id": "elitecreatures:runic_animated-boots",
-      "name": "Ботинки Рунного",
+      "name": "Латные сапоги «Рунный» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -249,7 +249,7 @@
     },
     {
       "id": "elitecreatures:sakura_boots",
-      "name": "Ботинки Сакуры",
+      "name": "Кожаные сапоги «Винланд» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -266,7 +266,7 @@
     },
     {
       "id": "elitecreatures:runic_animated-chestplate",
-      "name": "Нагрудник Рунного",
+      "name": "Латный нагрудник «Рунный» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -283,7 +283,7 @@
     },
     {
       "id": "elitecreatures:sakura_chestplate",
-      "name": "Нагрудник Сакуры",
+      "name": "Кожаный доспех «Винланд» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -300,7 +300,7 @@
     },
     {
       "id": "elitecreatures:runic_animated-leggings",
-      "name": "Поножи Рунного",
+      "name": "Латные поножи «Рунный» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -317,7 +317,7 @@
     },
     {
       "id": "elitecreatures:sakura_leggings",
-      "name": "Поножи Сакуры",
+      "name": "Кожаные поножи «Винланд» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -334,7 +334,7 @@
     },
     {
       "id": "elitecreatures:runic_animated-helmet",
-      "name": "Шлем Рунного",
+      "name": "Латный шлем «Рунный» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -351,7 +351,7 @@
     },
     {
       "id": "elitecreatures:sakura_helmet",
-      "name": "Шлем Сакуры",
+      "name": "Кожаный шлем «Винланд» II",
       "tier": "T2",
       "category": "armor",
       "role": "none",
@@ -567,7 +567,7 @@
     },
     {
       "id": "lumiko_tier2_staves:fire_staff_t2",
-      "name": "Посох Пепельного Пламени II II",
+      "name": "Посох Пепельного Пламени II",
       "tier": "T2",
       "category": "staffs",
       "role": "Урон",
@@ -605,7 +605,7 @@
     },
     {
       "id": "lumiko_tier2_staves:water_staff_t2",
-      "name": "Посох Прилива II II",
+      "name": "Посох Прилива II",
       "tier": "T2",
       "category": "staffs",
       "role": "Хил",
@@ -643,7 +643,7 @@
     },
     {
       "id": "lumiko_tier2_staves:storm_staff_t2",
-      "name": "Посох Штормового Света II II",
+      "name": "Посох Штормового Света II",
       "tier": "T2",
       "category": "staffs",
       "role": "Контроль",
@@ -662,7 +662,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-boots",
-      "name": "Ботинки Небесного",
+      "name": "Латные сапоги «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -679,7 +679,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_boots",
-      "name": "Ботинки Римского",
+      "name": "Латные сапоги «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -696,7 +696,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusboots",
-      "name": "Ботинки Тайского лотоса",
+      "name": "Матерчатые сапоги «Золотой лотос» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -713,7 +713,7 @@
     },
     {
       "id": "futuristic:futuristicboots",
-      "name": "Ботинки Футуристик",
+      "name": "Кожаные сапоги «Винланд» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -730,7 +730,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-chestplate",
-      "name": "Нагрудник Небесного",
+      "name": "Латный нагрудник «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -747,7 +747,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_chestplate",
-      "name": "Нагрудник Римского",
+      "name": "Латный нагрудник «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -764,7 +764,7 @@
     },
     {
       "id": "thai_lotus:thai_lotuschestplate",
-      "name": "Нагрудник Тайского лотоса",
+      "name": "Одеяние «Золотой лотос» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -781,7 +781,7 @@
     },
     {
       "id": "futuristic:futuristicchestplate",
-      "name": "Нагрудник Футуристик",
+      "name": "Кожаный доспех «Винланд» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -798,7 +798,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-leggings",
-      "name": "Поножи Небесного",
+      "name": "Латные поножи «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -815,7 +815,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_leggings",
-      "name": "Поножи Римского",
+      "name": "Латные поножи «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -832,7 +832,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusleggings",
-      "name": "Поножи Тайского лотоса",
+      "name": "Тканевые штаны «Золотой лотос» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -849,7 +849,7 @@
     },
     {
       "id": "futuristic:futuristicleggings",
-      "name": "Поножи Футуристик",
+      "name": "Кожаные поножи «Винланд» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -866,7 +866,7 @@
     },
     {
       "id": "futuristic:futuristic_combat_helmet_t3",
-      "name": "Футуристический шлем III",
+      "name": "Кожаный шлем «Винланд» III",
       "tier": "T3",
       "category": "armor",
       "role": null,
@@ -878,7 +878,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-helmet",
-      "name": "Шлем Небесного",
+      "name": "Латный шлем «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -895,7 +895,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_helmet1",
-      "name": "Шлем Римского",
+      "name": "Латный шлем «Легионер» III",
       "tier": "T3",
       "category": "armor",
       "role": "none",
@@ -912,7 +912,7 @@
     },
     {
       "id": "thai_lotus:thai_combat_helmet_t3",
-      "name": "Шлем тайского лотоса III",
+      "name": "Головной убор «Золотой лотос» III",
       "tier": "T3",
       "category": "armor",
       "role": null,
@@ -1179,7 +1179,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-boots_t4",
-      "name": "Закалённый: Ботинки Небесного IV",
+      "name": "Латные сапоги «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_boots_t4",
-      "name": "Закалённый: Ботинки Римского IV",
+      "name": "Латные сапоги «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1203,7 +1203,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusboots_t4",
-      "name": "Закалённый: Ботинки Тайского лотоса IV",
+      "name": "Матерчатые сапоги «Золотой лотос» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1215,7 +1215,7 @@
     },
     {
       "id": "futuristic:futuristicboots_t4",
-      "name": "Закалённый: Ботинки Футуристик IV",
+      "name": "Кожаные сапоги «Винланд» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-chestplate_t4",
-      "name": "Закалённый: Нагрудник Небесного IV",
+      "name": "Латный нагрудник «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1239,7 +1239,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_chestplate_t4",
-      "name": "Закалённый: Нагрудник Римского IV",
+      "name": "Латный нагрудник «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1251,7 +1251,7 @@
     },
     {
       "id": "thai_lotus:thai_lotuschestplate_t4",
-      "name": "Закалённый: Нагрудник Тайского лотоса IV",
+      "name": "Одеяние «Золотой лотос» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1263,7 +1263,7 @@
     },
     {
       "id": "futuristic:futuristicchestplate_t4",
-      "name": "Закалённый: Нагрудник Футуристик IV",
+      "name": "Кожаный доспех «Винланд» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1275,7 +1275,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-leggings_t4",
-      "name": "Закалённый: Поножи Небесного IV",
+      "name": "Латные поножи «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1287,7 +1287,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_leggings_t4",
-      "name": "Закалённый: Поножи Римского IV",
+      "name": "Латные поножи «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1299,7 +1299,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusleggings_t4",
-      "name": "Закалённый: Поножи Тайского лотоса IV",
+      "name": "Тканевые штаны «Золотой лотос» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1311,7 +1311,7 @@
     },
     {
       "id": "futuristic:futuristicleggings_t4",
-      "name": "Закалённый: Поножи Футуристик IV",
+      "name": "Кожаные поножи «Винланд» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1323,7 +1323,7 @@
     },
     {
       "id": "futuristic:futuristic_combat_helmet_t4",
-      "name": "Закалённый: Футуристический шлем IV",
+      "name": "Кожаный шлем «Винланд» IV",
       "tier": "T4",
       "category": "armor",
       "role": null,
@@ -1335,7 +1335,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-helmet_t4",
-      "name": "Закалённый: Шлем Небесного IV",
+      "name": "Латный шлем «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1347,7 +1347,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_helmet1_t4",
-      "name": "Закалённый: Шлем Римского IV",
+      "name": "Латный шлем «Легионер» IV",
       "tier": "T4",
       "category": "armor",
       "role": "none",
@@ -1359,7 +1359,7 @@
     },
     {
       "id": "thai_lotus:thai_combat_helmet_t4",
-      "name": "Закалённый: Шлем тайского лотоса IV",
+      "name": "Головной убор «Золотой лотос» IV",
       "tier": "T4",
       "category": "armor",
       "role": null,
@@ -1481,7 +1481,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-boots_t5",
-      "name": "Изначальный: Ботинки Небесного V",
+      "name": "Латные сапоги «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1493,7 +1493,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_boots_t5",
-      "name": "Изначальный: Ботинки Римского V",
+      "name": "Латные сапоги «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusboots_t5",
-      "name": "Изначальный: Ботинки Тайского лотоса V",
+      "name": "Матерчатые сапоги «Золотой лотос» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1517,7 +1517,7 @@
     },
     {
       "id": "futuristic:futuristicboots_t5",
-      "name": "Изначальный: Ботинки Футуристик V",
+      "name": "Кожаные сапоги «Винланд» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1529,7 +1529,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-chestplate_t5",
-      "name": "Изначальный: Нагрудник Небесного V",
+      "name": "Латный нагрудник «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1541,7 +1541,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_chestplate_t5",
-      "name": "Изначальный: Нагрудник Римского V",
+      "name": "Латный нагрудник «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1553,7 +1553,7 @@
     },
     {
       "id": "thai_lotus:thai_lotuschestplate_t5",
-      "name": "Изначальный: Нагрудник Тайского лотоса V",
+      "name": "Одеяние «Золотой лотос» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1565,7 +1565,7 @@
     },
     {
       "id": "futuristic:futuristicchestplate_t5",
-      "name": "Изначальный: Нагрудник Футуристик V",
+      "name": "Кожаный доспех «Винланд» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1577,7 +1577,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-leggings_t5",
-      "name": "Изначальный: Поножи Небесного V",
+      "name": "Латные поножи «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1589,7 +1589,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_leggings_t5",
-      "name": "Изначальный: Поножи Римского V",
+      "name": "Латные поножи «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1601,7 +1601,7 @@
     },
     {
       "id": "thai_lotus:thai_lotusleggings_t5",
-      "name": "Изначальный: Поножи Тайского лотоса V",
+      "name": "Тканевые штаны «Золотой лотос» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1613,7 +1613,7 @@
     },
     {
       "id": "futuristic:futuristicleggings_t5",
-      "name": "Изначальный: Поножи Футуристик V",
+      "name": "Кожаные поножи «Винланд» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1625,7 +1625,7 @@
     },
     {
       "id": "futuristic:futuristic_combat_helmet_t5",
-      "name": "Изначальный: Футуристический шлем V",
+      "name": "Кожаный шлем «Винланд» V",
       "tier": "T5",
       "category": "armor",
       "role": null,
@@ -1637,7 +1637,7 @@
     },
     {
       "id": "elitecreatures:heavenly_emperor_animated-helmet_t5",
-      "name": "Изначальный: Шлем Небесного V",
+      "name": "Латный шлем «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1649,7 +1649,7 @@
     },
     {
       "id": "elitecreatures:fantasy_roman_warrior_helmet1_t5",
-      "name": "Изначальный: Шлем Римского V",
+      "name": "Латный шлем «Небесный» V",
       "tier": "T5",
       "category": "armor",
       "role": "none",
@@ -1661,7 +1661,7 @@
     },
     {
       "id": "thai_lotus:thai_combat_helmet_t5",
-      "name": "Изначальный: Шлем тайского лотоса V",
+      "name": "Головной убор «Золотой лотос» V",
       "tier": "T5",
       "category": "armor",
       "role": null,
@@ -1783,7 +1783,7 @@
     },
     {
       "id": "elitecreatures:sakura_light_boots_t1",
-      "name": "Ботинки сакуры I",
+      "name": "Кожаные сапоги «Винланд» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1795,7 +1795,7 @@
     },
     {
       "id": "elitecreatures:sakura_light_chest_t1",
-      "name": "Нагрудник сакуры I",
+      "name": "Кожаный доспех «Винланд» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1807,7 +1807,7 @@
     },
     {
       "id": "elitecreatures:sakura_light_helmet_t1",
-      "name": "Шлем сакуры I",
+      "name": "Кожаный шлем «Винланд» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1819,7 +1819,7 @@
     },
     {
       "id": "elitecreatures:sakura_light_leggings_t1",
-      "name": "Поножи сакуры I",
+      "name": "Кожаные поножи «Винланд» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1831,7 +1831,7 @@
     },
     {
       "id": "thai_lotus:thai_light_boots_t1",
-      "name": "Ботинки тайского лотоса I",
+      "name": "Матерчатые сапоги «Золотой лотос» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1843,7 +1843,7 @@
     },
     {
       "id": "thai_lotus:thai_light_chest_t1",
-      "name": "Нагрудник тайского лотоса I",
+      "name": "Одеяние «Золотой лотос» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1855,7 +1855,7 @@
     },
     {
       "id": "thai_lotus:thai_light_helmet_t1",
-      "name": "Шлем тайского лотоса I",
+      "name": "Головной убор «Золотой лотос» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1867,7 +1867,7 @@
     },
     {
       "id": "thai_lotus:thai_light_leggings_t1",
-      "name": "Поножи тайского лотоса I",
+      "name": "Тканевые штаны «Золотой лотос» I",
       "tier": "T1",
       "category": "armor",
       "role": null,
@@ -1879,7 +1879,7 @@
     },
     {
       "id": "thai_lotus:thai_light_boots_t2",
-      "name": "Ботинки тайского лотоса II",
+      "name": "Матерчатые сапоги «Золотой лотос» II",
       "tier": "T2",
       "category": "armor",
       "role": null,
@@ -1891,7 +1891,7 @@
     },
     {
       "id": "thai_lotus:thai_light_chest_t2",
-      "name": "Нагрудник тайского лотоса II",
+      "name": "Одеяние «Золотой лотос» II",
       "tier": "T2",
       "category": "armor",
       "role": null,
@@ -1903,7 +1903,7 @@
     },
     {
       "id": "thai_lotus:thai_light_helmet_t2",
-      "name": "Шлем тайского лотоса II",
+      "name": "Головной убор «Золотой лотос» II",
       "tier": "T2",
       "category": "armor",
       "role": null,
@@ -1915,7 +1915,7 @@
     },
     {
       "id": "thai_lotus:thai_light_leggings_t2",
-      "name": "Поножи тайского лотоса II",
+      "name": "Тканевые штаны «Золотой лотос» II",
       "tier": "T2",
       "category": "armor",
       "role": null,
@@ -2194,7 +2194,7 @@
       },
       "why": [
         "Щит даёт роль танка",
-        "Frostbite замедляет атакующих"
+        "Комплект «Рунный» I замедляет атакующих"
       ],
       "mastery": [
         "Клинки T1",

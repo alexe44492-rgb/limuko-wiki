@@ -7,9 +7,23 @@ import PageIntro from '../../components/PageIntro.astro';
 import WikiLink from '../../components/WikiLink.astro';
 import arsenal from '../../data/arsenal.json';
 import craft from '../../data/craft.json';
+import ingredientLabels from '../../data/craft-ingredients.json';
 
 export const fees = craft.recipes.map(({ fee }) => fee);
-export const itemNames = new Map(arsenal.items.map(({ id, name }) => [id, name]));
+export const itemNames = new Map([
+  ...Object.entries(ingredientLabels),
+  ...arsenal.items.map(({ id, name }) => [id, name]),
+]);
+export const craftedKinds = {
+  armor: 'части брони',
+  bows: 'луки',
+  crossbows: 'арбалеты',
+  shields: 'щиты',
+};
+export const requirementLabel = (key, count) => {
+  const stat = /^(armor|bows|crossbows|shields)_t([1-5])_crafted$/.exec(key);
+  return stat ? `Изготовить: ${craftedKinds[stat[1]]} T${stat[2]} — ${count} шт.` : `${key} T${count}`;
+};
 
 <PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Найди станок, открой рецепт в ветке изучений и принеси мастеру ингредиенты и гемы." />
 
@@ -38,7 +52,7 @@ export const itemNames = new Map(arsenal.items.map(({ id, name }) => [id, name])
     {craft.recipes.filter((r) => r.station === id && (r.section ?? '') === section).map((r) => <tr>
       <td><strong>{r.name}</strong> ×{r.amount}</td>
       <td>{r.ingredients.map(([ingredient, amount]) => (itemNames.get(ingredient) ?? ingredient) + ' ×' + amount).join(', ')}</td>
-      <td>{r.requires ? (Object.entries(r.requires).map(([branch, level]) => branch + ' T' + level).join(', ') || '—') : 'В меню'}</td>
+      <td>{r.requires ? (Object.entries(r.requires).map(([key, count]) => requirementLabel(key, count)).join(', ') || '—') : 'В меню'}</td>
       <td>{r.fee}</td>
     </tr>)}</tbody>)}
   </table></div>

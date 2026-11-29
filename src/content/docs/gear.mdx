@@ -18,7 +18,16 @@ import { gear } from '../../data/world.json';
 
 **T1** — стартовые вещи из лавок или крафта. У каждого вида кастомного оружия, щитов и брони есть линии **T2–T5**: экипировку следующих тиров можно изготовить у <WikiLink to="craft">мастеров</WikiLink>. Для неё нужно соответствующее <WikiLink to="mastery">владение</WikiLink>.
 
-Предметы T4 и T5 отличаются от предыдущих тиров характеристиками, цветом названия и строкой описания; геометрия и текстуры моделей не меняются.
+## Внешний вид брони T1–T5
+
+Так выглядят иконки нагрудников, поножей и сапог в новом ресурс-паке. Картинки показывают предметы в инвентаре, а не броню на персонаже.
+
+<div class="wiki-armor-tiers">
+  {gear.tiers.map((tier) => <figure>
+    <figcaption><Tier tier={tier} /></figcaption>
+    <img src={import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/armor-' + tier.toLowerCase() + '.webp'} width="132" height="132" alt={'Иконки брони ' + tier} loading="lazy" />
+  </figure>)}
+</div>
 
 ## Управление и способности
 
@@ -41,7 +50,7 @@ import { gear } from '../../data/world.json';
 
 ### Сетовые бонусы
 
-Пассив включается от **двух частей одного комплекта**. При комбинации 2+2 действует только один сетовый бонус. Например, ледяной комплект замедляет атакующих. Направление роли всё равно задают предметы в руках, а не название комплекта.
+Пассив включается от **двух частей одного комплекта**. При комбинации 2+2 действует только один сетовый бонус. Например, комплект «Рунный» I замедляет атакующих. Направление роли всё равно задают предметы в руках, а не название комплекта.
 
 ## Каталог снаряжения
 
@@ -55,7 +64,7 @@ import { gear } from '../../data/world.json';
       <div class="wiki-data-table"><table>
         <thead><tr><th>Предмет</th><th>Базовые характеристики и эффекты</th></tr></thead>
         <tbody>{items.map((item) => <tr>
-          <td><ItemIcon icon={item.icon} /><strong>{item.name}</strong>{item.armor_set && <><br /><small>{item.armor_set}</small></>}</td>
+          <td><ItemIcon icon={item.icon} /><strong>{item.name}</strong></td>
           <td><strong>{item.stats}</strong>{item.role && item.role !== 'none' && item.role !== '—' && <div>{item.role}</div>}{item.abilities.length > 0 && <ul>{item.abilities.map((ability) => <li>{ability.replace(/^▸\s*/, '')}</li>)}</ul>}</td>
         </tr>)}</tbody>
       </table></div>

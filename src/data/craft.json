@@ -534,7 +534,7 @@
     },
     {
       "id": "frostbite_boots_t1",
-      "name": "Ботинки Ледяного",
+      "name": "Латные сапоги «Рунный» I",
       "fee": 200,
       "station": "armor",
       "ingredients": [
@@ -564,7 +564,7 @@
     },
     {
       "id": "frostbite_chestplate_t1",
-      "name": "Нагрудник Ледяного",
+      "name": "Латный нагрудник «Рунный» I",
       "fee": 300,
       "station": "armor",
       "ingredients": [
@@ -594,7 +594,7 @@
     },
     {
       "id": "frostbite_leggings_t1",
-      "name": "Поножи Ледяного",
+      "name": "Латные поножи «Рунный» I",
       "fee": 250,
       "station": "armor",
       "ingredients": [
@@ -624,7 +624,7 @@
     },
     {
       "id": "frostbite_helmet_t1",
-      "name": "Шлем Ледяного",
+      "name": "Латный шлем «Рунный» I",
       "fee": 200,
       "station": "armor",
       "ingredients": [
@@ -915,7 +915,7 @@
     },
     {
       "id": "runic_boots_t2",
-      "name": "Ботинки Рунного",
+      "name": "Латные сапоги «Рунный» II",
       "fee": 600,
       "station": "armor",
       "ingredients": [
@@ -949,7 +949,7 @@
     },
     {
       "id": "sakura_boots_t2",
-      "name": "Ботинки Сакуры",
+      "name": "Кожаные сапоги «Винланд» II",
       "fee": 600,
       "station": "armor",
       "ingredients": [
@@ -983,7 +983,7 @@
     },
     {
       "id": "runic_chestplate_t2",
-      "name": "Нагрудник Рунного",
+      "name": "Латный нагрудник «Рунный» II",
       "fee": 900,
       "station": "armor",
       "ingredients": [
@@ -1017,7 +1017,7 @@
     },
     {
       "id": "sakura_chestplate_t2",
-      "name": "Нагрудник Сакуры",
+      "name": "Кожаный доспех «Винланд» II",
       "fee": 900,
       "station": "armor",
       "ingredients": [
@@ -1051,7 +1051,7 @@
     },
     {
       "id": "runic_leggings_t2",
-      "name": "Поножи Рунного",
+      "name": "Латные поножи «Рунный» II",
       "fee": 750,
       "station": "armor",
       "ingredients": [
@@ -1085,7 +1085,7 @@
     },
     {
       "id": "sakura_leggings_t2",
-      "name": "Поножи Сакуры",
+      "name": "Кожаные поножи «Винланд» II",
       "fee": 750,
       "station": "armor",
       "ingredients": [
@@ -1119,7 +1119,7 @@
     },
     {
       "id": "runic_helmet_t2",
-      "name": "Шлем Рунного",
+      "name": "Латный шлем «Рунный» II",
       "fee": 600,
       "station": "armor",
       "ingredients": [
@@ -1153,7 +1153,7 @@
     },
     {
       "id": "sakura_helmet_t2",
-      "name": "Шлем Сакуры",
+      "name": "Кожаный шлем «Винланд» II",
       "fee": 600,
       "station": "armor",
       "ingredients": [
@@ -1649,7 +1649,7 @@
     },
     {
       "id": "heavenly_boots_t3",
-      "name": "Ботинки Небесного",
+      "name": "Латные сапоги «Легионер» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -1683,7 +1683,7 @@
     },
     {
       "id": "roman_boots_t3",
-      "name": "Ботинки Римского",
+      "name": "Латные сапоги «Легионер» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -1717,7 +1717,7 @@
     },
     {
       "id": "thai_lotus_boots_t3",
-      "name": "Ботинки Тайского лотоса",
+      "name": "Матерчатые сапоги «Золотой лотос» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -1751,7 +1751,7 @@
     },
     {
       "id": "futuristic_boots_t3",
-      "name": "Ботинки Футуристик",
+      "name": "Кожаные сапоги «Винланд» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -1785,7 +1785,7 @@
     },
     {
       "id": "heavenly_chestplate_t3",
-      "name": "Нагрудник Небесного",
+      "name": "Латный нагрудник «Легионер» III",
       "fee": 2400,
       "station": "armor",
       "ingredients": [
@@ -1819,7 +1819,7 @@
     },
     {
       "id": "roman_chestplate_t3",
-      "name": "Нагрудник Римского",
+      "name": "Латный нагрудник «Легионер» III",
       "fee": 2400,
       "station": "armor",
       "ingredients": [
@@ -1853,7 +1853,7 @@
     },
     {
       "id": "thai_lotus_chestplate_t3",
-      "name": "Нагрудник Тайского лотоса",
+      "name": "Одеяние «Золотой лотос» III",
       "fee": 2400,
       "station": "armor",
       "ingredients": [
@@ -1887,7 +1887,7 @@
     },
     {
       "id": "futuristic_chestplate_t3",
-      "name": "Нагрудник Футуристик",
+      "name": "Кожаный доспех «Винланд» III",
       "fee": 2400,
       "station": "armor",
       "ingredients": [
@@ -1921,7 +1921,7 @@
     },
     {
       "id": "heavenly_leggings_t3",
-      "name": "Поножи Небесного",
+      "name": "Латные поножи «Легионер» III",
       "fee": 2000,
       "station": "armor",
       "ingredients": [
@@ -1955,7 +1955,7 @@
     },
     {
       "id": "roman_leggings_t3",
-      "name": "Поножи Римского",
+      "name": "Латные поножи «Легионер» III",
       "fee": 2000,
       "station": "armor",
       "ingredients": [
@@ -1989,7 +1989,7 @@
     },
     {
       "id": "thai_lotus_leggings_t3",
-      "name": "Поножи Тайского лотоса",
+      "name": "Тканевые штаны «Золотой лотос» III",
       "fee": 2000,
       "station": "armor",
       "ingredients": [
@@ -2023,7 +2023,7 @@
     },
     {
       "id": "futuristic_leggings_t3",
-      "name": "Поножи Футуристик",
+      "name": "Кожаные поножи «Винланд» III",
       "fee": 2000,
       "station": "armor",
       "ingredients": [
@@ -2057,7 +2057,7 @@
     },
     {
       "id": "futuristic_combat_helmet_t3",
-      "name": "Футуристический шлем III",
+      "name": "Кожаный шлем «Винланд» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -2079,7 +2079,7 @@
     },
     {
       "id": "heavenly_helmet_t3",
-      "name": "Шлем Небесного",
+      "name": "Латный шлем «Легионер» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -2113,7 +2113,7 @@
     },
     {
       "id": "roman_helmet_t3",
-      "name": "Шлем Римского",
+      "name": "Латный шлем «Легионер» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -2147,7 +2147,7 @@
     },
     {
       "id": "thai_combat_helmet_t3",
-      "name": "Шлем тайского лотоса III",
+      "name": "Головной убор «Золотой лотос» III",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
@@ -2688,7 +2688,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-boots_t4",
-      "name": "Закалённый: Ботинки Небесного IV",
+      "name": "Латные сапоги «Легионер» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -2715,7 +2715,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_boots_t4",
-      "name": "Закалённый: Ботинки Римского IV",
+      "name": "Латные сапоги «Легионер» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -2742,7 +2742,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotusboots_t4",
-      "name": "Закалённый: Ботинки Тайского лотоса IV",
+      "name": "Матерчатые сапоги «Золотой лотос» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -2769,7 +2769,7 @@
     },
     {
       "id": "gear_futuristic_futuristicboots_t4",
-      "name": "Закалённый: Ботинки Футуристик IV",
+      "name": "Кожаные сапоги «Винланд» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -2796,7 +2796,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t4",
-      "name": "Закалённый: Нагрудник Небесного IV",
+      "name": "Латный нагрудник «Легионер» IV",
       "fee": 3600,
       "station": "armor",
       "section": "armor_t4",
@@ -2823,7 +2823,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t4",
-      "name": "Закалённый: Нагрудник Римского IV",
+      "name": "Латный нагрудник «Легионер» IV",
       "fee": 3600,
       "station": "armor",
       "section": "armor_t4",
@@ -2850,7 +2850,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotuschestplate_t4",
-      "name": "Закалённый: Нагрудник Тайского лотоса IV",
+      "name": "Одеяние «Золотой лотос» IV",
       "fee": 3600,
       "station": "armor",
       "section": "armor_t4",
@@ -2877,7 +2877,7 @@
     },
     {
       "id": "gear_futuristic_futuristicchestplate_t4",
-      "name": "Закалённый: Нагрудник Футуристик IV",
+      "name": "Кожаный доспех «Винланд» IV",
       "fee": 3600,
       "station": "armor",
       "section": "armor_t4",
@@ -2904,7 +2904,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-leggings_t4",
-      "name": "Закалённый: Поножи Небесного IV",
+      "name": "Латные поножи «Легионер» IV",
       "fee": 3000,
       "station": "armor",
       "section": "armor_t4",
@@ -2931,7 +2931,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_leggings_t4",
-      "name": "Закалённый: Поножи Римского IV",
+      "name": "Латные поножи «Легионер» IV",
       "fee": 3000,
       "station": "armor",
       "section": "armor_t4",
@@ -2958,7 +2958,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotusleggings_t4",
-      "name": "Закалённый: Поножи Тайского лотоса IV",
+      "name": "Тканевые штаны «Золотой лотос» IV",
       "fee": 3000,
       "station": "armor",
       "section": "armor_t4",
@@ -2985,7 +2985,7 @@
     },
     {
       "id": "gear_futuristic_futuristicleggings_t4",
-      "name": "Закалённый: Поножи Футуристик IV",
+      "name": "Кожаные поножи «Винланд» IV",
       "fee": 3000,
       "station": "armor",
       "section": "armor_t4",
@@ -3012,7 +3012,7 @@
     },
     {
       "id": "gear_futuristic_futuristic_combat_helmet_t4",
-      "name": "Закалённый: Футуристический шлем IV",
+      "name": "Кожаный шлем «Винланд» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -3039,7 +3039,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-helmet_t4",
-      "name": "Закалённый: Шлем Небесного IV",
+      "name": "Латный шлем «Легионер» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -3066,7 +3066,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t4",
-      "name": "Закалённый: Шлем Римского IV",
+      "name": "Латный шлем «Легионер» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -3093,7 +3093,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_combat_helmet_t4",
-      "name": "Закалённый: Шлем тайского лотоса IV",
+      "name": "Головной убор «Золотой лотос» IV",
       "fee": 2400,
       "station": "armor",
       "section": "armor_t4",
@@ -3380,7 +3380,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-boots_t5",
-      "name": "Изначальный: Ботинки Небесного V",
+      "name": "Латные сапоги «Небесный» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3407,7 +3407,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_boots_t5",
-      "name": "Изначальный: Ботинки Римского V",
+      "name": "Латные сапоги «Небесный» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3434,7 +3434,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotusboots_t5",
-      "name": "Изначальный: Ботинки Тайского лотоса V",
+      "name": "Матерчатые сапоги «Золотой лотос» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3461,7 +3461,7 @@
     },
     {
       "id": "gear_futuristic_futuristicboots_t5",
-      "name": "Изначальный: Ботинки Футуристик V",
+      "name": "Кожаные сапоги «Винланд» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3488,7 +3488,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t5",
-      "name": "Изначальный: Нагрудник Небесного V",
+      "name": "Латный нагрудник «Небесный» V",
       "fee": 5200,
       "station": "armor",
       "section": "armor_t5",
@@ -3515,7 +3515,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t5",
-      "name": "Изначальный: Нагрудник Римского V",
+      "name": "Латный нагрудник «Небесный» V",
       "fee": 5200,
       "station": "armor",
       "section": "armor_t5",
@@ -3542,7 +3542,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotuschestplate_t5",
-      "name": "Изначальный: Нагрудник Тайского лотоса V",
+      "name": "Одеяние «Золотой лотос» V",
       "fee": 5200,
       "station": "armor",
       "section": "armor_t5",
@@ -3569,7 +3569,7 @@
     },
     {
       "id": "gear_futuristic_futuristicchestplate_t5",
-      "name": "Изначальный: Нагрудник Футуристик V",
+      "name": "Кожаный доспех «Винланд» V",
       "fee": 5200,
       "station": "armor",
       "section": "armor_t5",
@@ -3596,7 +3596,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-leggings_t5",
-      "name": "Изначальный: Поножи Небесного V",
+      "name": "Латные поножи «Небесный» V",
       "fee": 4300,
       "station": "armor",
       "section": "armor_t5",
@@ -3623,7 +3623,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_leggings_t5",
-      "name": "Изначальный: Поножи Римского V",
+      "name": "Латные поножи «Небесный» V",
       "fee": 4300,
       "station": "armor",
       "section": "armor_t5",
@@ -3650,7 +3650,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_lotusleggings_t5",
-      "name": "Изначальный: Поножи Тайского лотоса V",
+      "name": "Тканевые штаны «Золотой лотос» V",
       "fee": 4300,
       "station": "armor",
       "section": "armor_t5",
@@ -3677,7 +3677,7 @@
     },
     {
       "id": "gear_futuristic_futuristicleggings_t5",
-      "name": "Изначальный: Поножи Футуристик V",
+      "name": "Кожаные поножи «Винланд» V",
       "fee": 4300,
       "station": "armor",
       "section": "armor_t5",
@@ -3704,7 +3704,7 @@
     },
     {
       "id": "gear_futuristic_futuristic_combat_helmet_t5",
-      "name": "Изначальный: Футуристический шлем V",
+      "name": "Кожаный шлем «Винланд» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3731,7 +3731,7 @@
     },
     {
       "id": "gear_elitecreatures_heavenly_emperor_animated-helmet_t5",
-      "name": "Изначальный: Шлем Небесного V",
+      "name": "Латный шлем «Небесный» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3758,7 +3758,7 @@
     },
     {
       "id": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t5",
-      "name": "Изначальный: Шлем Римского V",
+      "name": "Латный шлем «Небесный» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -3785,7 +3785,7 @@
     },
     {
       "id": "gear_thai_lotus_thai_combat_helmet_t5",
-      "name": "Изначальный: Шлем тайского лотоса V",
+      "name": "Головной убор «Золотой лотос» V",
       "fee": 3500,
       "station": "armor",
       "section": "armor_t5",
@@ -4072,7 +4072,7 @@
     },
     {
       "id": "sakura_light_boots_t1",
-      "name": "Ботинки сакуры I",
+      "name": "Кожаные сапоги «Винланд» I",
       "fee": 200,
       "station": "armor",
       "section": "armor_light",
@@ -4099,7 +4099,7 @@
     },
     {
       "id": "sakura_light_chest_t1",
-      "name": "Нагрудник сакуры I",
+      "name": "Кожаный доспех «Винланд» I",
       "fee": 300,
       "station": "armor",
       "section": "armor_light",
@@ -4126,7 +4126,7 @@
     },
     {
       "id": "sakura_light_helmet_t1",
-      "name": "Шлем сакуры I",
+      "name": "Кожаный шлем «Винланд» I",
       "fee": 200,
       "station": "armor",
       "section": "armor_light",
@@ -4153,7 +4153,7 @@
     },
     {
       "id": "sakura_light_leggings_t1",
-      "name": "Поножи сакуры I",
+      "name": "Кожаные поножи «Винланд» I",
       "fee": 250,
       "station": "armor",
       "section": "armor_light",
@@ -4180,7 +4180,7 @@
     },
     {
       "id": "thai_light_boots_t1",
-      "name": "Ботинки тайского лотоса I",
+      "name": "Матерчатые сапоги «Золотой лотос» I",
       "fee": 200,
       "station": "armor",
       "section": "armor_light",
@@ -4207,7 +4207,7 @@
     },
     {
       "id": "thai_light_chest_t1",
-      "name": "Нагрудник тайского лотоса I",
+      "name": "Одеяние «Золотой лотос» I",
       "fee": 300,
       "station": "armor",
       "section": "armor_light",
@@ -4234,7 +4234,7 @@
     },
     {
       "id": "thai_light_helmet_t1",
-      "name": "Шлем тайского лотоса I",
+      "name": "Головной убор «Золотой лотос» I",
       "fee": 200,
       "station": "armor",
       "section": "armor_light",
@@ -4261,7 +4261,7 @@
     },
     {
       "id": "thai_light_leggings_t1",
-      "name": "Поножи тайского лотоса I",
+      "name": "Тканевые штаны «Золотой лотос» I",
       "fee": 250,
       "station": "armor",
       "section": "armor_light",
@@ -4288,7 +4288,7 @@
     },
     {
       "id": "thai_light_boots_t2",
-      "name": "Ботинки тайского лотоса II",
+      "name": "Матерчатые сапоги «Золотой лотос» II",
       "fee": 600,
       "station": "armor",
       "section": "armor_light",
@@ -4319,7 +4319,7 @@
     },
     {
       "id": "thai_light_chest_t2",
-      "name": "Нагрудник тайского лотоса II",
+      "name": "Одеяние «Золотой лотос» II",
       "fee": 900,
       "station": "armor",
       "section": "armor_light",
@@ -4350,7 +4350,7 @@
     },
     {
       "id": "thai_light_helmet_t2",
-      "name": "Шлем тайского лотоса II",
+      "name": "Головной убор «Золотой лотос» II",
       "fee": 600,
       "station": "armor",
       "section": "armor_light",
@@ -4381,7 +4381,7 @@
     },
     {
       "id": "thai_light_leggings_t2",
-      "name": "Поножи тайского лотоса II",
+      "name": "Тканевые штаны «Золотой лотос» II",
       "fee": 750,
       "station": "armor",
       "section": "armor_light",

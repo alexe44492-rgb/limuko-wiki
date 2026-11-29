@@ -83,6 +83,10 @@ try {
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     }
     if (slug === 'gear') {
+      assert.equal(await page.locator('.wiki-armor-tiers img').count(), 5);
+      const gearText = await page.locator('main').textContent();
+      assert.match(gearText, /Латный шлем «Рунный» I/);
+      assert.doesNotMatch(gearText, /Шлем Ледяного|Посох Прилива II II/);
       for (const [tier, count] of Object.entries({ T1: 21, T2: 28, T3: 30, T4: 26, T5: 26 })) {
         assert.equal(await page.locator('details').filter({ has: page.locator('summary .tier[data-tier=' + tier + ']') }).locator('tbody tr').count(), count);
       }

@@ -1,7 +1,7 @@
 [
   {
     "panel": "alchemist_shop",
-    "name": "Огненный посох",
+    "name": "Базовый огненный посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
@@ -10,7 +10,7 @@
   },
   {
     "panel": "alchemist_shop",
-    "name": "Водный посох",
+    "name": "Базовый водный посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
@@ -19,7 +19,7 @@
   },
   {
     "panel": "alchemist_shop",
-    "name": "Грозовой посох",
+    "name": "Базовый грозовой посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
@@ -199,7 +199,7 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Frostbite Helmet",
+    "name": "Латный шлем «Рунный» I",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -208,7 +208,7 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Frostbite Chestplate",
+    "name": "Латный нагрудник «Рунный» I",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -217,7 +217,7 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Frostbite Leggings",
+    "name": "Латные поножи «Рунный» I",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -226,7 +226,7 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Frostbite Boots",
+    "name": "Латные сапоги «Рунный» I",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -568,7 +568,7 @@
   },
   {
     "panel": "blade_master_shop",
-    "name": "Magma Blade",
+    "name": "Клинок Магмы",
     "action": "buy",
     "count": 1,
     "price": 3500,
@@ -577,7 +577,7 @@
   },
   {
     "panel": "blade_master_shop",
-    "name": "Skulk Sword",
+    "name": "Клинок Скулка",
     "action": "buy",
     "count": 1,
     "price": 3500,
@@ -586,7 +586,7 @@
   },
   {
     "panel": "blade_master_shop",
-    "name": "Frostbite Sword",
+    "name": "Ледяной меч",
     "action": "buy",
     "count": 1,
     "price": 3800,
@@ -595,7 +595,7 @@
   },
   {
     "panel": "bowyer_shop",
-    "name": "Frostbite Bow",
+    "name": "Ледяной лук",
     "action": "buy",
     "count": 1,
     "price": 3200,
@@ -802,7 +802,7 @@
   },
   {
     "panel": "crossbow_master_shop",
-    "name": "Frostbite Crossbow",
+    "name": "Ледяной арбалет",
     "action": "buy",
     "count": 1,
     "price": 3500,
@@ -1585,7 +1585,7 @@
   },
   {
     "panel": "shield_master_shop",
-    "name": "Frostbite Shield",
+    "name": "Ледяной щит",
     "action": "buy",
     "count": 1,
     "price": 3000,
@@ -1792,7 +1792,7 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Огненный посох I",
+    "name": "Базовый огненный посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
@@ -1801,7 +1801,7 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Водный посох I",
+    "name": "Базовый водный посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
@@ -1810,7 +1810,7 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Грозовой посох I",
+    "name": "Базовый грозовой посох I",
     "action": "buy",
     "count": 1,
     "price": 1600,
