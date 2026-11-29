@@ -353,285 +353,6 @@
       }
     },
     {
-      "id": "fire_staff_t1",
-      "name": "Базовый огненный посох I",
-      "fee": 300,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Древко",
-          1
-        ],
-        [
-          "Огненный элемент",
-          1
-        ],
-        [
-          "Книга огня",
-          1
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 2,
-        "Ткань": 2,
-        "Аркана": 2,
-        "Посохи": 1
-      }
-    },
-    {
-      "id": "water_staff_t1",
-      "name": "Базовый водный посох I",
-      "fee": 300,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Древко",
-          1
-        ],
-        [
-          "Водный элемент",
-          1
-        ],
-        [
-          "Книга воды",
-          1
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 2,
-        "Ткань": 2,
-        "Аркана": 2,
-        "Посохи": 1
-      }
-    },
-    {
-      "id": "thunder_staff_t1",
-      "name": "Базовый грозовой посох I",
-      "fee": 300,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Древко",
-          1
-        ],
-        [
-          "Грозовой элемент",
-          1
-        ],
-        [
-          "Книга грома",
-          1
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 2,
-        "Ткань": 2,
-        "Аркана": 2,
-        "Посохи": 1
-      }
-    },
-    {
-      "id": "ember_staff_t2",
-      "name": "Посох Пепельного Пламени II",
-      "fee": 900,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Базовый огненный посох I",
-          1
-        ],
-        [
-          "Руна огня",
-          1
-        ],
-        [
-          "Огненный элемент",
-          1
-        ],
-        [
-          "Сумрачная древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 3,
-        "Ткань": 3,
-        "Аркана": 3,
-        "Посохи": 2
-      }
-    },
-    {
-      "id": "tide_staff_t2",
-      "name": "Посох Прилива II",
-      "fee": 900,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Базовый водный посох I",
-          1
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Водный элемент",
-          1
-        ],
-        [
-          "Сумрачная древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 3,
-        "Ткань": 3,
-        "Аркана": 3,
-        "Посохи": 2
-      }
-    },
-    {
-      "id": "storm_staff_t2",
-      "name": "Посох Штормового Света II",
-      "fee": 900,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Базовый грозовой посох I",
-          1
-        ],
-        [
-          "Руна грома",
-          1
-        ],
-        [
-          "Грозовой элемент",
-          1
-        ],
-        [
-          "Сумрачная древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 3,
-        "Ткань": 3,
-        "Аркана": 3,
-        "Посохи": 2
-      }
-    },
-    {
-      "id": "inferno_staff_t3",
-      "name": "Посох Императорского Пламени III",
-      "fee": 2400,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Посох Пепельного Пламени II",
-          1
-        ],
-        [
-          "Руна огня",
-          1
-        ],
-        [
-          "Книга огня",
-          1
-        ],
-        [
-          "Огненный элемент",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 4,
-        "Ткань": 4,
-        "Аркана": 4,
-        "Посохи": 3
-      }
-    },
-    {
-      "id": "glacier_staff_t3",
-      "name": "Посох Ледяного Прилива III",
-      "fee": 2400,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Посох Прилива II",
-          1
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Книга воды",
-          1
-        ],
-        [
-          "Водный элемент",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 4,
-        "Ткань": 4,
-        "Аркана": 4,
-        "Посохи": 3
-      }
-    },
-    {
-      "id": "thunder_staff_t3",
-      "name": "Посох Рунической Грозы III",
-      "fee": 2400,
-      "station": "staffs",
-      "ingredients": [
-        [
-          "Посох Штормового Света II",
-          1
-        ],
-        [
-          "Руна грома",
-          1
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Грозовой элемент",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 4,
-        "Ткань": 4,
-        "Аркана": 4,
-        "Посохи": 3
-      }
-    },
-    {
       "id": "steel_plate",
       "name": "Стальная пластина",
       "fee": 20,
@@ -812,629 +533,25 @@
       }
     },
     {
-      "id": "magma_blade_t1",
-      "name": "Magma Blade",
-      "fee": 300,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Ядра клинка",
-          8
-        ],
-        [
-          "Стальные слитки",
-          12
-        ],
-        [
-          "Руна огня",
-          1
-        ],
-        [
-          "Огненные элементы",
-          2
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 2,
-        "Аркана": 2,
-        "Клинки": 1
-      }
-    },
-    {
-      "id": "skulk_sword_t1",
-      "name": "Skulk Sword",
-      "fee": 300,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Ядра клинка",
-          8
-        ],
-        [
-          "Эхо-осколки",
-          4
-        ],
-        [
-          "Руна грома",
-          1
-        ],
-        [
-          "Аметист",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 2,
-        "Аркана": 2,
-        "Клинки": 1
-      }
-    },
-    {
-      "id": "frostbite_sword_t1",
-      "name": "Frostbite Sword",
-      "fee": 300,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Ядра клинка",
-          8
-        ],
-        [
-          "Кристаллы призмарина",
-          12
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Водные элементы",
-          2
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 2,
-        "Аркана": 2,
-        "Клинки": 1
-      }
-    },
-    {
-      "id": "soul_binder_t2",
-      "name": "Soul Binder",
-      "fee": 900,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Skulk Sword",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Тёмный сплав",
-          1
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Чёрная руда",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 3,
-        "Аркана": 3,
-        "Клинки": 2
-      }
-    },
-    {
-      "id": "nether_star_sword_t2",
-      "name": "Nether Star Sword",
-      "fee": 900,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Magma Blade",
-          1
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Книга огня",
-          1
-        ],
-        [
-          "Чёрная руда",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 3,
-        "Аркана": 3,
-        "Клинки": 2
-      }
-    },
-    {
-      "id": "runic_sword_t2",
-      "name": "Runic Sword",
-      "fee": 900,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Frostbite Sword",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Тёмный сплав",
-          1
-        ],
-        [
-          "Книга воды",
-          1
-        ],
-        [
-          "Чёрная руда",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 3,
-        "Аркана": 3,
-        "Клинки": 2
-      }
-    },
-    {
-      "id": "runic_greatsword_t3",
-      "name": "Runic Greatsword",
-      "fee": 2400,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Runic Sword",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Закалённые пластины",
-          4
-        ],
-        [
-          "Руны грома",
-          2
-        ],
-        [
-          "Осколок бездны",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 4,
-        "Аркана": 4,
-        "Клинки": 3
-      }
-    },
-    {
-      "id": "heavenly_sword_t3",
-      "name": "Heavenly Emperor Sword",
-      "fee": 2400,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Nether Star Sword",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Руны огня",
-          2
-        ],
-        [
-          "Осколок бездны",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 4,
-        "Аркана": 4,
-        "Клинки": 3
-      }
-    },
-    {
-      "id": "heavenly_greatsword_t3",
-      "name": "Heavenly Emperor Greatsword",
-      "fee": 2400,
-      "station": "blades",
-      "ingredients": [
-        [
-          "Heavenly Emperor Sword",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          4
-        ],
-        [
-          "Закалённые пластины",
-          6
-        ],
-        [
-          "Книга огня",
-          1
-        ],
-        [
-          "Осколок бездны",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 4,
-        "Аркана": 4,
-        "Клинки": 3
-      }
-    },
-    {
-      "id": "frostbite_bow_t1",
-      "name": "Frostbite Bow",
-      "fee": 300,
-      "station": "bows",
-      "ingredients": [
-        [
-          "Обычный лук",
-          1
-        ],
-        [
-          "Усиленная тетива",
-          8
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Синие лепестки",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 2,
-        "Ткань": 2,
-        "Луки": 1
-      }
-    },
-    {
-      "id": "runic_bow_t2",
-      "name": "Runic Bow",
-      "fee": 900,
-      "station": "bows",
-      "ingredients": [
-        [
-          "Frostbite Bow",
-          1
-        ],
-        [
-          "Усиленная тетива",
-          16
-        ],
-        [
-          "Руны грома",
-          2
-        ],
-        [
-          "Книга огня",
-          1
-        ],
-        [
-          "Сумрачная древесина",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "bows_t1_crafted": 1,
-        "Аркана": 3,
-        "Луки": 2
-      }
-    },
-    {
-      "id": "heavenly_bow_t3",
-      "name": "Heavenly Bow",
-      "fee": 2400,
-      "station": "bows",
-      "ingredients": [
-        [
-          "Runic Bow",
-          1
-        ],
-        [
-          "Усиленная тетива",
-          24
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "bows_t2_crafted": 1,
-        "Аркана": 4,
-        "Луки": 3
-      }
-    },
-    {
-      "id": "frostbite_crossbow_t1",
-      "name": "Frostbite Crossbow",
-      "fee": 300,
-      "station": "crossbows",
-      "ingredients": [
-        [
-          "Обычный арбалет",
-          1
-        ],
-        [
-          "Тяжёлые наконечники болтов",
-          16
-        ],
-        [
-          "Стальные слитки",
-          12
-        ],
-        [
-          "Руна воды",
-          1
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Древесина": 2,
-        "Металл": 2,
-        "Арбалеты": 1
-      }
-    },
-    {
-      "id": "runic_crossbow_t2",
-      "name": "Runic Crossbow",
-      "fee": 900,
-      "station": "crossbows",
-      "ingredients": [
-        [
-          "Frostbite Crossbow",
-          1
-        ],
-        [
-          "Тяжёлые наконечники болтов",
-          32
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Руны грома",
-          2
-        ],
-        [
-          "Сумрачная древесина",
-          4
-        ],
-        [
-          "Чёрная руда",
-          4
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "crossbows_t1_crafted": 1,
-        "Металл": 3,
-        "Арбалеты": 2
-      }
-    },
-    {
-      "id": "heavenly_crossbow_t3",
-      "name": "Heavenly Crossbow",
-      "fee": 2400,
-      "station": "crossbows",
-      "ingredients": [
-        [
-          "Runic Crossbow",
-          1
-        ],
-        [
-          "Тяжёлые наконечники болтов",
-          48
-        ],
-        [
-          "Тёмный сплав",
-          2
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          3
-        ],
-        [
-          "Осколок бездны",
-          3
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "crossbows_t2_crafted": 1,
-        "Металл": 4,
-        "Арбалеты": 3
-      }
-    },
-    {
-      "id": "frostbite_shield_t1",
-      "name": "Frostbite Shield",
-      "fee": 300,
-      "station": "shields",
-      "ingredients": [
-        [
-          "Обычный щит",
-          1
-        ],
-        [
-          "Сердечник щита",
-          1
-        ],
-        [
-          "Стальные слитки",
-          12
-        ],
-        [
-          "Руна воды",
-          1
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "Металл": 2,
-        "Ткань": 2,
-        "Щиты": 1
-      }
-    },
-    {
-      "id": "runic_shield_t2",
-      "name": "Runic Shield",
-      "fee": 900,
-      "station": "shields",
-      "ingredients": [
-        [
-          "Frostbite Shield",
-          1
-        ],
-        [
-          "Сердечник щита",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Руны грома",
-          2
-        ],
-        [
-          "Сумрачная древесина",
-          4
-        ],
-        [
-          "Чёрная руда",
-          4
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "shields_t1_crafted": 1,
-        "Металл": 3,
-        "Щиты": 2
-      }
-    },
-    {
-      "id": "heavenly_shield_t3",
-      "name": "Heavenly Shield",
-      "fee": 2400,
-      "station": "shields",
-      "ingredients": [
-        [
-          "Runic Shield",
-          1
-        ],
-        [
-          "Сердечники щита",
-          2
-        ],
-        [
-          "Тёмный сплав",
-          2
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          3
-        ],
-        [
-          "Осколок бездны",
-          3
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "shields_t2_crafted": 1,
-        "Металл": 4,
-        "Щиты": 3
-      }
-    },
-    {
-      "id": "frostbite_helmet_t1",
-      "name": "Frostbite Helmet",
+      "id": "frostbite_boots_t1",
+      "name": "Ботинки Ледяного",
       "fee": 200,
       "station": "armor",
       "ingredients": [
         [
-          "Алмазный шлем",
+          "DIAMOND_BOOTS",
           1
         ],
         [
-          "Стальные слитки",
+          "IRON_INGOT",
           8
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Синие лепестки",
+          "pack1:pack1_blue_petal",
           8
         ]
       ],
@@ -1447,24 +564,24 @@
     },
     {
       "id": "frostbite_chestplate_t1",
-      "name": "Frostbite Chestplate",
+      "name": "Нагрудник Ледяного",
       "fee": 300,
       "station": "armor",
       "ingredients": [
         [
-          "Алмазный нагрудник",
+          "DIAMOND_CHESTPLATE",
           1
         ],
         [
-          "Стальные слитки",
+          "IRON_INGOT",
           16
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Синие лепестки",
+          "pack1:pack1_blue_petal",
           12
         ]
       ],
@@ -1477,24 +594,24 @@
     },
     {
       "id": "frostbite_leggings_t1",
-      "name": "Frostbite Leggings",
+      "name": "Поножи Ледяного",
       "fee": 250,
       "station": "armor",
       "ingredients": [
         [
-          "Алмазные поножи",
+          "DIAMOND_LEGGINGS",
           1
         ],
         [
-          "Стальные слитки",
+          "IRON_INGOT",
           14
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Синие лепестки",
+          "pack1:pack1_blue_petal",
           10
         ]
       ],
@@ -1506,25 +623,25 @@
       }
     },
     {
-      "id": "frostbite_boots_t1",
-      "name": "Frostbite Boots",
+      "id": "frostbite_helmet_t1",
+      "name": "Шлем Ледяного",
       "fee": 200,
       "station": "armor",
       "ingredients": [
         [
-          "Алмазные ботинки",
+          "DIAMOND_HELMET",
           1
         ],
         [
-          "Стальные слитки",
+          "IRON_INGOT",
           8
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Синие лепестки",
+          "pack1:pack1_blue_petal",
           8
         ]
       ],
@@ -1536,29 +653,290 @@
       }
     },
     {
-      "id": "runic_helmet_t2",
-      "name": "Runic Helmet",
+      "id": "magma_blade_t1",
+      "name": "Клинок Магмы",
+      "fee": 300,
+      "station": "blades",
+      "ingredients": [
+        [
+          "IRON_NUGGET",
+          8
+        ],
+        [
+          "IRON_INGOT",
+          12
+        ],
+        [
+          "pack1:pack1_fire_rune",
+          1
+        ],
+        [
+          "pack1:pack1_fire_element",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 2,
+        "Аркана": 2,
+        "Клинки": 1
+      }
+    },
+    {
+      "id": "skulk_sword_t1",
+      "name": "Клинок Скулка",
+      "fee": 300,
+      "station": "blades",
+      "ingredients": [
+        [
+          "IRON_NUGGET",
+          8
+        ],
+        [
+          "ECHO_SHARD",
+          4
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          1
+        ],
+        [
+          "AMETHYST_SHARD",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 2,
+        "Аркана": 2,
+        "Клинки": 1
+      }
+    },
+    {
+      "id": "frostbite_sword_t1",
+      "name": "Ледяной меч",
+      "fee": 300,
+      "station": "blades",
+      "ingredients": [
+        [
+          "IRON_NUGGET",
+          8
+        ],
+        [
+          "PRISMARINE_CRYSTALS",
+          12
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_water_element",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 2,
+        "Аркана": 2,
+        "Клинки": 1
+      }
+    },
+    {
+      "id": "frostbite_bow_t1",
+      "name": "Ледяной лук",
+      "fee": 300,
+      "station": "bows",
+      "ingredients": [
+        [
+          "BOW",
+          1
+        ],
+        [
+          "STRING",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 2,
+        "Ткань": 2,
+        "Луки": 1
+      }
+    },
+    {
+      "id": "frostbite_crossbow_t1",
+      "name": "Ледяной арбалет",
+      "fee": 300,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "CROSSBOW",
+          1
+        ],
+        [
+          "ARROW",
+          16
+        ],
+        [
+          "IRON_INGOT",
+          12
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 2,
+        "Металл": 2,
+        "Арбалеты": 1
+      }
+    },
+    {
+      "id": "frostbite_shield_t1",
+      "name": "Ледяной щит",
+      "fee": 300,
+      "station": "shields",
+      "ingredients": [
+        [
+          "SHIELD",
+          1
+        ],
+        [
+          "SHIELD",
+          1
+        ],
+        [
+          "IRON_INGOT",
+          12
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 2,
+        "Ткань": 2,
+        "Щиты": 1
+      }
+    },
+    {
+      "id": "water_staff_t1",
+      "name": "Базовый водный посох I",
+      "fee": 300,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "BLAZE_ROD",
+          1
+        ],
+        [
+          "pack1:pack1_water_element",
+          1
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 2,
+        "Ткань": 2,
+        "Аркана": 2,
+        "Посохи": 1
+      }
+    },
+    {
+      "id": "thunder_staff_t1",
+      "name": "Базовый грозовой посох I",
+      "fee": 300,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "BLAZE_ROD",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_element",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 2,
+        "Ткань": 2,
+        "Аркана": 2,
+        "Посохи": 1
+      }
+    },
+    {
+      "id": "fire_staff_t1",
+      "name": "Базовый огненный посох I",
+      "fee": 300,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "BLAZE_ROD",
+          1
+        ],
+        [
+          "pack1:pack1_fire_element",
+          1
+        ],
+        [
+          "pack1:pack1_fire_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 2,
+        "Ткань": 2,
+        "Аркана": 2,
+        "Посохи": 1
+      }
+    },
+    {
+      "id": "runic_boots_t2",
+      "name": "Ботинки Рунного",
       "fee": 600,
       "station": "armor",
       "ingredients": [
         [
-          "Frostbite Helmet",
+          "frostbite_set:frostbiteboots",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           2
         ],
         [
-          "Руны грома",
+          "pack1:pack1_thunder_rune",
           2
         ],
         [
-          "Аметист",
-          12
+          "AMETHYST_SHARD",
+          10
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
           6
         ]
       ],
@@ -1566,33 +944,67 @@
       "requires": {
         "armor_t1_crafted": 2,
         "Металл": 3,
+        "Броня": 2
+      }
+    },
+    {
+      "id": "sakura_boots_t2",
+      "name": "Ботинки Сакуры",
+      "fee": 600,
+      "station": "armor",
+      "ingredients": [
+        [
+          "frostbite_set:frostbiteboots",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          2
+        ],
+        [
+          "pack1:pack1_purple_petal",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "ore_t2",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t1_crafted": 2,
+        "Ткань": 3,
         "Броня": 2
       }
     },
     {
       "id": "runic_chestplate_t2",
-      "name": "Runic Chestplate",
+      "name": "Нагрудник Рунного",
       "fee": 900,
       "station": "armor",
       "ingredients": [
         [
-          "Frostbite Chestplate",
+          "frostbite_set:frostbitechestplate",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           4
         ],
         [
-          "Руны грома",
+          "pack1:pack1_thunder_rune",
           2
         ],
         [
-          "Аметист",
+          "AMETHYST_SHARD",
           16
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
           10
         ]
       ],
@@ -1604,29 +1016,63 @@
       }
     },
     {
+      "id": "sakura_chestplate_t2",
+      "name": "Нагрудник Сакуры",
+      "fee": 900,
+      "station": "armor",
+      "ingredients": [
+        [
+          "frostbite_set:frostbitechestplate",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          4
+        ],
+        [
+          "pack1:pack1_purple_petal",
+          14
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "ore_t2",
+          10
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t1_crafted": 2,
+        "Ткань": 3,
+        "Броня": 2
+      }
+    },
+    {
       "id": "runic_leggings_t2",
-      "name": "Runic Leggings",
+      "name": "Поножи Рунного",
       "fee": 750,
       "station": "armor",
       "ingredients": [
         [
-          "Frostbite Leggings",
+          "frostbite_set:frostbiteleggings",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           3
         ],
         [
-          "Руны грома",
+          "pack1:pack1_thunder_rune",
           2
         ],
         [
-          "Аметист",
+          "AMETHYST_SHARD",
           14
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
           8
         ]
       ],
@@ -1638,29 +1084,63 @@
       }
     },
     {
-      "id": "runic_boots_t2",
-      "name": "Runic Boots",
+      "id": "sakura_leggings_t2",
+      "name": "Поножи Сакуры",
+      "fee": 750,
+      "station": "armor",
+      "ingredients": [
+        [
+          "frostbite_set:frostbiteleggings",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          3
+        ],
+        [
+          "pack1:pack1_purple_petal",
+          12
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "ore_t2",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t1_crafted": 2,
+        "Ткань": 3,
+        "Броня": 2
+      }
+    },
+    {
+      "id": "runic_helmet_t2",
+      "name": "Шлем Рунного",
       "fee": 600,
       "station": "armor",
       "ingredients": [
         [
-          "Frostbite Boots",
+          "frostbite_set:frostbitehelmet",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           2
         ],
         [
-          "Руны грома",
+          "pack1:pack1_thunder_rune",
           2
         ],
         [
-          "Аметист",
-          10
+          "AMETHYST_SHARD",
+          12
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
           6
         ]
       ],
@@ -1672,169 +1152,169 @@
       }
     },
     {
-      "id": "heavenly_helmet_t3",
-      "name": "Heavenly Helmet",
-      "fee": 1600,
+      "id": "sakura_helmet_t2",
+      "name": "Шлем Сакуры",
+      "fee": 600,
       "station": "armor",
       "ingredients": [
         [
-          "Runic Helmet",
+          "frostbite_set:frostbitehelmet",
           1
         ],
         [
-          "Тёмный сплав",
+          "IRON_BLOCK",
           2
         ],
         [
-          "Звезда Незера",
+          "pack1:pack1_purple_petal",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
-          4
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "heavenly_chestplate_t3",
-      "name": "Heavenly Chestplate",
-      "fee": 2400,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Chestplate",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          4
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
-          7
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "heavenly_leggings_t3",
-      "name": "Heavenly Leggings",
-      "fee": 2000,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Leggings",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
+          "ore_t2",
           6
         ]
       ],
       "amount": 1,
       "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
+        "armor_t1_crafted": 2,
+        "Ткань": 3,
+        "Броня": 2
       }
     },
     {
-      "id": "heavenly_boots_t3",
-      "name": "Heavenly Boots",
-      "fee": 1600,
-      "station": "armor",
+      "id": "nether_star_sword_t2",
+      "name": "Меч Незер-звезды",
+      "fee": 900,
+      "station": "blades",
       "ingredients": [
         [
-          "Runic Boots",
+          "nazgul_weaponry_vol_7:magma_blade",
           1
         ],
         [
-          "Тёмный сплав",
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "IRON_BLOCK",
           2
         ],
         [
-          "Звезда Незера",
+          "pack1:pack1_fire_book",
           1
         ],
         [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
-          4
+          "ore_t2",
+          8
         ]
       ],
       "amount": 1,
       "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
+        "Металл": 3,
+        "Аркана": 3,
+        "Клинки": 2
+      }
+    },
+    {
+      "id": "runic_sword_t2",
+      "name": "Рунный меч",
+      "fee": 900,
+      "station": "blades",
+      "ingredients": [
+        [
+          "frostbite_set:frostbite_sword",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          2
+        ],
+        [
+          "NETHERITE_INGOT",
+          1
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "ore_t2",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 3,
+        "Аркана": 3,
+        "Клинки": 2
+      }
+    },
+    {
+      "id": "soul_binder_t2",
+      "name": "Связующий души",
+      "fee": 900,
+      "station": "blades",
+      "ingredients": [
+        [
+          "nazgul_weaponry_vol_7:skulk_sword",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          2
+        ],
+        [
+          "NETHERITE_INGOT",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t2",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 3,
+        "Аркана": 3,
+        "Клинки": 2
       }
     },
     {
       "id": "vinland_bow_t2",
-      "name": "Vinland Bow",
+      "name": "Винландский лук",
       "fee": 900,
       "station": "bows",
       "ingredients": [
         [
-          "Frostbite Bow",
+          "frostbite_set:frostbite_bow",
           1
         ],
         [
-          "Усиленная тетива",
+          "STRING",
           16
         ],
         [
-          "Стальные пластины",
+          "IRON_INGOT",
           16
         ],
         [
-          "Зелёные лепестки",
+          "pack1:pack1_green_petal",
           12
         ],
         [
-          "Руна грома",
+          "pack1:pack1_thunder_rune",
           1
         ],
         [
-          "Сумрачная древесина",
+          "wood_t2",
           8
         ]
       ],
@@ -1847,32 +1327,32 @@
     },
     {
       "id": "sakura_bow_t2",
-      "name": "Sakura Bow",
+      "name": "Лук Сакуры",
       "fee": 900,
       "station": "bows",
       "ingredients": [
         [
-          "Frostbite Bow",
+          "frostbite_set:frostbite_bow",
           1
         ],
         [
-          "Усиленная тетива",
+          "STRING",
           18
         ],
         [
-          "Фиолетовые лепестки",
+          "pack1:pack1_purple_petal",
           16
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Аметист",
+          "AMETHYST_SHARD",
           8
         ],
         [
-          "Сумрачная древесина",
+          "wood_t2",
           8
         ]
       ],
@@ -1885,151 +1365,143 @@
       }
     },
     {
-      "id": "thai_lotus_bow_t3",
-      "name": "Thai Lotus Bow",
-      "fee": 2400,
+      "id": "runic_bow_t2",
+      "name": "Рунный лук",
+      "fee": 900,
       "station": "bows",
       "ingredients": [
         [
-          "Runic Bow",
+          "frostbite_set:frostbite_bow",
           1
         ],
         [
-          "Усиленная тетива",
-          32
+          "STRING",
+          16
         ],
         [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Книга воды",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "bows_t2_crafted": 2,
-        "Аркана": 4,
-        "Луки": 3
-      }
-    },
-    {
-      "id": "futuristic_bow_t3",
-      "name": "Futuristic Bow",
-      "fee": 2400,
-      "station": "bows",
-      "ingredients": [
-        [
-          "Vinland Bow",
-          1
-        ],
-        [
-          "Усиленная тетива",
-          32
-        ],
-        [
-          "Энергетические блоки",
-          4
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "bows_t2_crafted": 2,
-        "Металл": 4,
-        "Луки": 3
-      }
-    },
-    {
-      "id": "thai_lotus_crossbow_t3",
-      "name": "Thai Lotus Crossbow",
-      "fee": 2400,
-      "station": "crossbows",
-      "ingredients": [
-        [
-          "Runic Crossbow",
-          1
-        ],
-        [
-          "Тяжёлые болты",
-          48
-        ],
-        [
-          "Тёмный сплав",
+          "pack1:pack1_thunder_rune",
           2
         ],
         [
-          "Книга воды",
+          "pack1:pack1_fire_book",
           1
         ],
         [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          3
-        ],
-        [
-          "Осколок бездны",
-          3
+          "wood_t2",
+          8
         ]
       ],
       "amount": 1,
       "requires": {
-        "crossbows_t2_crafted": 1,
-        "Металл": 4,
-        "Арбалеты": 3
+        "bows_t1_crafted": 1,
+        "Аркана": 3,
+        "Луки": 2
+      }
+    },
+    {
+      "id": "runic_crossbow_t2",
+      "name": "Рунный арбалет",
+      "fee": 900,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "frostbite_set:frostbite_crossbow",
+          1
+        ],
+        [
+          "ARROW",
+          32
+        ],
+        [
+          "IRON_BLOCK",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          2
+        ],
+        [
+          "wood_t2",
+          4
+        ],
+        [
+          "ore_t2",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "crossbows_t1_crafted": 1,
+        "Металл": 3,
+        "Арбалеты": 2
       }
     },
     {
       "id": "vinland_shield_t2",
-      "name": "Vinland Shield",
+      "name": "Винландский щит",
       "fee": 900,
       "station": "shields",
       "ingredients": [
         [
-          "Frostbite Shield",
+          "frostbite_set:frostbite_shield",
           1
         ],
         [
-          "Сердечник щита",
+          "SHIELD",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           2
         ],
         [
-          "Зелёные лепестки",
+          "pack1:pack1_green_petal",
           12
         ],
         [
-          "Сумрачная древесина",
+          "wood_t2",
           4
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "shields_t1_crafted": 1,
+        "Металл": 3,
+        "Щиты": 2
+      }
+    },
+    {
+      "id": "runic_shield_t2",
+      "name": "Рунный щит",
+      "fee": 900,
+      "station": "shields",
+      "ingredients": [
+        [
+          "frostbite_set:frostbite_shield",
+          1
+        ],
+        [
+          "SHIELD",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          2
+        ],
+        [
+          "wood_t2",
+          4
+        ],
+        [
+          "ore_t2",
           4
         ]
       ],
@@ -2042,36 +1514,36 @@
     },
     {
       "id": "sakura_shield_t2",
-      "name": "Sakura Shield",
+      "name": "Щит Сакуры",
       "fee": 900,
       "station": "shields",
       "ingredients": [
         [
-          "Frostbite Shield",
+          "frostbite_set:frostbite_shield",
           1
         ],
         [
-          "Сердечник щита",
+          "SHIELD",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           2
         ],
         [
-          "Фиолетовые лепестки",
+          "pack1:pack1_purple_petal",
           16
         ],
         [
-          "Руна воды",
+          "pack1:pack1_water_rune",
           1
         ],
         [
-          "Сумрачная древесина",
+          "wood_t2",
           4
         ],
         [
-          "Чёрная руда",
+          "ore_t2",
           4
         ]
       ],
@@ -2083,318 +1555,123 @@
       }
     },
     {
-      "id": "thai_lotus_shield_t3",
-      "name": "Thai Lotus Shield",
-      "fee": 2400,
-      "station": "shields",
-      "ingredients": [
-        [
-          "Runic Shield",
-          1
-        ],
-        [
-          "Сердечники щита",
-          2
-        ],
-        [
-          "Тёмный сплав",
-          2
-        ],
-        [
-          "Книга воды",
-          1
-        ],
-        [
-          "Звезда Незера",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          3
-        ],
-        [
-          "Осколок бездны",
-          3
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "shields_t2_crafted": 2,
-        "Аркана": 4,
-        "Щиты": 3
-      }
-    },
-    {
-      "id": "roman_shield_t3",
-      "name": "Roman Warrior Shield",
-      "fee": 2400,
-      "station": "shields",
-      "ingredients": [
-        [
-          "Vinland Shield",
-          1
-        ],
-        [
-          "Сердечники щита",
-          2
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Закалённые пластины",
-          6
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Проклятая древесина",
-          3
-        ],
-        [
-          "Осколок бездны",
-          3
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "shields_t2_crafted": 2,
-        "Металл": 4,
-        "Щиты": 3
-      }
-    },
-    {
-      "id": "sakura_helmet_t2",
-      "name": "Sakura Helmet",
-      "fee": 600,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Frostbite Helmet",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Фиолетовые лепестки",
-          8
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Чёрная руда",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t1_crafted": 2,
-        "Ткань": 3,
-        "Броня": 2
-      }
-    },
-    {
-      "id": "sakura_chestplate_t2",
-      "name": "Sakura Chestplate",
+      "id": "ember_staff_t2",
+      "name": "Посох Пепельного Пламени II",
       "fee": 900,
-      "station": "armor",
+      "station": "staffs",
       "ingredients": [
         [
-          "Frostbite Chestplate",
+          "pack1:pack1_fire_staff",
           1
         ],
         [
-          "Закалённые пластины",
-          4
-        ],
-        [
-          "Фиолетовые лепестки",
-          14
-        ],
-        [
-          "Руна воды",
+          "pack1:pack1_fire_rune",
           1
         ],
         [
-          "Чёрная руда",
-          10
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t1_crafted": 2,
-        "Ткань": 3,
-        "Броня": 2
-      }
-    },
-    {
-      "id": "sakura_leggings_t2",
-      "name": "Sakura Leggings",
-      "fee": 750,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Frostbite Leggings",
+          "pack1:pack1_fire_element",
           1
         ],
         [
-          "Закалённые пластины",
-          3
-        ],
-        [
-          "Фиолетовые лепестки",
-          12
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Чёрная руда",
-          8
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t1_crafted": 2,
-        "Ткань": 3,
-        "Броня": 2
-      }
-    },
-    {
-      "id": "sakura_boots_t2",
-      "name": "Sakura Boots",
-      "fee": 600,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Frostbite Boots",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          2
-        ],
-        [
-          "Фиолетовые лепестки",
-          8
-        ],
-        [
-          "Руна воды",
-          1
-        ],
-        [
-          "Чёрная руда",
+          "wood_t2",
           6
         ]
       ],
       "amount": 1,
       "requires": {
-        "armor_t1_crafted": 2,
+        "Древесина": 3,
         "Ткань": 3,
-        "Броня": 2
+        "Аркана": 3,
+        "Посохи": 2
       }
     },
     {
-      "id": "roman_helmet_t3",
-      "name": "Roman Helmet",
+      "id": "tide_staff_t2",
+      "name": "Посох Прилива II",
+      "fee": 900,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "pack1:pack1_water_staff",
+          1
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_water_element",
+          1
+        ],
+        [
+          "wood_t2",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 3,
+        "Ткань": 3,
+        "Аркана": 3,
+        "Посохи": 2
+      }
+    },
+    {
+      "id": "storm_staff_t2",
+      "name": "Посох Штормового Света II",
+      "fee": 900,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "pack1:pack1_thunder_staff",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_element",
+          1
+        ],
+        [
+          "wood_t2",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 3,
+        "Ткань": 3,
+        "Аркана": 3,
+        "Посохи": 2
+      }
+    },
+    {
+      "id": "heavenly_boots_t3",
+      "name": "Ботинки Небесного",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
         [
-          "Runic Helmet",
+          "elitecreatures:runic_animated-boots",
           1
         ],
         [
-          "Тёмный сплав",
-          1
-        ],
-        [
-          "Закалённые пластины",
-          4
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
-          4
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "roman_chestplate_t3",
-      "name": "Roman Chestplate",
-      "fee": 2400,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Chestplate",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Закалённые пластины",
-          6
-        ],
-        [
-          "Книга грома",
-          1
-        ],
-        [
-          "Осколок бездны",
-          7
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Металл": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "roman_leggings_t3",
-      "name": "Roman Leggings",
-      "fee": 2000,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Leggings",
-          1
-        ],
-        [
-          "Тёмный сплав",
+          "NETHERITE_INGOT",
           2
         ],
         [
-          "Закалённые пластины",
-          5
-        ],
-        [
-          "Книга грома",
+          "NETHER_STAR",
           1
         ],
         [
-          "Осколок бездны",
-          6
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          4
         ]
       ],
       "amount": 1,
@@ -2406,28 +1683,28 @@
     },
     {
       "id": "roman_boots_t3",
-      "name": "Roman Boots",
+      "name": "Ботинки Римского",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
         [
-          "Runic Boots",
+          "elitecreatures:runic_animated-boots",
           1
         ],
         [
-          "Тёмный сплав",
+          "NETHERITE_INGOT",
           1
         ],
         [
-          "Закалённые пластины",
+          "IRON_BLOCK",
           4
         ],
         [
-          "Книга грома",
+          "pack1:pack1_thunder_book",
           1
         ],
         [
-          "Осколок бездны",
+          "ore_t3",
           4
         ]
       ],
@@ -2439,166 +1716,30 @@
       }
     },
     {
-      "id": "thai_lotus_chestplate_t3",
-      "name": "Thai Lotus Chestplate",
-      "fee": 2400,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Chestplate",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Аметист",
-          24
-        ],
-        [
-          "/ Стихийная книга",
-          1
-        ],
-        [
-          "Осколок бездны",
-          7
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Аркана": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "thai_lotus_leggings_t3",
-      "name": "Thai Lotus Leggings",
-      "fee": 2000,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Leggings",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          2
-        ],
-        [
-          "Аметист",
-          22
-        ],
-        [
-          "/ Стихийная книга",
-          1
-        ],
-        [
-          "Осколок бездны",
-          6
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Аркана": 4,
-        "Броня": 3
-      }
-    },
-    {
       "id": "thai_lotus_boots_t3",
-      "name": "Thai Lotus Boots",
+      "name": "Ботинки Тайского лотоса",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
         [
-          "Runic Boots",
+          "elitecreatures:runic_animated-boots",
           1
         ],
         [
-          "Тёмный сплав",
+          "NETHERITE_INGOT",
           1
         ],
         [
-          "Аметист",
+          "AMETHYST_SHARD",
           20
         ],
         [
-          "/ Стихийная книга",
+          "pack1:pack1_water_book",
           1
         ],
         [
-          "Осколок бездны",
+          "ore_t3",
           4
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Аркана": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "futuristic_chestplate_t3",
-      "name": "Futuristic Chestplate",
-      "fee": 2400,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Chestplate",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          3
-        ],
-        [
-          "Аметист",
-          24
-        ],
-        [
-          "/ Стихийная книга",
-          1
-        ],
-        [
-          "Осколок бездны",
-          7
-        ]
-      ],
-      "amount": 1,
-      "requires": {
-        "armor_t2_crafted": 2,
-        "Аркана": 4,
-        "Броня": 3
-      }
-    },
-    {
-      "id": "futuristic_leggings_t3",
-      "name": "Futuristic Leggings",
-      "fee": 2000,
-      "station": "armor",
-      "ingredients": [
-        [
-          "Runic Leggings",
-          1
-        ],
-        [
-          "Тёмный сплав",
-          2
-        ],
-        [
-          "Аметист",
-          22
-        ],
-        [
-          "/ Стихийная книга",
-          1
-        ],
-        [
-          "Осколок бездны",
-          6
         ]
       ],
       "amount": 1,
@@ -2610,28 +1751,28 @@
     },
     {
       "id": "futuristic_boots_t3",
-      "name": "Futuristic Boots",
+      "name": "Ботинки Футуристик",
       "fee": 1600,
       "station": "armor",
       "ingredients": [
         [
-          "Runic Boots",
+          "elitecreatures:runic_animated-boots",
           1
         ],
         [
-          "Тёмный сплав",
+          "NETHERITE_INGOT",
           1
         ],
         [
-          "Аметист",
+          "AMETHYST_SHARD",
           20
         ],
         [
-          "/ Стихийная книга",
+          "pack1:pack1_thunder_book",
           1
         ],
         [
-          "Осколок бездны",
+          "ore_t3",
           4
         ]
       ],
@@ -2641,6 +1782,2640 @@
         "Аркана": 4,
         "Броня": 3
       }
+    },
+    {
+      "id": "heavenly_chestplate_t3",
+      "name": "Нагрудник Небесного",
+      "fee": 2400,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-chestplate",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          4
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "roman_chestplate_t3",
+      "name": "Нагрудник Римского",
+      "fee": 2400,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-chestplate",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "IRON_BLOCK",
+          6
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "thai_lotus_chestplate_t3",
+      "name": "Нагрудник Тайского лотоса",
+      "fee": 2400,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-chestplate",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "AMETHYST_SHARD",
+          24
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Аркана": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "futuristic_chestplate_t3",
+      "name": "Нагрудник Футуристик",
+      "fee": 2400,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-chestplate",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "AMETHYST_SHARD",
+          24
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Аркана": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "heavenly_leggings_t3",
+      "name": "Поножи Небесного",
+      "fee": 2000,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-leggings",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "roman_leggings_t3",
+      "name": "Поножи Римского",
+      "fee": 2000,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-leggings",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "IRON_BLOCK",
+          5
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "thai_lotus_leggings_t3",
+      "name": "Поножи Тайского лотоса",
+      "fee": 2000,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-leggings",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "AMETHYST_SHARD",
+          22
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Аркана": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "futuristic_leggings_t3",
+      "name": "Поножи Футуристик",
+      "fee": 2000,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-leggings",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "AMETHYST_SHARD",
+          22
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Аркана": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "futuristic_combat_helmet_t3",
+      "name": "Футуристический шлем III",
+      "fee": 1600,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-helmet",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "ore_t3",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "heavenly_helmet_t3",
+      "name": "Шлем Небесного",
+      "fee": 1600,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-helmet",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "roman_helmet_t3",
+      "name": "Шлем Римского",
+      "fee": 1600,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-helmet",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          1
+        ],
+        [
+          "IRON_BLOCK",
+          4
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "armor_t2_crafted": 2,
+        "Металл": 4,
+        "Броня": 3
+      }
+    },
+    {
+      "id": "thai_combat_helmet_t3",
+      "name": "Шлем тайского лотоса III",
+      "fee": 1600,
+      "station": "armor",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-helmet",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "ore_t3",
+          4
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "heavenly_greatsword_t3",
+      "name": "Небесный двуручник",
+      "fee": 2400,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-sword",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          4
+        ],
+        [
+          "IRON_BLOCK",
+          6
+        ],
+        [
+          "pack1:pack1_fire_book",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 4,
+        "Аркана": 4,
+        "Клинки": 3
+      }
+    },
+    {
+      "id": "heavenly_sword_t3",
+      "name": "Небесный меч",
+      "fee": 2400,
+      "station": "blades",
+      "ingredients": [
+        [
+          "nazgul_weaponry_vol_7:nether_star_sword",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "pack1:pack1_fire_rune",
+          2
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 4,
+        "Аркана": 4,
+        "Клинки": 3
+      }
+    },
+    {
+      "id": "runic_greatsword_t3",
+      "name": "Рунный двуручник",
+      "fee": 2400,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-sword",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "IRON_BLOCK",
+          4
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          2
+        ],
+        [
+          "ore_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Металл": 4,
+        "Аркана": 4,
+        "Клинки": 3
+      }
+    },
+    {
+      "id": "thai_lotus_bow_t3",
+      "name": "Лук Лотоса",
+      "fee": 2400,
+      "station": "bows",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-bow",
+          1
+        ],
+        [
+          "STRING",
+          32
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "bows_t2_crafted": 2,
+        "Аркана": 4,
+        "Луки": 3
+      }
+    },
+    {
+      "id": "heavenly_bow_t3",
+      "name": "Небесный лук",
+      "fee": 2400,
+      "station": "bows",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-bow",
+          1
+        ],
+        [
+          "STRING",
+          24
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "bows_t2_crafted": 1,
+        "Аркана": 4,
+        "Луки": 3
+      }
+    },
+    {
+      "id": "futuristic_bow_t3",
+      "name": "Футуристический лук",
+      "fee": 2400,
+      "station": "bows",
+      "ingredients": [
+        [
+          "elitecreatures:vinland_animated_weapon-bow",
+          1
+        ],
+        [
+          "STRING",
+          32
+        ],
+        [
+          "REDSTONE_BLOCK",
+          4
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "NETHERITE_INGOT",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "bows_t2_crafted": 2,
+        "Металл": 4,
+        "Луки": 3
+      }
+    },
+    {
+      "id": "thai_lotus_crossbow_t3",
+      "name": "Арбалет Лотоса",
+      "fee": 2400,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-crossbow",
+          1
+        ],
+        [
+          "ARROW",
+          48
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "ore_t3",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "crossbows_t2_crafted": 1,
+        "Металл": 4,
+        "Арбалеты": 3
+      }
+    },
+    {
+      "id": "heavenly_crossbow_t3",
+      "name": "Небесный арбалет",
+      "fee": 2400,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-crossbow",
+          1
+        ],
+        [
+          "ARROW",
+          48
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "ore_t3",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "crossbows_t2_crafted": 1,
+        "Металл": 4,
+        "Арбалеты": 3
+      }
+    },
+    {
+      "id": "heavenly_shield_t3",
+      "name": "Небесный щит",
+      "fee": 2400,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-shield",
+          1
+        ],
+        [
+          "SHIELD",
+          2
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "ore_t3",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "shields_t2_crafted": 1,
+        "Металл": 4,
+        "Щиты": 3
+      }
+    },
+    {
+      "id": "roman_shield_t3",
+      "name": "Римский щит",
+      "fee": 2400,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:vinland_animated_weapon-shield",
+          1
+        ],
+        [
+          "SHIELD",
+          2
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "IRON_BLOCK",
+          6
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "ore_t3",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "shields_t2_crafted": 2,
+        "Металл": 4,
+        "Щиты": 3
+      }
+    },
+    {
+      "id": "thai_lotus_shield_t3",
+      "name": "Щит Лотоса",
+      "fee": 2400,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-shield",
+          1
+        ],
+        [
+          "SHIELD",
+          2
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "NETHER_STAR",
+          1
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "ore_t3",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "shields_t2_crafted": 2,
+        "Аркана": 4,
+        "Щиты": 3
+      }
+    },
+    {
+      "id": "inferno_staff_t3",
+      "name": "Посох Императорского Пламени III",
+      "fee": 2400,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:ember_staff_t2",
+          1
+        ],
+        [
+          "pack1:pack1_fire_rune",
+          1
+        ],
+        [
+          "pack1:pack1_fire_book",
+          1
+        ],
+        [
+          "pack1:pack1_fire_element",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 4,
+        "Ткань": 4,
+        "Аркана": 4,
+        "Посохи": 3
+      }
+    },
+    {
+      "id": "glacier_staff_t3",
+      "name": "Посох Ледяного Прилива III",
+      "fee": 2400,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:tide_staff_t2",
+          1
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_water_book",
+          1
+        ],
+        [
+          "pack1:pack1_water_element",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 4,
+        "Ткань": 4,
+        "Аркана": 4,
+        "Посохи": 3
+      }
+    },
+    {
+      "id": "thunder_staff_t3",
+      "name": "Посох Рунической Грозы III",
+      "fee": 2400,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:storm_staff_t2",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_element",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ]
+      ],
+      "amount": 1,
+      "requires": {
+        "Древесина": 4,
+        "Ткань": 4,
+        "Аркана": 4,
+        "Посохи": 3
+      }
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-boots_t4",
+      "name": "Закалённый: Ботинки Небесного IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-boots",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_boots_t4",
+      "name": "Закалённый: Ботинки Римского IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_boots",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotusboots_t4",
+      "name": "Закалённый: Ботинки Тайского лотоса IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotusboots",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicboots_t4",
+      "name": "Закалённый: Ботинки Футуристик IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "futuristic:futuristicboots",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t4",
+      "name": "Закалённый: Нагрудник Небесного IV",
+      "fee": 3600,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-chestplate",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t4",
+      "name": "Закалённый: Нагрудник Римского IV",
+      "fee": 3600,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_chestplate",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotuschestplate_t4",
+      "name": "Закалённый: Нагрудник Тайского лотоса IV",
+      "fee": 3600,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotuschestplate",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicchestplate_t4",
+      "name": "Закалённый: Нагрудник Футуристик IV",
+      "fee": 3600,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "futuristic:futuristicchestplate",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-leggings_t4",
+      "name": "Закалённый: Поножи Небесного IV",
+      "fee": 3000,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-leggings",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_leggings_t4",
+      "name": "Закалённый: Поножи Римского IV",
+      "fee": 3000,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_leggings",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotusleggings_t4",
+      "name": "Закалённый: Поножи Тайского лотоса IV",
+      "fee": 3000,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotusleggings",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicleggings_t4",
+      "name": "Закалённый: Поножи Футуристик IV",
+      "fee": 3000,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "futuristic:futuristicleggings",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristic_combat_helmet_t4",
+      "name": "Закалённый: Футуристический шлем IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "futuristic:futuristic_combat_helmet_t3",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-helmet_t4",
+      "name": "Закалённый: Шлем Небесного IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-helmet",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t4",
+      "name": "Закалённый: Шлем Римского IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_helmet1",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_combat_helmet_t4",
+      "name": "Закалённый: Шлем тайского лотоса IV",
+      "fee": 2400,
+      "station": "armor",
+      "section": "armor_t4",
+      "ingredients": [
+        [
+          "thai_lotus:thai_combat_helmet_t3",
+          1
+        ],
+        [
+          "ore_t3",
+          4
+        ],
+        [
+          "pack1:pack1_bandage",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-sword_t4",
+      "name": "Закалённый: Небесный меч IV",
+      "fee": 3600,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-sword",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "IRON_NUGGET",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_runic_animated-greatsword_t4",
+      "name": "Закалённый: Рунный двуручник IV",
+      "fee": 3600,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-greatsword",
+          1
+        ],
+        [
+          "ore_t3",
+          6
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "IRON_NUGGET",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-bow_t4",
+      "name": "Закалённый: Небесный лук IV",
+      "fee": 3600,
+      "station": "bows",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-bow",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-crossbow_t4",
+      "name": "Закалённый: Небесный арбалет IV",
+      "fee": 3600,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-crossbow",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          1
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-shield_t4",
+      "name": "Закалённый: Небесный щит IV",
+      "fee": 3600,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-shield",
+          1
+        ],
+        [
+          "ore_t3",
+          3
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_shield_t4",
+      "name": "Закалённый: Римский щит IV",
+      "fee": 3600,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_shield",
+          1
+        ],
+        [
+          "ore_t3",
+          3
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotus_shield_t4",
+      "name": "Закалённый: Щит Лотоса IV",
+      "fee": 3600,
+      "station": "shields",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotus_shield",
+          1
+        ],
+        [
+          "ore_t3",
+          3
+        ],
+        [
+          "wood_t3",
+          3
+        ],
+        [
+          "NETHERITE_INGOT",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_inferno_staff_t4",
+      "name": "Закалённый: Посох Императорского Пламени IV",
+      "fee": 3600,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:inferno_staff_t3",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ],
+        [
+          "pack1:pack1_fire_rune",
+          1
+        ],
+        [
+          "pack1:pack1_fire_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_glacier_staff_t4",
+      "name": "Закалённый: Посох Ледяного Прилива IV",
+      "fee": 3600,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:glacier_staff_t3",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_water_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_thunder_staff_t4",
+      "name": "Закалённый: Посох Рунической Грозы IV",
+      "fee": 3600,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:thunder_staff_t3",
+          1
+        ],
+        [
+          "wood_t3",
+          6
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          1
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-boots_t5",
+      "name": "Изначальный: Ботинки Небесного V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-boots_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_boots_t5",
+      "name": "Изначальный: Ботинки Римского V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_boots_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotusboots_t5",
+      "name": "Изначальный: Ботинки Тайского лотоса V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotusboots_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicboots_t5",
+      "name": "Изначальный: Ботинки Футуристик V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "futuristic:futuristicboots_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t5",
+      "name": "Изначальный: Нагрудник Небесного V",
+      "fee": 5200,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-chestplate_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t5",
+      "name": "Изначальный: Нагрудник Римского V",
+      "fee": 5200,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_chestplate_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotuschestplate_t5",
+      "name": "Изначальный: Нагрудник Тайского лотоса V",
+      "fee": 5200,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotuschestplate_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicchestplate_t5",
+      "name": "Изначальный: Нагрудник Футуристик V",
+      "fee": 5200,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "futuristic:futuristicchestplate_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-leggings_t5",
+      "name": "Изначальный: Поножи Небесного V",
+      "fee": 4300,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-leggings_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_leggings_t5",
+      "name": "Изначальный: Поножи Римского V",
+      "fee": 4300,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_leggings_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotusleggings_t5",
+      "name": "Изначальный: Поножи Тайского лотоса V",
+      "fee": 4300,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotusleggings_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristicleggings_t5",
+      "name": "Изначальный: Поножи Футуристик V",
+      "fee": 4300,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "futuristic:futuristicleggings_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_futuristic_futuristic_combat_helmet_t5",
+      "name": "Изначальный: Футуристический шлем V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "futuristic:futuristic_combat_helmet_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-helmet_t5",
+      "name": "Изначальный: Шлем Небесного V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-helmet_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t5",
+      "name": "Изначальный: Шлем Римского V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_helmet1_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_combat_helmet_t5",
+      "name": "Изначальный: Шлем тайского лотоса V",
+      "fee": 3500,
+      "station": "armor",
+      "section": "armor_t5",
+      "ingredients": [
+        [
+          "thai_lotus:thai_combat_helmet_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          7
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-sword_t5",
+      "name": "Изначальный: Небесный меч V",
+      "fee": 5200,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-sword_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          10
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "IRON_NUGGET",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_runic_animated-greatsword_t5",
+      "name": "Изначальный: Рунный двуручник V",
+      "fee": 5200,
+      "station": "blades",
+      "ingredients": [
+        [
+          "elitecreatures:runic_animated-greatsword_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          10
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "IRON_NUGGET",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-bow_t5",
+      "name": "Изначальный: Небесный лук V",
+      "fee": 5200,
+      "station": "bows",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-bow_t4",
+          1
+        ],
+        [
+          "wood_t3",
+          10
+        ],
+        [
+          "pack1:pack1_bandage",
+          3
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-crossbow_t5",
+      "name": "Изначальный: Небесный арбалет V",
+      "fee": 5200,
+      "station": "crossbows",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-crossbow_t4",
+          1
+        ],
+        [
+          "wood_t3",
+          10
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_heavenly_emperor_animated-shield_t5",
+      "name": "Изначальный: Небесный щит V",
+      "fee": 5200,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:heavenly_emperor_animated-shield_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          5
+        ],
+        [
+          "wood_t3",
+          5
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_elitecreatures_fantasy_roman_warrior_shield_t5",
+      "name": "Изначальный: Римский щит V",
+      "fee": 5200,
+      "station": "shields",
+      "ingredients": [
+        [
+          "elitecreatures:fantasy_roman_warrior_shield_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          5
+        ],
+        [
+          "wood_t3",
+          5
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_thai_lotus_thai_lotus_shield_t5",
+      "name": "Изначальный: Щит Лотоса V",
+      "fee": 5200,
+      "station": "shields",
+      "ingredients": [
+        [
+          "thai_lotus:thai_lotus_shield_t4",
+          1
+        ],
+        [
+          "ore_t3",
+          5
+        ],
+        [
+          "wood_t3",
+          5
+        ],
+        [
+          "NETHERITE_INGOT",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_inferno_staff_t5",
+      "name": "Изначальный: Посох Императорского Пламени V",
+      "fee": 5200,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:inferno_staff_t4",
+          1
+        ],
+        [
+          "wood_t3",
+          10
+        ],
+        [
+          "pack1:pack1_fire_rune",
+          2
+        ],
+        [
+          "pack1:pack1_fire_book",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_glacier_staff_t5",
+      "name": "Изначальный: Посох Ледяного Прилива V",
+      "fee": 5200,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:glacier_staff_t4",
+          1
+        ],
+        [
+          "wood_t3",
+          10
+        ],
+        [
+          "pack1:pack1_water_rune",
+          2
+        ],
+        [
+          "pack1:pack1_water_book",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "gear_lumiko_magic_branch_thunder_staff_t5",
+      "name": "Изначальный: Посох Рунической Грозы V",
+      "fee": 5200,
+      "station": "staffs",
+      "ingredients": [
+        [
+          "lumiko_magic_branch:thunder_staff_t4",
+          1
+        ],
+        [
+          "wood_t3",
+          10
+        ],
+        [
+          "pack1:pack1_thunder_rune",
+          2
+        ],
+        [
+          "pack1:pack1_thunder_book",
+          3
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "sakura_light_boots_t1",
+      "name": "Ботинки сакуры I",
+      "fee": 200,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "LEATHER",
+          2
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "sakura_light_chest_t1",
+      "name": "Нагрудник сакуры I",
+      "fee": 300,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "LEATHER",
+          5
+        ],
+        [
+          "IRON_INGOT",
+          16
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          12
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "sakura_light_helmet_t1",
+      "name": "Шлем сакуры I",
+      "fee": 200,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "LEATHER",
+          2
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "sakura_light_leggings_t1",
+      "name": "Поножи сакуры I",
+      "fee": 250,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "LEATHER",
+          4
+        ],
+        [
+          "IRON_INGOT",
+          14
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          10
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_boots_t1",
+      "name": "Ботинки тайского лотоса I",
+      "fee": 200,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "WHITE_WOOL",
+          2
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_chest_t1",
+      "name": "Нагрудник тайского лотоса I",
+      "fee": 300,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "WHITE_WOOL",
+          5
+        ],
+        [
+          "IRON_INGOT",
+          16
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          12
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_helmet_t1",
+      "name": "Шлем тайского лотоса I",
+      "fee": 200,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "WHITE_WOOL",
+          2
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_leggings_t1",
+      "name": "Поножи тайского лотоса I",
+      "fee": 250,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "WHITE_WOOL",
+          4
+        ],
+        [
+          "IRON_INGOT",
+          14
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          10
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_boots_t2",
+      "name": "Ботинки тайского лотоса II",
+      "fee": 600,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "thai_lotus:thai_light_boots_t1",
+          1
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_chest_t2",
+      "name": "Нагрудник тайского лотоса II",
+      "fee": 900,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "thai_lotus:thai_light_chest_t1",
+          1
+        ],
+        [
+          "IRON_INGOT",
+          16
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          12
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_helmet_t2",
+      "name": "Шлем тайского лотоса II",
+      "fee": 600,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "thai_lotus:thai_light_helmet_t1",
+          1
+        ],
+        [
+          "IRON_INGOT",
+          8
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          8
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
+    },
+    {
+      "id": "thai_light_leggings_t2",
+      "name": "Поножи тайского лотоса II",
+      "fee": 750,
+      "station": "armor",
+      "section": "armor_light",
+      "ingredients": [
+        [
+          "thai_lotus:thai_light_leggings_t1",
+          1
+        ],
+        [
+          "IRON_INGOT",
+          14
+        ],
+        [
+          "pack1:pack1_water_rune",
+          1
+        ],
+        [
+          "pack1:pack1_blue_petal",
+          10
+        ],
+        [
+          "pack1:pack1_bandage",
+          2
+        ]
+      ],
+      "amount": 1,
+      "requires": null
     }
-  ]
+  ],
+  "stationSections": {
+    "armor": {
+      "armor_light": "Дополнительные комплекты",
+      "armor_t4": "Броня T4",
+      "armor_t5": "Броня T5"
+    }
+  }
 }

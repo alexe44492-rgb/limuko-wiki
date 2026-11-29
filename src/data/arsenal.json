@@ -1,6 +1,218 @@
 {
   "items": [
     {
+      "id": "frostbite_set:frostbiteboots",
+      "name": "Ботинки Ледяного",
+      "tier": "T1",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "frostbite",
+      "armor_piece": "boots",
+      "recipe_key": "frostbite_boots_t1",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Frostbite",
+        "Пассив 2+: −6% входящего урона"
+      ],
+      "stats": "Броня 2; прочность брони 0",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "frostbite_set:frostbitechestplate",
+      "name": "Нагрудник Ледяного",
+      "tier": "T1",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "frostbite",
+      "armor_piece": "chest",
+      "recipe_key": "frostbite_chestplate_t1",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Frostbite",
+        "Пассив 2+: −6% входящего урона"
+      ],
+      "stats": "Броня 6; прочность брони 0",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "frostbite_set:frostbiteleggings",
+      "name": "Поножи Ледяного",
+      "tier": "T1",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "frostbite",
+      "armor_piece": "leggings",
+      "recipe_key": "frostbite_leggings_t1",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Frostbite",
+        "Пассив 2+: −6% входящего урона"
+      ],
+      "stats": "Броня 5; прочность брони 0",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "frostbite_set:frostbitehelmet",
+      "name": "Шлем Ледяного",
+      "tier": "T1",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "frostbite",
+      "armor_piece": "helmet",
+      "recipe_key": "frostbite_helmet_t1",
+      "icon": "frostbitehelmet",
+      "abilities": [
+        "Сет: тяжёлая Frostbite",
+        "Пассив 2+: −6% входящего урона"
+      ],
+      "stats": "Броня 2; прочность брони 0",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "nazgul_weaponry_vol_7:magma_blade",
+      "name": "Клинок Магмы",
+      "tier": "T1",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "magma_blade_t1",
+      "icon": null,
+      "abilities": [
+        "▸ Разлом: рывок и удар",
+        "▸ Вспышка: удар по цели",
+        "▸ Взрыв: удар по цели",
+        "Пассив: Каждое попадание:"
+      ],
+      "stats": "7 HP, 1.6 уд/с"
+    },
+    {
+      "id": "nazgul_weaponry_vol_7:skulk_sword",
+      "name": "Клинок Скулка",
+      "tier": "T1",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "skulk_sword_t1",
+      "icon": null,
+      "abilities": [
+        "▸ Эхо: удар по цели",
+        "▸ Метка: удар по цели",
+        "▸ Волна: удар и замедление",
+        "Пассив: Каждое попадание: Слабость I"
+      ],
+      "stats": "7 HP, 1.6 уд/с"
+    },
+    {
+      "id": "frostbite_set:frostbite_sword",
+      "name": "Ледяной меч",
+      "tier": "T1",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "frostbite_sword_t1",
+      "icon": "frostbite_sword",
+      "abilities": [
+        "▸ Осколок: удар и замедление",
+        "▸ Мороз: удар и замедление",
+        "▸ Нова: удар и замедление",
+        "Пассив: касание — Замедление II"
+      ],
+      "stats": "7 HP, 1.6 уд/с"
+    },
+    {
+      "id": "frostbite_set:frostbite_bow",
+      "name": "Ледяной лук",
+      "tier": "T1",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "frostbite_bow_t1",
+      "icon": null,
+      "abilities": [
+        "▸ Ледяной осколок: удар и замедление",
+        "▸ Град: удар по цели",
+        "▸ Метель: удар и замедление",
+        "Пассив: скорость стрел +0.0%"
+      ],
+      "stats": "8 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "frostbite_set:frostbite_crossbow",
+      "name": "Ледяной арбалет",
+      "tier": "T1",
+      "category": "crossbows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "frostbite_crossbow_t1",
+      "icon": null,
+      "abilities": [
+        "▸ Ледяной болт: удар по цели",
+        "▸ Раскол: удар и замедление",
+        "▸ Ледяная тюрьма: удар по цели",
+        "Пассив: скорость болта +60.0%"
+      ],
+      "stats": "10 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "frostbite_set:frostbite_shield",
+      "name": "Ледяной щит",
+      "tier": "T1",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "frostbite_shield_t1",
+      "icon": "frostbite_shield",
+      "abilities": [
+        "▸ Импульс: удар и замедление",
+        "▸ Бастион: удар и замедление",
+        "▸ Нова: удар и замедление",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 5 HP; каст с любой руки"
+    },
+    {
+      "id": "pack1:pack1_water_staff",
+      "name": "Базовый водный посох I",
+      "tier": "T1",
+      "category": "staffs",
+      "role": "Хил",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "water_staff_t1",
+      "icon": "water_staff",
+      "abilities": [
+        "▸ Источник: зона лечения",
+        "▸ Ледяное копьё: ледяной снаряд",
+        "▸ Приливная волна: волна и лечение",
+        "Пассив: книга/руна во второй руке"
+      ],
+      "stats": "ЛКМ 4.95 HP PvE; магия ×1, КД ×1; лимит 14/14 HP PvE/PvP"
+    },
+    {
+      "id": "pack1:pack1_thunder_staff",
+      "name": "Базовый грозовой посох I",
+      "tier": "T1",
+      "category": "staffs",
+      "role": "Контроль",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "thunder_staff_t1",
+      "icon": "thunder_staff",
+      "abilities": [
+        "▸ Удар молнии: молния, замедление",
+        "▸ Цепная дуга: цепные удары",
+        "▸ Штормовое поле: грозовая зона",
+        "Пассив: книга/руна во второй руке"
+      ],
+      "stats": "ЛКМ 4.95 HP PvE; магия ×1, КД ×1; лимит 14/14 HP PvE/PvP"
+    },
+    {
       "id": "pack1:pack1_fire_staff",
       "name": "Базовый огненный посох I",
       "tier": "T1",
@@ -15,7 +227,324 @@
         "▸ Стена пламени: стена огня",
         "▸ Инферно: огненная зона",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 5.5 HP PvE; магия ×1, КД ×1; лимит 14/14 HP PvE/PvP"
+    },
+    {
+      "id": "elitecreatures:runic_animated-boots",
+      "name": "Ботинки Рунного",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "runic",
+      "armor_piece": "boots",
+      "recipe_key": "runic_boots_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Runic",
+        "Пассив 2+: −8% урона; +6% ближнего"
+      ],
+      "stats": "Броня 3; прочность брони 0.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:sakura_boots",
+      "name": "Ботинки Сакуры",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "sakura",
+      "armor_piece": "boots",
+      "recipe_key": "sakura_boots_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Sakura",
+        "Пассив 2+: Скорость I"
+      ],
+      "stats": "Броня 3; прочность брони 0.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:runic_animated-chestplate",
+      "name": "Нагрудник Рунного",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "runic",
+      "armor_piece": "chest",
+      "recipe_key": "runic_chestplate_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Runic",
+        "Пассив 2+: −8% урона; +6% ближнего"
+      ],
+      "stats": "Броня 6; прочность брони 0.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:sakura_chestplate",
+      "name": "Нагрудник Сакуры",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "sakura",
+      "armor_piece": "chest",
+      "recipe_key": "sakura_chestplate_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Sakura",
+        "Пассив 2+: Скорость I"
+      ],
+      "stats": "Броня 6; прочность брони 0.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:runic_animated-leggings",
+      "name": "Поножи Рунного",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "runic",
+      "armor_piece": "leggings",
+      "recipe_key": "runic_leggings_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Runic",
+        "Пассив 2+: −8% урона; +6% ближнего"
+      ],
+      "stats": "Броня 5; прочность брони 0.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:sakura_leggings",
+      "name": "Поножи Сакуры",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "sakura",
+      "armor_piece": "leggings",
+      "recipe_key": "sakura_leggings_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Sakura",
+        "Пассив 2+: Скорость I"
+      ],
+      "stats": "Броня 5; прочность брони 0.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:runic_animated-helmet",
+      "name": "Шлем Рунного",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "runic",
+      "armor_piece": "helmet",
+      "recipe_key": "runic_helmet_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Runic",
+        "Пассив 2+: −8% урона; +6% ближнего"
+      ],
+      "stats": "Броня 3; прочность брони 0.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:sakura_helmet",
+      "name": "Шлем Сакуры",
+      "tier": "T2",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "sakura",
+      "armor_piece": "helmet",
+      "recipe_key": "sakura_helmet_t2",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Sakura",
+        "Пассив 2+: Скорость I"
+      ],
+      "stats": "Броня 3; прочность брони 0.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "nazgul_weaponry_vol_7:nether_star_sword",
+      "name": "Меч Незер-звезды",
+      "tier": "T2",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "nether_star_sword_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Выпад: рывок и удар",
+        "▸ Звёздная волна: удар по области",
+        "▸ Падение звезды: удар по области",
+        "Пассив: Каждое попадание: +1.1×тир"
+      ],
+      "stats": "8.5 HP, 1.6 уд/с"
+    },
+    {
+      "id": "elitecreatures:runic_animated-sword",
+      "name": "Рунный меч",
+      "tier": "T2",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "runic_sword_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Рунический рез: удар по области",
+        "▸ Рунический круг: удар по области",
+        "▸ Импульс: удар по области",
+        "Пассив: Каждое попадание: +1.25×тир"
+      ],
+      "stats": "8.5 HP, 1.6 уд/с"
+    },
+    {
+      "id": "nazgul_weaponry_vol_7:soul_binder",
+      "name": "Связующий души",
+      "tier": "T2",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "soul_binder_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Клеймо: удар по цели",
+        "▸ Высасывание: лечение союзников",
+        "▸ Круг душ: лечение союзников",
+        "Пассив: Каждое попадание: лечит"
+      ],
+      "stats": "8.5 HP, 1.6 уд/с"
+    },
+    {
+      "id": "elitecreatures:vinland_animated_weapon-bow",
+      "name": "Винландский лук",
+      "tier": "T2",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "vinland_bow_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Дальний выстрел: удар по цели",
+        "▸ Залп: удар по цели",
+        "▸ Метка охотника: удар по цели",
+        "Пассив: скорость стрел +180.0%"
+      ],
+      "stats": "10 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:sakura_bow",
+      "name": "Лук Сакуры",
+      "tier": "T2",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "sakura_bow_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Лепесток: удар по цели",
+        "▸ Цветение: удар по цели",
+        "▸ Танец: удар по цели",
+        "Пассив: скорость стрел +180.0%"
+      ],
+      "stats": "10 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:runic_animated-bow",
+      "name": "Рунный лук",
+      "tier": "T2",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "runic_bow_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Пробой: удар по цели",
+        "▸ Рунический взрыв: удар по цели",
+        "▸ Метка: удар по цели",
+        "Пассив: скорость стрел +180.0%"
+      ],
+      "stats": "10 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:runic_animated-crossbow",
+      "name": "Рунный арбалет",
+      "tier": "T2",
+      "category": "crossbows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "runic_crossbow_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Рунический болт: удар по цели",
+        "▸ Цепь: цепной удар",
+        "▸ Сигил: удар по цели",
+        "Пассив: скорость болта +276.0%"
+      ],
+      "stats": "12 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:vinland_animated_weapon-shield",
+      "name": "Винландский щит",
+      "tier": "T2",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "vinland_shield_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Страж: удар по цели",
+        "▸ Таран: рывок и удар",
+        "▸ Оберег: удар по цели",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 6 HP; каст с любой руки"
+    },
+    {
+      "id": "elitecreatures:runic_animated-shield",
+      "name": "Рунный щит",
+      "tier": "T2",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "runic_shield_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Оберег: удар по цели",
+        "▸ Импульс: удар по области",
+        "▸ Сигил: удар по области",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 6 HP; каст с любой руки"
+    },
+    {
+      "id": "elitecreatures:sakura_shield",
+      "name": "Щит Сакуры",
+      "tier": "T2",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "sakura_shield_t2",
+      "icon": null,
+      "abilities": [
+        "▸ Лепестки: удар по области",
+        "▸ Шаг: рывок и удар",
+        "▸ Сигил: удар по области",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 6 HP; каст с любой руки"
     },
     {
       "id": "lumiko_magic_branch:ember_staff_t2",
@@ -33,7 +562,8 @@
         "▸ Инферно: огненная зона",
         "▸ Метеоритный дождь: метеорит",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 9 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_tier2_staves:fire_staff_t2",
@@ -43,7 +573,7 @@
       "role": "Урон",
       "armor_set": null,
       "armor_piece": null,
-      "recipe_key": "staff_t2_fire",
+      "recipe_key": null,
       "icon": null,
       "abilities": [
         "▸ Пирозаряд: снаряд, взрыв, поджог",
@@ -51,42 +581,8 @@
         "▸ Инферно: огненная зона",
         "▸ Метеоритный дождь: метеорит",
         "Пассив: книга/руна во второй руке"
-      ]
-    },
-    {
-      "id": "lumiko_magic_branch:inferno_staff_t3",
-      "name": "Посох Императорского Пламени III",
-      "tier": "T3",
-      "category": "staffs",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "inferno_staff_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Пирозаряд: снаряд, взрыв, поджог",
-        "▸ Стена пламени: стена огня",
-        "▸ Инферно: огненная зона",
-        "▸ Метеоритный дождь: метеорит",
-        "Пассив: книга/руна во второй руке"
-      ]
-    },
-    {
-      "id": "pack1:pack1_water_staff",
-      "name": "Базовый водный посох I",
-      "tier": "T1",
-      "category": "staffs",
-      "role": "Хил",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "water_staff_t1",
-      "icon": "water_staff",
-      "abilities": [
-        "▸ Источник: зона лечения",
-        "▸ Ледяное копьё: ледяной снаряд",
-        "▸ Приливная волна: волна и лечение",
-        "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 9 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_magic_branch:tide_staff_t2",
@@ -104,7 +600,8 @@
         "▸ Приливная волна: волна и лечение",
         "▸ Очищающий дождь: дождь лечит пати",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 8.1 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_tier2_staves:water_staff_t2",
@@ -114,7 +611,7 @@
       "role": "Хил",
       "armor_set": null,
       "armor_piece": null,
-      "recipe_key": "staff_t2_water",
+      "recipe_key": null,
       "icon": null,
       "abilities": [
         "▸ Источник: зона лечения",
@@ -122,42 +619,8 @@
         "▸ Приливная волна: волна и лечение",
         "▸ Очищающий дождь: дождь лечит пати",
         "Пассив: книга/руна во второй руке"
-      ]
-    },
-    {
-      "id": "lumiko_magic_branch:glacier_staff_t3",
-      "name": "Посох Ледяного Прилива III",
-      "tier": "T3",
-      "category": "staffs",
-      "role": "Хил",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "glacier_staff_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Источник: зона лечения",
-        "▸ Ледяное копьё: ледяной снаряд",
-        "▸ Приливная волна: волна и лечение",
-        "▸ Очищающий дождь: дождь лечит пати",
-        "Пассив: книга/руна во второй руке"
-      ]
-    },
-    {
-      "id": "pack1:pack1_thunder_staff",
-      "name": "Базовый грозовой посох I",
-      "tier": "T1",
-      "category": "staffs",
-      "role": "Контроль",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "thunder_staff_t1",
-      "icon": "thunder_staff",
-      "abilities": [
-        "▸ Удар молнии: молния, замедление",
-        "▸ Цепная дуга: цепные удары",
-        "▸ Штормовое поле: грозовая зона",
-        "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 8.1 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_magic_branch:storm_staff_t2",
@@ -175,7 +638,8 @@
         "▸ Штормовое поле: грозовая зона",
         "▸ Статическая тюрьма: удержание целей",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 8.1 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_tier2_staves:storm_staff_t2",
@@ -185,7 +649,7 @@
       "role": "Контроль",
       "armor_set": null,
       "armor_piece": null,
-      "recipe_key": "staff_t2_thunder",
+      "recipe_key": null,
       "icon": null,
       "abilities": [
         "▸ Удар молнии: молния, замедление",
@@ -193,7 +657,506 @@
         "▸ Штормовое поле: грозовая зона",
         "▸ Статическая тюрьма: удержание целей",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 8.1 HP PvE; магия ×1.45, КД ×0.83; лимит 16/14 HP PvE/PvP"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-boots",
+      "name": "Ботинки Небесного",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "heavenly",
+      "armor_piece": "boots",
+      "recipe_key": "heavenly_boots_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Heavenly",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_boots",
+      "name": "Ботинки Римского",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "roman",
+      "armor_piece": "boots",
+      "recipe_key": "roman_boots_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Roman",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotusboots",
+      "name": "Ботинки Тайского лотоса",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "thai",
+      "armor_piece": "boots",
+      "recipe_key": "thai_lotus_boots_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: ткань Thai Lotus",
+        "Пассив 2+: шанс 15% на вампиризм"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicboots",
+      "name": "Ботинки Футуристик",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "futuristic",
+      "armor_piece": "boots",
+      "recipe_key": "futuristic_boots_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Futuristic",
+        "Пассив 2+: Скорость I; +10% стрелам"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-chestplate",
+      "name": "Нагрудник Небесного",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "heavenly",
+      "armor_piece": "chest",
+      "recipe_key": "heavenly_chestplate_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Heavenly",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 7; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_chestplate",
+      "name": "Нагрудник Римского",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "roman",
+      "armor_piece": "chest",
+      "recipe_key": "roman_chestplate_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Roman",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 7; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotuschestplate",
+      "name": "Нагрудник Тайского лотоса",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "thai",
+      "armor_piece": "chest",
+      "recipe_key": "thai_lotus_chestplate_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: ткань Thai Lotus",
+        "Пассив 2+: шанс 15% на вампиризм"
+      ],
+      "stats": "Броня 7; прочность брони 1",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicchestplate",
+      "name": "Нагрудник Футуристик",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "futuristic",
+      "armor_piece": "chest",
+      "recipe_key": "futuristic_chestplate_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Futuristic",
+        "Пассив 2+: Скорость I; +10% стрелам"
+      ],
+      "stats": "Броня 7; прочность брони 1",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-leggings",
+      "name": "Поножи Небесного",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "heavenly",
+      "armor_piece": "leggings",
+      "recipe_key": "heavenly_leggings_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Heavenly",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 6; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_leggings",
+      "name": "Поножи Римского",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "roman",
+      "armor_piece": "leggings",
+      "recipe_key": "roman_leggings_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Roman",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 6; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotusleggings",
+      "name": "Поножи Тайского лотоса",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "thai",
+      "armor_piece": "leggings",
+      "recipe_key": "thai_lotus_leggings_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: ткань Thai Lotus",
+        "Пассив 2+: шанс 15% на вампиризм"
+      ],
+      "stats": "Броня 6; прочность брони 1",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicleggings",
+      "name": "Поножи Футуристик",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "futuristic",
+      "armor_piece": "leggings",
+      "recipe_key": "futuristic_leggings_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: лёгкая Futuristic",
+        "Пассив 2+: Скорость I; +10% стрелам"
+      ],
+      "stats": "Броня 6; прочность брони 1",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "futuristic:futuristic_combat_helmet_t3",
+      "name": "Футуристический шлем III",
+      "tier": "T3",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "futuristic_combat_helmet_t3",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-helmet",
+      "name": "Шлем Небесного",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "heavenly",
+      "armor_piece": "helmet",
+      "recipe_key": "heavenly_helmet_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Heavenly",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_helmet1",
+      "name": "Шлем Римского",
+      "tier": "T3",
+      "category": "armor",
+      "role": "none",
+      "armor_set": "roman",
+      "armor_piece": "helmet",
+      "recipe_key": "roman_helmet_t3",
+      "icon": null,
+      "abilities": [
+        "Сет: тяжёлая Roman",
+        "Пассив 2+: −12% входящего урона"
+      ],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_combat_helmet_t3",
+      "name": "Шлем тайского лотоса III",
+      "tier": "T3",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "thai_combat_helmet_t3",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-greatsword",
+      "name": "Небесный двуручник",
+      "tier": "T3",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "heavenly_greatsword_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Имперский удар: удар по области",
+        "▸ Широкая дуга: удар по области",
+        "▸ Правосудие: удар по области",
+        "Пассив: Каждое попадание: Свечение 50"
+      ],
+      "stats": "14 HP, 1 уд/с"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-sword",
+      "name": "Небесный меч",
+      "tier": "T3",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "heavenly_sword_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Рывок: рывок и удар",
+        "▸ Серия: удар по цели",
+        "▸ Небесная дуга: удар по области",
+        "Пассив: Каждое попадание: Свечение 50"
+      ],
+      "stats": "10 HP, 1.6 уд/с"
+    },
+    {
+      "id": "elitecreatures:runic_animated-greatsword",
+      "name": "Рунный двуручник",
+      "tier": "T3",
+      "category": "blades",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "runic_greatsword_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Клевец: удар по области",
+        "▸ Удар о землю: удар по области",
+        "▸ Буря: удар по области",
+        "Пассив: Каждое попадание: +1.25×тир"
+      ],
+      "stats": "14 HP, 1 уд/с"
+    },
+    {
+      "id": "thai_lotus:thai_lotus_bow",
+      "name": "Лук Лотоса",
+      "tier": "T3",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "thai_lotus_bow_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Лотос: лечение союзников",
+        "▸ Лотосовый дождь: удар по цели",
+        "▸ Расцвет: удар по цели",
+        "Пассив: скорость стрел +360.0%"
+      ],
+      "stats": "12 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-bow",
+      "name": "Небесный лук",
+      "tier": "T3",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "heavenly_bow_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Луч: удар по цели",
+        "▸ Световая волна: удар по цели",
+        "▸ Звездопад: удар по цели",
+        "Пассив: скорость стрел +360.0%"
+      ],
+      "stats": "12 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "futuristic:futuristic_bow",
+      "name": "Футуристический лук",
+      "tier": "T3",
+      "category": "bows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "futuristic_bow_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Плазма: удар по цели",
+        "▸ Гравитация: удар и замедление",
+        "▸ Перегрузка: удар по цели",
+        "Пассив: скорость стрел +360.0%"
+      ],
+      "stats": "12 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "thai_lotus:thai_lotus_crossbow",
+      "name": "Арбалет Лотоса",
+      "tier": "T3",
+      "category": "crossbows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "thai_lotus_crossbow_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Лотосовый болт: лечение союзников",
+        "▸ Расцвет-болт: удар по цели",
+        "▸ Лотосовая тюрьма: удар и замедление",
+        "Пассив: скорость болта +480.0%"
+      ],
+      "stats": "14 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-crossbow",
+      "name": "Небесный арбалет",
+      "tier": "T3",
+      "category": "crossbows",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "heavenly_crossbow_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Луч: удар по цели",
+        "▸ Взрыв: удар по цели",
+        "▸ Правосудие: удар по цели",
+        "Пассив: скорость болта +480.0%"
+      ],
+      "stats": "14 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-shield",
+      "name": "Небесный щит",
+      "tier": "T3",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "heavenly_shield_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Эгида: удар по цели",
+        "▸ Таран: рывок и удар",
+        "▸ Купол: удар по области",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 7 HP; каст с любой руки"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_shield",
+      "name": "Римский щит",
+      "tier": "T3",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "roman_shield_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Стена: удар по цели",
+        "▸ Удар щитом: рывок и удар",
+        "▸ Купол: удар по области",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 7 HP; каст с любой руки"
+    },
+    {
+      "id": "thai_lotus:thai_lotus_shield",
+      "name": "Щит Лотоса",
+      "tier": "T3",
+      "category": "shields",
+      "role": "Танк",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "thai_lotus_shield_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Исцеление: лечение союзников",
+        "▸ Цветение: лечение союзников",
+        "▸ Нова: удар и замедление",
+        "Пассив: нет отдельного эффекта"
+      ],
+      "stats": "Лимит активного урона 7 HP; каст с любой руки"
+    },
+    {
+      "id": "lumiko_magic_branch:inferno_staff_t3",
+      "name": "Посох Императорского Пламени III",
+      "tier": "T3",
+      "category": "staffs",
+      "role": "Урон",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "inferno_staff_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Пирозаряд: снаряд, взрыв, поджог",
+        "▸ Стена пламени: стена огня",
+        "▸ Инферно: огненная зона",
+        "▸ Метеоритный дождь: метеорит",
+        "Пассив: книга/руна во второй руке"
+      ],
+      "stats": "ЛКМ 11 HP PvE; магия ×1.8, КД ×0.76; лимит 18/14 HP PvE/PvP"
+    },
+    {
+      "id": "lumiko_magic_branch:glacier_staff_t3",
+      "name": "Посох Ледяного Прилива III",
+      "tier": "T3",
+      "category": "staffs",
+      "role": "Хил",
+      "armor_set": null,
+      "armor_piece": null,
+      "recipe_key": "glacier_staff_t3",
+      "icon": null,
+      "abilities": [
+        "▸ Источник: зона лечения",
+        "▸ Ледяное копьё: ледяной снаряд",
+        "▸ Приливная волна: волна и лечение",
+        "▸ Очищающий дождь: дождь лечит пати",
+        "Пассив: книга/руна во второй руке"
+      ],
+      "stats": "ЛКМ 9.9 HP PvE; магия ×1.8, КД ×0.76; лимит 18/14 HP PvE/PvP"
     },
     {
       "id": "lumiko_magic_branch:thunder_staff_t3",
@@ -211,856 +1174,756 @@
         "▸ Штормовое поле: грозовая зона",
         "▸ Статическая тюрьма: удержание целей",
         "Пассив: книга/руна во второй руке"
-      ]
+      ],
+      "stats": "ЛКМ 9.9 HP PvE; магия ×1.8, КД ×0.76; лимит 18/14 HP PvE/PvP"
     },
     {
-      "id": "nazgul_weaponry_vol_7:magma_blade",
-      "name": "Клинок Магмы",
-      "tier": "T1",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "magma_blade_t1",
+      "id": "elitecreatures:heavenly_emperor_animated-boots_t4",
+      "name": "Закалённый: Ботинки Небесного IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-boots_t4",
       "icon": null,
-      "abilities": [
-        "▸ Разлом: рывок и удар",
-        "▸ Вспышка: удар по цели",
-        "▸ Взрыв: удар по цели",
-        "Пассив: Каждое попадание:"
-      ]
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Латы"
     },
     {
-      "id": "nazgul_weaponry_vol_7:skulk_sword",
-      "name": "Клинок Скулка",
-      "tier": "T1",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "skulk_sword_t1",
+      "id": "elitecreatures:fantasy_roman_warrior_boots_t4",
+      "name": "Закалённый: Ботинки Римского IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_boots_t4",
       "icon": null,
-      "abilities": [
-        "▸ Эхо: удар по цели",
-        "▸ Метка: удар по цели",
-        "▸ Волна: удар и замедление",
-        "Пассив: Каждое попадание: Слабость I"
-      ]
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Латы"
     },
     {
-      "id": "frostbite_set:frostbite_sword",
-      "name": "Ледяной меч",
-      "tier": "T1",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "frostbite_sword_t1",
-      "icon": "frostbite_sword",
-      "abilities": [
-        "▸ Осколок: удар и замедление",
-        "▸ Мороз: удар и замедление",
-        "▸ Нова: удар и замедление",
-        "Пассив: касание — Замедление II"
-      ]
-    },
-    {
-      "id": "nazgul_weaponry_vol_7:soul_binder",
-      "name": "Связующий души",
-      "tier": "T2",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "soul_binder_t2",
+      "id": "thai_lotus:thai_lotusboots_t4",
+      "name": "Закалённый: Ботинки Тайского лотоса IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotusboots_t4",
       "icon": null,
-      "abilities": [
-        "▸ Клеймо: удар по цели",
-        "▸ Высасывание: лечение союзников",
-        "▸ Круг душ: лечение союзников",
-        "Пассив: Каждое попадание: лечит"
-      ]
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Ткань"
     },
     {
-      "id": "nazgul_weaponry_vol_7:nether_star_sword",
-      "name": "Меч Незер-звезды",
-      "tier": "T2",
+      "id": "futuristic:futuristicboots_t4",
+      "name": "Закалённый: Ботинки Футуристик IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicboots_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-chestplate_t4",
+      "name": "Закалённый: Нагрудник Небесного IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_chestplate_t4",
+      "name": "Закалённый: Нагрудник Римского IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotuschestplate_t4",
+      "name": "Закалённый: Нагрудник Тайского лотоса IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotuschestplate_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 1.5",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicchestplate_t4",
+      "name": "Закалённый: Нагрудник Футуристик IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicchestplate_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 1.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-leggings_t4",
+      "name": "Закалённый: Поножи Небесного IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-leggings_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_leggings_t4",
+      "name": "Закалённый: Поножи Римского IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_leggings_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotusleggings_t4",
+      "name": "Закалённый: Поножи Тайского лотоса IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotusleggings_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 1.5",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicleggings_t4",
+      "name": "Закалённый: Поножи Футуристик IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicleggings_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 1.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "futuristic:futuristic_combat_helmet_t4",
+      "name": "Закалённый: Футуристический шлем IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "gear_futuristic_futuristic_combat_helmet_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-helmet_t4",
+      "name": "Закалённый: Шлем Небесного IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-helmet_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_helmet1_t4",
+      "name": "Закалённый: Шлем Римского IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_combat_helmet_t4",
+      "name": "Закалённый: Шлем тайского лотоса IV",
+      "tier": "T4",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "gear_thai_lotus_thai_combat_helmet_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 3; прочность брони 1.5",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-sword_t4",
+      "name": "Закалённый: Небесный меч IV",
+      "tier": "T4",
       "category": "blades",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "nether_star_sword_t2",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-sword_t4",
       "icon": null,
-      "abilities": [
-        "▸ Выпад: рывок и удар",
-        "▸ Звёздная волна: удар по области",
-        "▸ Падение звезды: удар по области",
-        "Пассив: Каждое попадание: +1.1×тир"
-      ]
+      "abilities": [],
+      "stats": "11.5 HP, 1.6 уд/с"
     },
     {
-      "id": "elitecreatures:runic_animated-sword",
-      "name": "Рунный меч",
-      "tier": "T2",
+      "id": "elitecreatures:runic_animated-greatsword_t4",
+      "name": "Закалённый: Рунный двуручник IV",
+      "tier": "T4",
       "category": "blades",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "runic_sword_t2",
+      "recipe_key": "gear_elitecreatures_runic_animated-greatsword_t4",
       "icon": null,
-      "abilities": [
-        "▸ Рунический рез: удар по области",
-        "▸ Рунический круг: удар по области",
-        "▸ Импульс: удар по области",
-        "Пассив: Каждое попадание: +1.25×тир"
-      ]
+      "abilities": [],
+      "stats": "16 HP, 1 уд/с"
     },
     {
-      "id": "elitecreatures:runic_animated-greatsword",
-      "name": "Рунный двуручник",
-      "tier": "T3",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "runic_greatsword_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Клевец: удар по области",
-        "▸ Удар о землю: удар по области",
-        "▸ Буря: удар по области",
-        "Пассив: Каждое попадание: +1.25×тир"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-sword",
-      "name": "Небесный меч",
-      "tier": "T3",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "heavenly_sword_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Рывок: рывок и удар",
-        "▸ Серия: удар по цели",
-        "▸ Небесная дуга: удар по области",
-        "Пассив: Каждое попадание: Свечение 50"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-greatsword",
-      "name": "Небесный двуручник",
-      "tier": "T3",
-      "category": "blades",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "heavenly_greatsword_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Имперский удар: удар по области",
-        "▸ Широкая дуга: удар по области",
-        "▸ Правосудие: удар по области",
-        "Пассив: Каждое попадание: Свечение 50"
-      ]
-    },
-    {
-      "id": "frostbite_set:frostbite_bow",
-      "name": "Ледяной лук",
-      "tier": "T1",
+      "id": "elitecreatures:heavenly_emperor_animated-bow_t4",
+      "name": "Закалённый: Небесный лук IV",
+      "tier": "T4",
       "category": "bows",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "frostbite_bow_t1",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-bow_t4",
       "icon": null,
-      "abilities": [
-        "▸ Ледяной осколок: удар и замедление",
-        "▸ Град: удар по цели",
-        "▸ Метель: удар и замедление",
-        "Пассив: скорость стрел +0.0%"
-      ]
+      "abilities": [],
+      "stats": "14 HP при полном натяжении/заряде"
     },
     {
-      "id": "elitecreatures:runic_animated-bow",
-      "name": "Рунный лук",
-      "tier": "T2",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "runic_bow_t2",
-      "icon": null,
-      "abilities": [
-        "▸ Пробой: удар по цели",
-        "▸ Рунический взрыв: удар по цели",
-        "▸ Метка: удар по цели",
-        "Пассив: скорость стрел +180.0%"
-      ]
-    },
-    {
-      "id": "elitecreatures:vinland_animated_weapon-bow",
-      "name": "Винландский лук",
-      "tier": "T2",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "vinland_bow_t2",
-      "icon": null,
-      "abilities": [
-        "▸ Дальний выстрел: удар по цели",
-        "▸ Залп: удар по цели",
-        "▸ Метка охотника: удар по цели",
-        "Пассив: скорость стрел +180.0%"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_bow",
-      "name": "Лук Сакуры",
-      "tier": "T2",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "sakura_bow_t2",
-      "icon": null,
-      "abilities": [
-        "▸ Лепесток: удар по цели",
-        "▸ Цветение: удар по цели",
-        "▸ Танец: удар по цели",
-        "Пассив: скорость стрел +180.0%"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-bow",
-      "name": "Небесный лук",
-      "tier": "T3",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "heavenly_bow_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Луч: удар по цели",
-        "▸ Световая волна: удар по цели",
-        "▸ Звездопад: удар по цели",
-        "Пассив: скорость стрел +360.0%"
-      ]
-    },
-    {
-      "id": "thai_lotus:thai_lotus_bow",
-      "name": "Лук Лотоса",
-      "tier": "T3",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "thai_lotus_bow_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Лотос: лечение союзников",
-        "▸ Лотосовый дождь: удар по цели",
-        "▸ Расцвет: удар по цели",
-        "Пассив: скорость стрел +360.0%"
-      ]
-    },
-    {
-      "id": "futuristic:futuristic_bow",
-      "name": "Футуристический лук",
-      "tier": "T3",
-      "category": "bows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "futuristic_bow_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Плазма: удар по цели",
-        "▸ Гравитация: удар и замедление",
-        "▸ Перегрузка: удар по цели",
-        "Пассив: скорость стрел +360.0%"
-      ]
-    },
-    {
-      "id": "frostbite_set:frostbite_crossbow",
-      "name": "Ледяной арбалет",
-      "tier": "T1",
+      "id": "elitecreatures:heavenly_emperor_animated-crossbow_t4",
+      "name": "Закалённый: Небесный арбалет IV",
+      "tier": "T4",
       "category": "crossbows",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "frostbite_crossbow_t1",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-crossbow_t4",
       "icon": null,
-      "abilities": [
-        "▸ Ледяной болт: удар по цели",
-        "▸ Раскол: удар и замедление",
-        "▸ Ледяная тюрьма: удар по цели",
-        "Пассив: скорость болта +60.0%"
-      ]
+      "abilities": [],
+      "stats": "16 HP при полном натяжении/заряде"
     },
     {
-      "id": "elitecreatures:runic_animated-crossbow",
-      "name": "Рунный арбалет",
-      "tier": "T2",
+      "id": "elitecreatures:heavenly_emperor_animated-shield_t4",
+      "name": "Закалённый: Небесный щит IV",
+      "tier": "T4",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-shield_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 8 HP; каст с любой руки"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_shield_t4",
+      "name": "Закалённый: Римский щит IV",
+      "tier": "T4",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_shield_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 8 HP; каст с любой руки"
+    },
+    {
+      "id": "thai_lotus:thai_lotus_shield_t4",
+      "name": "Закалённый: Щит Лотоса IV",
+      "tier": "T4",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_thai_lotus_thai_lotus_shield_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 8 HP; каст с любой руки"
+    },
+    {
+      "id": "lumiko_magic_branch:inferno_staff_t4",
+      "name": "Закалённый: Посох Императорского Пламени IV",
+      "tier": "T4",
+      "category": "staffs",
+      "role": "Урон",
+      "recipe_key": "gear_lumiko_magic_branch_inferno_staff_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "ЛКМ 12.5 HP PvE; магия ×2.05, КД ×0.72; лимит 20/14 HP PvE/PvP"
+    },
+    {
+      "id": "lumiko_magic_branch:glacier_staff_t4",
+      "name": "Закалённый: Посох Ледяного Прилива IV",
+      "tier": "T4",
+      "category": "staffs",
+      "role": "Хил",
+      "recipe_key": "gear_lumiko_magic_branch_glacier_staff_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "ЛКМ 11.25 HP PvE; магия ×2.05, КД ×0.72; лимит 20/14 HP PvE/PvP"
+    },
+    {
+      "id": "lumiko_magic_branch:thunder_staff_t4",
+      "name": "Закалённый: Посох Рунической Грозы IV",
+      "tier": "T4",
+      "category": "staffs",
+      "role": "Контроль",
+      "recipe_key": "gear_lumiko_magic_branch_thunder_staff_t4",
+      "icon": null,
+      "abilities": [],
+      "stats": "ЛКМ 11.25 HP PvE; магия ×2.05, КД ×0.72; лимит 20/14 HP PvE/PvP"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-boots_t5",
+      "name": "Изначальный: Ботинки Небесного V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-boots_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_boots_t5",
+      "name": "Изначальный: Ботинки Римского V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_boots_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotusboots_t5",
+      "name": "Изначальный: Ботинки Тайского лотоса V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotusboots_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicboots_t5",
+      "name": "Изначальный: Ботинки Футуристик V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicboots_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-chestplate_t5",
+      "name": "Изначальный: Нагрудник Небесного V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-chestplate_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_chestplate_t5",
+      "name": "Изначальный: Нагрудник Римского V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_chestplate_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotuschestplate_t5",
+      "name": "Изначальный: Нагрудник Тайского лотоса V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotuschestplate_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicchestplate_t5",
+      "name": "Изначальный: Нагрудник Футуристик V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicchestplate_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 8; прочность брони 2",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-leggings_t5",
+      "name": "Изначальный: Поножи Небесного V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-leggings_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_leggings_t5",
+      "name": "Изначальный: Поножи Римского V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_leggings_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_lotusleggings_t5",
+      "name": "Изначальный: Поножи Тайского лотоса V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_thai_lotus_thai_lotusleggings_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "futuristic:futuristicleggings_t5",
+      "name": "Изначальный: Поножи Футуристик V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_futuristic_futuristicleggings_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 7; прочность брони 2",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "futuristic:futuristic_combat_helmet_t5",
+      "name": "Изначальный: Футуристический шлем V",
+      "tier": "T5",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "gear_futuristic_futuristic_combat_helmet_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Кожа"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-helmet_t5",
+      "name": "Изначальный: Шлем Небесного V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-helmet_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_helmet1_t5",
+      "name": "Изначальный: Шлем Римского V",
+      "tier": "T5",
+      "category": "armor",
+      "role": "none",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_helmet1_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Латы"
+    },
+    {
+      "id": "thai_lotus:thai_combat_helmet_t5",
+      "name": "Изначальный: Шлем тайского лотоса V",
+      "tier": "T5",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "gear_thai_lotus_thai_combat_helmet_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 4; прочность брони 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-sword_t5",
+      "name": "Изначальный: Небесный меч V",
+      "tier": "T5",
+      "category": "blades",
+      "role": "Урон",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-sword_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "13 HP, 1.6 уд/с"
+    },
+    {
+      "id": "elitecreatures:runic_animated-greatsword_t5",
+      "name": "Изначальный: Рунный двуручник V",
+      "tier": "T5",
+      "category": "blades",
+      "role": "Урон",
+      "recipe_key": "gear_elitecreatures_runic_animated-greatsword_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "18 HP, 1 уд/с"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-bow_t5",
+      "name": "Изначальный: Небесный лук V",
+      "tier": "T5",
+      "category": "bows",
+      "role": "Урон",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-bow_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "16 HP при полном натяжении/заряде"
+    },
+    {
+      "id": "elitecreatures:heavenly_emperor_animated-crossbow_t5",
+      "name": "Изначальный: Небесный арбалет V",
+      "tier": "T5",
       "category": "crossbows",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "runic_crossbow_t2",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-crossbow_t5",
       "icon": null,
-      "abilities": [
-        "▸ Рунический болт: удар по цели",
-        "▸ Цепь: цепной удар",
-        "▸ Сигил: удар по цели",
-        "Пассив: скорость болта +276.0%"
-      ]
+      "abilities": [],
+      "stats": "18 HP при полном натяжении/заряде"
     },
     {
-      "id": "elitecreatures:heavenly_emperor_animated-crossbow",
-      "name": "Небесный арбалет",
-      "tier": "T3",
-      "category": "crossbows",
+      "id": "elitecreatures:heavenly_emperor_animated-shield_t5",
+      "name": "Изначальный: Небесный щит V",
+      "tier": "T5",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_elitecreatures_heavenly_emperor_animated-shield_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 9 HP; каст с любой руки"
+    },
+    {
+      "id": "elitecreatures:fantasy_roman_warrior_shield_t5",
+      "name": "Изначальный: Римский щит V",
+      "tier": "T5",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_elitecreatures_fantasy_roman_warrior_shield_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 9 HP; каст с любой руки"
+    },
+    {
+      "id": "thai_lotus:thai_lotus_shield_t5",
+      "name": "Изначальный: Щит Лотоса V",
+      "tier": "T5",
+      "category": "shields",
+      "role": "Танк",
+      "recipe_key": "gear_thai_lotus_thai_lotus_shield_t5",
+      "icon": null,
+      "abilities": [],
+      "stats": "Лимит активного урона 9 HP; каст с любой руки"
+    },
+    {
+      "id": "lumiko_magic_branch:inferno_staff_t5",
+      "name": "Изначальный: Посох Императорского Пламени V",
+      "tier": "T5",
+      "category": "staffs",
       "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "heavenly_crossbow_t3",
+      "recipe_key": "gear_lumiko_magic_branch_inferno_staff_t5",
       "icon": null,
-      "abilities": [
-        "▸ Луч: удар по цели",
-        "▸ Взрыв: удар по цели",
-        "▸ Правосудие: удар по цели",
-        "Пассив: скорость болта +480.0%"
-      ]
+      "abilities": [],
+      "stats": "ЛКМ 14 HP PvE; магия ×2.25, КД ×0.7; лимит 22/14 HP PvE/PvP"
     },
     {
-      "id": "thai_lotus:thai_lotus_crossbow",
-      "name": "Арбалет Лотоса",
-      "tier": "T3",
-      "category": "crossbows",
-      "role": "Урон",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "thai_lotus_crossbow_t3",
+      "id": "lumiko_magic_branch:glacier_staff_t5",
+      "name": "Изначальный: Посох Ледяного Прилива V",
+      "tier": "T5",
+      "category": "staffs",
+      "role": "Хил",
+      "recipe_key": "gear_lumiko_magic_branch_glacier_staff_t5",
       "icon": null,
-      "abilities": [
-        "▸ Лотосовый болт: лечение союзников",
-        "▸ Расцвет-болт: удар по цели",
-        "▸ Лотосовая тюрьма: удар и замедление",
-        "Пассив: скорость болта +480.0%"
-      ]
+      "abilities": [],
+      "stats": "ЛКМ 12.6 HP PvE; магия ×2.25, КД ×0.7; лимит 22/14 HP PvE/PvP"
     },
     {
-      "id": "frostbite_set:frostbite_shield",
-      "name": "Ледяной щит",
-      "tier": "T1",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "frostbite_shield_t1",
-      "icon": "frostbite_shield",
-      "abilities": [
-        "▸ Импульс: удар и замедление",
-        "▸ Бастион: удар и замедление",
-        "▸ Нова: удар и замедление",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "elitecreatures:runic_animated-shield",
-      "name": "Рунный щит",
-      "tier": "T2",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "runic_shield_t2",
+      "id": "lumiko_magic_branch:thunder_staff_t5",
+      "name": "Изначальный: Посох Рунической Грозы V",
+      "tier": "T5",
+      "category": "staffs",
+      "role": "Контроль",
+      "recipe_key": "gear_lumiko_magic_branch_thunder_staff_t5",
       "icon": null,
-      "abilities": [
-        "▸ Оберег: удар по цели",
-        "▸ Импульс: удар по области",
-        "▸ Сигил: удар по области",
-        "Пассив: нет отдельного эффекта"
-      ]
+      "abilities": [],
+      "stats": "ЛКМ 12.6 HP PvE; магия ×2.25, КД ×0.7; лимит 22/14 HP PvE/PvP"
     },
     {
-      "id": "elitecreatures:vinland_animated_weapon-shield",
-      "name": "Винландский щит",
-      "tier": "T2",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "vinland_shield_t2",
-      "icon": null,
-      "abilities": [
-        "▸ Страж: удар по цели",
-        "▸ Таран: рывок и удар",
-        "▸ Оберег: удар по цели",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_shield",
-      "name": "Щит Сакуры",
-      "tier": "T2",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "sakura_shield_t2",
-      "icon": null,
-      "abilities": [
-        "▸ Лепестки: удар по области",
-        "▸ Шаг: рывок и удар",
-        "▸ Сигил: удар по области",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-shield",
-      "name": "Небесный щит",
-      "tier": "T3",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "heavenly_shield_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Эгида: удар по цели",
-        "▸ Таран: рывок и удар",
-        "▸ Купол: удар по области",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "thai_lotus:thai_lotus_shield",
-      "name": "Щит Лотоса",
-      "tier": "T3",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "thai_lotus_shield_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Исцеление: лечение союзников",
-        "▸ Цветение: лечение союзников",
-        "▸ Нова: удар и замедление",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "elitecreatures:fantasy_roman_warrior_shield",
-      "name": "Римский щит",
-      "tier": "T3",
-      "category": "shields",
-      "role": "Танк",
-      "armor_set": null,
-      "armor_piece": null,
-      "recipe_key": "roman_shield_t3",
-      "icon": null,
-      "abilities": [
-        "▸ Стена: удар по цели",
-        "▸ Удар щитом: рывок и удар",
-        "▸ Купол: удар по области",
-        "Пассив: нет отдельного эффекта"
-      ]
-    },
-    {
-      "id": "frostbite_set:frostbitehelmet",
-      "name": "Шлем Ледяного",
+      "id": "elitecreatures:sakura_light_boots_t1",
+      "name": "Ботинки сакуры I",
       "tier": "T1",
       "category": "armor",
-      "role": "none",
-      "armor_set": "frostbite",
-      "armor_piece": "helmet",
-      "recipe_key": "frostbite_helmet_t1",
-      "icon": "frostbitehelmet",
-      "abilities": [
-        "Сет: тяжёлая Frostbite",
-        "Пассив 2+: −6% входящего урона"
-      ]
+      "role": null,
+      "recipe_key": "sakura_light_boots_t1",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 2",
+      "armor_class": "Кожа"
     },
     {
-      "id": "frostbite_set:frostbitechestplate",
-      "name": "Нагрудник Ледяного",
+      "id": "elitecreatures:sakura_light_chest_t1",
+      "name": "Нагрудник сакуры I",
       "tier": "T1",
       "category": "armor",
-      "role": "none",
-      "armor_set": "frostbite",
-      "armor_piece": "chest",
-      "recipe_key": "frostbite_chestplate_t1",
+      "role": null,
+      "recipe_key": "sakura_light_chest_t1",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Frostbite",
-        "Пассив 2+: −6% входящего урона"
-      ]
+      "abilities": [],
+      "stats": "Броня 6",
+      "armor_class": "Кожа"
     },
     {
-      "id": "frostbite_set:frostbiteleggings",
-      "name": "Поножи Ледяного",
+      "id": "elitecreatures:sakura_light_helmet_t1",
+      "name": "Шлем сакуры I",
       "tier": "T1",
       "category": "armor",
-      "role": "none",
-      "armor_set": "frostbite",
-      "armor_piece": "leggings",
-      "recipe_key": "frostbite_leggings_t1",
+      "role": null,
+      "recipe_key": "sakura_light_helmet_t1",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Frostbite",
-        "Пассив 2+: −6% входящего урона"
-      ]
+      "abilities": [],
+      "stats": "Броня 2",
+      "armor_class": "Кожа"
     },
     {
-      "id": "frostbite_set:frostbiteboots",
-      "name": "Ботинки Ледяного",
+      "id": "elitecreatures:sakura_light_leggings_t1",
+      "name": "Поножи сакуры I",
       "tier": "T1",
       "category": "armor",
-      "role": "none",
-      "armor_set": "frostbite",
-      "armor_piece": "boots",
-      "recipe_key": "frostbite_boots_t1",
+      "role": null,
+      "recipe_key": "sakura_light_leggings_t1",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Frostbite",
-        "Пассив 2+: −6% входящего урона"
-      ]
+      "abilities": [],
+      "stats": "Броня 5",
+      "armor_class": "Кожа"
     },
     {
-      "id": "elitecreatures:runic_animated-helmet",
-      "name": "Шлем Рунного",
+      "id": "thai_lotus:thai_light_boots_t1",
+      "name": "Ботинки тайского лотоса I",
+      "tier": "T1",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "thai_light_boots_t1",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "thai_lotus:thai_light_chest_t1",
+      "name": "Нагрудник тайского лотоса I",
+      "tier": "T1",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "thai_light_chest_t1",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 6",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "thai_lotus:thai_light_helmet_t1",
+      "name": "Шлем тайского лотоса I",
+      "tier": "T1",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "thai_light_helmet_t1",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 2",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "thai_lotus:thai_light_leggings_t1",
+      "name": "Поножи тайского лотоса I",
+      "tier": "T1",
+      "category": "armor",
+      "role": null,
+      "recipe_key": "thai_light_leggings_t1",
+      "icon": null,
+      "abilities": [],
+      "stats": "Броня 5",
+      "armor_class": "Ткань"
+    },
+    {
+      "id": "thai_lotus:thai_light_boots_t2",
+      "name": "Ботинки тайского лотоса II",
       "tier": "T2",
       "category": "armor",
-      "role": "none",
-      "armor_set": "runic",
-      "armor_piece": "helmet",
-      "recipe_key": "runic_helmet_t2",
+      "role": null,
+      "recipe_key": "thai_light_boots_t2",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Runic",
-        "Пассив 2+: −8% урона; +6% ближнего"
-      ]
+      "abilities": [],
+      "stats": "Броня 3",
+      "armor_class": "Ткань"
     },
     {
-      "id": "elitecreatures:runic_animated-chestplate",
-      "name": "Нагрудник Рунного",
+      "id": "thai_lotus:thai_light_chest_t2",
+      "name": "Нагрудник тайского лотоса II",
       "tier": "T2",
       "category": "armor",
-      "role": "none",
-      "armor_set": "runic",
-      "armor_piece": "chest",
-      "recipe_key": "runic_chestplate_t2",
+      "role": null,
+      "recipe_key": "thai_light_chest_t2",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Runic",
-        "Пассив 2+: −8% урона; +6% ближнего"
-      ]
+      "abilities": [],
+      "stats": "Броня 6",
+      "armor_class": "Ткань"
     },
     {
-      "id": "elitecreatures:runic_animated-leggings",
-      "name": "Поножи Рунного",
+      "id": "thai_lotus:thai_light_helmet_t2",
+      "name": "Шлем тайского лотоса II",
       "tier": "T2",
       "category": "armor",
-      "role": "none",
-      "armor_set": "runic",
-      "armor_piece": "leggings",
-      "recipe_key": "runic_leggings_t2",
+      "role": null,
+      "recipe_key": "thai_light_helmet_t2",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Runic",
-        "Пассив 2+: −8% урона; +6% ближнего"
-      ]
+      "abilities": [],
+      "stats": "Броня 3",
+      "armor_class": "Ткань"
     },
     {
-      "id": "elitecreatures:runic_animated-boots",
-      "name": "Ботинки Рунного",
+      "id": "thai_lotus:thai_light_leggings_t2",
+      "name": "Поножи тайского лотоса II",
       "tier": "T2",
       "category": "armor",
-      "role": "none",
-      "armor_set": "runic",
-      "armor_piece": "boots",
-      "recipe_key": "runic_boots_t2",
+      "role": null,
+      "recipe_key": "thai_light_leggings_t2",
       "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Runic",
-        "Пассив 2+: −8% урона; +6% ближнего"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-helmet",
-      "name": "Шлем Небесного",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "heavenly",
-      "armor_piece": "helmet",
-      "recipe_key": "heavenly_helmet_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Heavenly",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-chestplate",
-      "name": "Нагрудник Небесного",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "heavenly",
-      "armor_piece": "chest",
-      "recipe_key": "heavenly_chestplate_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Heavenly",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-leggings",
-      "name": "Поножи Небесного",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "heavenly",
-      "armor_piece": "leggings",
-      "recipe_key": "heavenly_leggings_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Heavenly",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:heavenly_emperor_animated-boots",
-      "name": "Ботинки Небесного",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "heavenly",
-      "armor_piece": "boots",
-      "recipe_key": "heavenly_boots_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Heavenly",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_helmet",
-      "name": "Шлем Сакуры",
-      "tier": "T2",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "sakura",
-      "armor_piece": "helmet",
-      "recipe_key": "sakura_helmet_t2",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Sakura",
-        "Пассив 2+: Скорость I"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_chestplate",
-      "name": "Нагрудник Сакуры",
-      "tier": "T2",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "sakura",
-      "armor_piece": "chest",
-      "recipe_key": "sakura_chestplate_t2",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Sakura",
-        "Пассив 2+: Скорость I"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_leggings",
-      "name": "Поножи Сакуры",
-      "tier": "T2",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "sakura",
-      "armor_piece": "leggings",
-      "recipe_key": "sakura_leggings_t2",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Sakura",
-        "Пассив 2+: Скорость I"
-      ]
-    },
-    {
-      "id": "elitecreatures:sakura_boots",
-      "name": "Ботинки Сакуры",
-      "tier": "T2",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "sakura",
-      "armor_piece": "boots",
-      "recipe_key": "sakura_boots_t2",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Sakura",
-        "Пассив 2+: Скорость I"
-      ]
-    },
-    {
-      "id": "thai_lotus:thai_lotuschestplate",
-      "name": "Нагрудник Тайского лотоса",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "thai",
-      "armor_piece": "chest",
-      "recipe_key": "thai_lotus_chestplate_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: ткань Thai Lotus",
-        "Пассив 2+: шанс 15% на вампиризм"
-      ]
-    },
-    {
-      "id": "thai_lotus:thai_lotusleggings",
-      "name": "Поножи Тайского лотоса",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "thai",
-      "armor_piece": "leggings",
-      "recipe_key": "thai_lotus_leggings_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: ткань Thai Lotus",
-        "Пассив 2+: шанс 15% на вампиризм"
-      ]
-    },
-    {
-      "id": "thai_lotus:thai_lotusboots",
-      "name": "Ботинки Тайского лотоса",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "thai",
-      "armor_piece": "boots",
-      "recipe_key": "thai_lotus_boots_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: ткань Thai Lotus",
-        "Пассив 2+: шанс 15% на вампиризм"
-      ]
-    },
-    {
-      "id": "elitecreatures:fantasy_roman_warrior_helmet1",
-      "name": "Шлем Римского",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "roman",
-      "armor_piece": "helmet",
-      "recipe_key": "roman_helmet_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Roman",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:fantasy_roman_warrior_chestplate",
-      "name": "Нагрудник Римского",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "roman",
-      "armor_piece": "chest",
-      "recipe_key": "roman_chestplate_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Roman",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:fantasy_roman_warrior_leggings",
-      "name": "Поножи Римского",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "roman",
-      "armor_piece": "leggings",
-      "recipe_key": "roman_leggings_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Roman",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "elitecreatures:fantasy_roman_warrior_boots",
-      "name": "Ботинки Римского",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "roman",
-      "armor_piece": "boots",
-      "recipe_key": "roman_boots_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: тяжёлая Roman",
-        "Пассив 2+: −12% входящего урона"
-      ]
-    },
-    {
-      "id": "futuristic:futuristicchestplate",
-      "name": "Нагрудник Футуристик",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "futuristic",
-      "armor_piece": "chest",
-      "recipe_key": "futuristic_chestplate_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Futuristic",
-        "Пассив 2+: Скорость I; +10% стрелам"
-      ]
-    },
-    {
-      "id": "futuristic:futuristicleggings",
-      "name": "Поножи Футуристик",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "futuristic",
-      "armor_piece": "leggings",
-      "recipe_key": "futuristic_leggings_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Futuristic",
-        "Пассив 2+: Скорость I; +10% стрелам"
-      ]
-    },
-    {
-      "id": "futuristic:futuristicboots",
-      "name": "Ботинки Футуристик",
-      "tier": "T3",
-      "category": "armor",
-      "role": "none",
-      "armor_set": "futuristic",
-      "armor_piece": "boots",
-      "recipe_key": "futuristic_boots_t3",
-      "icon": null,
-      "abilities": [
-        "Сет: лёгкая Futuristic",
-        "Пассив 2+: Скорость I; +10% стрелам"
-      ]
+      "abilities": [],
+      "stats": "Броня 5",
+      "armor_class": "Ткань"
     },
     {
       "id": "pack1:pack1_bandage",

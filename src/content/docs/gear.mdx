@@ -16,11 +16,9 @@ import { gear } from '../../data/world.json';
 
 {gear.tiers.map((tier) => <Fragment><Tier tier={tier} />{' '}</Fragment>)}
 
-**T1** — стартовые вещи из лавок или крафта. **T2–T3** — крафт, аукцион и редкая добыча из подземелий. Для боевых вещей этих тиров нужно соответствующее <WikiLink to="mastery">владение</WikiLink>.
+**T1** — стартовые вещи из лавок или крафта. У каждого вида кастомного оружия, щитов и брони есть линии **T2–T5**: экипировку следующих тиров можно изготовить у <WikiLink to="craft">мастеров</WikiLink>. Для неё нужно соответствующее <WikiLink to="mastery">владение</WikiLink>.
 
-<span class="wiki-badge">T4–T5 · снаряжение обновляется</span>
-
-{gear.vanilla}
+Предметы T4 и T5 отличаются от предыдущих тиров характеристиками, цветом названия и строкой описания; геометрия и текстуры моделей не меняются.
 
 ## Управление и способности
 
@@ -47,20 +45,20 @@ import { gear } from '../../data/world.json';
 
 ## Каталог снаряжения
 
-В таблицах — эффекты из карточек Арсенала. Боевая формула и владение могут менять итоговое число урона, лечения и перезарядки. В игре сверяй актуальный режим и требования через `/arsenal`.
+В таблицах — базовые характеристики Magic 2.5.1, до брони и бонусов мастерства. **1 HP = половина сердца**, КД — время перезарядки. В игре сверяй режимы и требования через `/arsenal`.
 
 {gear.tiers.map((tier) => {
   const items = arsenal.items.filter((item) => item.tier === tier);
   return (
     <details open={tier === 'T1'}>
-      <summary><Tier tier={tier} /> {items.length ? 'Предметы и эффекты (' + items.length + ')' : 'Снаряжение обновляется'}</summary>
-      {items.length > 0 && <div class="wiki-data-table"><table>
-        <thead><tr><th>Предмет</th><th>Роль и эффекты</th></tr></thead>
+      <summary><Tier tier={tier} /> Предметы и характеристики ({items.length})</summary>
+      <div class="wiki-data-table"><table>
+        <thead><tr><th>Предмет</th><th>Базовые характеристики и эффекты</th></tr></thead>
         <tbody>{items.map((item) => <tr>
           <td><ItemIcon icon={item.icon} /><strong>{item.name}</strong>{item.armor_set && <><br /><small>{item.armor_set}</small></>}</td>
-          <td>{item.role && item.role !== 'none' && item.role !== '—' && <div>{item.role}</div>}{item.abilities.length > 0 && <ul>{item.abilities.map((ability) => <li>{ability.replace(/^▸\s*/, '')}</li>)}</ul>}</td>
+          <td><strong>{item.stats}</strong>{item.role && item.role !== 'none' && item.role !== '—' && <div>{item.role}</div>}{item.abilities.length > 0 && <ul>{item.abilities.map((ability) => <li>{ability.replace(/^▸\s*/, '')}</li>)}</ul>}</td>
         </tr>)}</tbody>
-      </table></div>}
+      </table></div>
     </details>
   );
 })}

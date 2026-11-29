@@ -5,8 +5,11 @@ description: Станки, ингредиенты, требования и це�
 
 import PageIntro from '../../components/PageIntro.astro';
 import WikiLink from '../../components/WikiLink.astro';
+import arsenal from '../../data/arsenal.json';
 import craft from '../../data/craft.json';
-import { economy } from '../../data/world.json';
+
+export const fees = craft.recipes.map(({ fee }) => fee);
+export const itemNames = new Map(arsenal.items.map(({ id, name }) => [id, name]));
 
 <PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Найди станок, открой рецепт в ветке изучений и принеси мастеру ингредиенты и гемы." />
 
@@ -20,19 +23,23 @@ import { economy } from '../../data/world.json';
 
 <figure><img src={import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/craft-menu.webp'} width="360" height="450" alt="Рецепт и требования в меню станка" loading="lazy" /><figcaption>Меню станка · требования рецепта и плата мастеру</figcaption></figure>
 
-Плата за рецепты в каталоге: от **{economy.feeRange[0]}** до **{economy.feeRange[1].toLocaleString('ru-RU')} гемов**. Открывай рецепты в <WikiLink to="research">Древе изучений</WikiLink>; высокий уровень <WikiLink to="mastery">ремесленной ветки</WikiLink> даёт скидку и шанс двойного результата.
+Базовая плата за рецепты в каталоге: от **{Math.min(...fees)}** до **{Math.max(...fees).toLocaleString('ru-RU')} гемов**. Открывай рецепты в <WikiLink to="research">Древе изучений</WikiLink>; высокий уровень <WikiLink to="mastery">ремесленной ветки</WikiLink> даёт скидку и шанс двойного результата.
 
 ## Рецепты по станкам
+
+Для брони T4 и T5 в меню кузни есть отдельные разделы. Оба используют ту же ветку «Броня». Если в таблице указано «В меню», требования лучше проверить на самом станке.
 
 {Object.entries(craft.stations).map(([id, name]) => <details>
   <summary>{name}</summary>
   <div class="wiki-data-table"><table>
     <thead><tr><th>Результат</th><th>Ингредиенты</th><th>Изучения</th><th>Гемы</th></tr></thead>
-    <tbody>{craft.recipes.filter((r) => r.station === id).map((r) => <tr>
+    {[['', ''], ...Object.entries(craft.stationSections[id] ?? {})].map(([section, label]) => <tbody>
+    {label && <tr><th colspan="4">{label}</th></tr>}
+    {craft.recipes.filter((r) => r.station === id && (r.section ?? '') === section).map((r) => <tr>
       <td><strong>{r.name}</strong> ×{r.amount}</td>
-      <td>{r.ingredients.map(([ingredient, amount]) => ingredient + ' ×' + amount).join(', ')}</td>
-      <td>{Object.entries(r.requires).map(([branch, level]) => branch + ' T' + level).join(', ') || '—'}</td>
+      <td>{r.ingredients.map(([ingredient, amount]) => (itemNames.get(ingredient) ?? ingredient) + ' ×' + amount).join(', ')}</td>
+      <td>{r.requires ? (Object.entries(r.requires).map(([branch, level]) => branch + ' T' + level).join(', ') || '—') : 'В меню'}</td>
       <td>{r.fee}</td>
-    </tr>)}</tbody>
+    </tr>)}</tbody>)}
   </table></div>
 </details>)}

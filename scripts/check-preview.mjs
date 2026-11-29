@@ -41,6 +41,11 @@ try {
     if (slug === 'craft') {
       assert.equal(await page.locator('img[src$="craft-menu.webp"]').count(), 1);
       assert.equal(await page.locator('.wiki-data-table').count(), 10);
+      assert.equal(await page.getByRole('cell', { name: '5200', exact: true, includeHidden: true }).count() > 0, true);
+    }
+    if (slug === 'research') {
+      assert.equal(await page.locator('img[src$="research-board.webp"]').count(), 1);
+      assert.match(await page.locator('main').innerText(), /Доска судьбы/);
     }
     if (['', 'start', 'spawn', 'faq'].includes(slug)) {
       assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
@@ -68,6 +73,9 @@ try {
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     }
     if (slug === 'gear') {
+      for (const [tier, count] of Object.entries({ T1: 21, T2: 28, T3: 30, T4: 26, T5: 26 })) {
+        assert.equal(await page.locator('details').filter({ has: page.locator('summary .tier[data-tier=' + tier + ']') }).locator('tbody tr').count(), count);
+      }
       const tier = page.locator('.sl-markdown-content details').filter({ has: page.locator('summary .tier[data-tier=T2]') });
       const summary = tier.locator('summary');
       await summary.click();

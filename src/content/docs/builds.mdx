@@ -5,6 +5,7 @@ description: Чем отличаются роли и как собрать ко�
 
 import PageIntro from '../../components/PageIntro.astro';
 import Tier from '../../components/Tier.astro';
+import WikiLink from '../../components/WikiLink.astro';
 import arsenal from '../../data/arsenal.json';
 
 <PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="У персонажа нет фиксированного класса. Сменил оружие или взял щит — изменилась роль." />
@@ -23,6 +24,8 @@ import arsenal from '../../data/arsenal.json';
 ## Готовые сборки из Арсенала
 
 Открой `/arsenal` → сборки. Для первого подземелья начни со щита, водного посоха и источника урона. В одиночку выбери то, чем удобнее убивать мобов, и возьми лечение.
+
+Для перехода с T3 на T4–T5 сначала сравни подходящие предметы в <WikiLink to="gear">каталоге снаряжения</WikiLink>. Проверь уровни владения и <WikiLink to="craft">рецепты</WikiLink>: для улучшения может понадобиться предмет предыдущего тира.
 
 {['T1','T2','T3'].map((tier) => <details open={tier === 'T1'}>
   <summary><Tier tier={tier} /> Сборки</summary>
