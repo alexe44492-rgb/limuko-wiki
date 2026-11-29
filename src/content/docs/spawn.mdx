@@ -7,49 +7,47 @@ import PageIntro from '../../components/PageIntro.astro';
 import WikiLink from '../../components/WikiLink.astro';
 import spawn from '../../data/spawn.json';
 
+export const queen = spawn.groups[0].npcs[0];
+
 <PageIntro section="01 / НАЧАЛО ПУТИ" description="Спавн — место, где начинается путь: задания, лавки, ремесло и выход к фракциям." />
 
-## От фонтана к Королеве
+## От места появления к Королеве
 
-После входа ты появишься у фонтана ({spawn.arrival.join(', ')}). Следуй указателю **«Начать»** или введи `/nav guide`. Нажми ПКМ по Королеве, чтобы открыть задания или заглянуть в **«Что нового в Lumiko»**. Вернуться из города или другого мира можно через `/spawn`, а `/nav` покажет доступные ориентиры.
+От места появления ({spawn.arrival.join(', ')}) иди к фонтану: там стоит Королева ({queen[3].join(', ')}). Нажми по ней ПКМ, чтобы открыть задания или заглянуть в **«Что нового в Lumiko»**. Вернуться на спавн можно через `/spawn`.
 
-## Куда идти от площади
+## Где искать лавки, станки и подземелья
 
-- **На север — Рынок**, где продают стартовое снаряжение T1 и расходники. Дальше на север — **Подземелья**. Возьми ключ к порталу Странника или проверь другой вход в `/dungeon`.
-- **На юго-восток — Ремесло.** Мастера стоят в двух рядах; станки также доступны через `/destiny stations`.
-- **На юго-запад — Фракции.** Здесь можно найти представителей всех четырёх сторон.
+- **Лавки, станки и Пепельный Оплот** ищи через `/nav`. Торговцы и ремесленники стоят каждый у своего прилавка или в своей мастерской. Список станков можно открыть через `/destiny stations`.
+- **Подземелья** ищи через `/dungeon`. Портал Странника находится к северу от города; для входа нужен ключ.
 
 :::caution[Портал в Чёрные земли]
 Он находится **к западу от места появления**. Здесь начинается PvP-зона: при смерти можно потерять вещи.
 :::
 
-## Как выглядят районы
+## Как выглядят площадь и лавки
 
 Снимки сделаны в игровом клиенте на локальной копии спавна.
 
 <div class="spawn-gallery">
   {[
-    ['arrival', 'Место появления: фонтан и указатель «Начать»'],
-    ['market', 'Рынок и торговые лавки'],
-    ['craft', 'Квартал ремесленников'],
-    ['factions', 'Площадка фракций'],
-    ['queen', 'Меню Королевы: «Что нового в Lumiko»'],
-  ].map(([file, caption]) => {
+    ['plaza', 'Площадь спавна', 1024, 768],
+    ['stalls', 'Лавки и мастерские', 1200, 1214],
+  ].map(([file, caption, width, height]) => {
     const src = import.meta.env.BASE_URL.replace(/\/$/, '') + '/art/spawn/' + file + '.webp';
-    return <figure><a href={src}><img src={src} alt={caption} loading="lazy" width="1200" height="900" /></a><figcaption>{caption}</figcaption></figure>;
+    return <figure><a href={src}><img src={src} alt={caption} loading="lazy" width={width} height={height} /></a><figcaption>{caption}</figcaption></figure>;
   })}
 </div>
 
 ## Где стоят NPC
 
-У всех персонажей высота **Y = {spawn.npcY}**. Координаты в таблицах — **X и Z**. Выбери нужный район, чтобы посмотреть список.
+На спавне **{spawn.groups.reduce((count, group) => count + group.npcs.length, 0)} NPC**, в том числе **10 ремесленников**. Координаты даны в порядке **X, Y, Z**. Раскрой нужную группу, чтобы посмотреть, где стоит персонаж. Шута можно найти только на <WikiLink to="clans">клановых островах</WikiLink>.
 
-{spawn.districts.map(({ name, npcs }) => <details open={name === 'Площадь'}>
+{spawn.groups.map(({ name, npcs }) => <details open={name === 'Площадь'}>
   <summary>{name} · {npcs.length}</summary>
   <div class="wiki-data-table">
     <table>
-      <thead><tr><th>Персонаж</th><th>X</th><th>Z</th><th>Что открывает</th></tr></thead>
-      <tbody>{npcs.map(([id, role, x, z, interaction]) => <tr id={id}><td>{role}</td><td>{x}</td><td>{z}</td><td>{interaction}</td></tr>)}</tbody>
+      <thead><tr><th>Персонаж</th><th>Лавка или ориентир</th><th>X, Y, Z</th><th>Что открывает</th></tr></thead>
+      <tbody>{npcs.map(([id, role, stall, position, interaction]) => <tr id={id}><td>{role}</td><td>{stall}</td><td>{position.join(', ')}</td><td>{interaction}</td></tr>)}</tbody>
     </table>
   </div>
 </details>)}

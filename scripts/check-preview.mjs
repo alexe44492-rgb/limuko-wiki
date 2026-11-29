@@ -44,6 +44,7 @@ try {
     }
     if (['', 'start', 'spawn', 'faq'].includes(slug)) {
       assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
+      assert.doesNotMatch(await page.locator('main').innerText(), /«Начать»|указател/i);
     }
     if (slug === '') {
       assert.equal(await page.locator('#wiki-hero-title').innerText(), 'Вики Lumiko RPG');
@@ -52,10 +53,16 @@ try {
       assert.equal(await page.locator('.wiki-grid .wiki-jump').count(), 6);
     }
     if (slug === 'spawn') {
-      assert.equal(await page.locator('.spawn-gallery img').count(), 5);
-      assert.equal(await page.locator('.wiki-data-table tbody tr').count(), 29);
-      const market = page.locator('.sl-markdown-content details').filter({ hasText: 'Рынок · 14' });
+      assert.equal(await page.locator('.spawn-gallery img').count(), 2);
+      assert.equal(await page.locator('.wiki-data-table tbody tr').count(), 28);
+      assert.equal(await page.locator('#jesterNPC').count(), 0);
+      const market = page.locator('.sl-markdown-content details').filter({ hasText: 'Торговцы и другие персонажи · 13' });
       await market.locator('summary').click();
+      const craft = page.locator('.sl-markdown-content details').filter({ hasText: 'Ремесло · 10' });
+      await craft.locator('summary').click();
+      assert.equal(await craft.locator('tbody tr').count(), 10);
+      assert.equal(await craft.locator('#CraftStationKing td').nth(2).innerText(), '188.5, -22, -163.5');
+      await craft.locator('summary').click();
       assert.equal(await market.locator('tbody tr').first().isVisible(), true);
       await market.locator('summary').click();
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
