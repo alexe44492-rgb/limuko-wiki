@@ -47,6 +47,16 @@ try {
       assert.equal(await page.locator('img[src$="research-board.webp"]').count(), 1);
       assert.match(await page.locator('main').innerText(), /Доска судьбы/);
     }
+    if (slug === 'dungeons') {
+      assert.equal(await page.locator('article.wiki-gear-card').count(), 4);
+      for (const [id, coords] of [['grove', 'X 274,5 · Y 49 · Z -15,5'], ['crucible', 'X 179,5 · Y -60 · Z -12,5']]) {
+        const dungeon = page.locator('article#' + id);
+        assert.equal(await dungeon.locator('img[src$="dungeon-' + id + '.webp"]').count(), 1);
+        assert.ok((await dungeon.innerText()).includes(coords));
+        assert.ok((await dungeon.innerText()).includes('/dungeon craft ' + id));
+      }
+      assert.doesNotMatch(await page.locator('article#knight').innerText(), /X -?\d+ · Y/);
+    }
     if (['', 'start', 'spawn', 'faq'].includes(slug)) {
       assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
       assert.doesNotMatch(await page.locator('main').innerText(), /«Начать»|указател/i);
