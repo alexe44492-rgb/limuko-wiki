@@ -7,8 +7,8 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     starlight({
-      title: 'Limuko',
-      description: 'Путеводитель по миру Limuko RPG',
+      title: 'Lumiko RPG',
+      description: 'Путеводитель по миру Lumiko RPG',
       defaultLocale: 'root',
       locales: { root: { label: 'Русский', lang: 'ru' } },
       favicon: '/art/lumiko-logo.png',

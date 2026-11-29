@@ -18,6 +18,7 @@ try {
     assert.equal((await page.goto(url.href)).status(), 200, url.href);
     assert.equal(await page.locator('html').getAttribute('lang'), 'ru');
     assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    assert.match(await page.title(), /Lumiko RPG/);
     for (const href of await page.locator('a[href], link[rel=icon]').evaluateAll((els) => els.map((el) => el.href))) {
       if (new URL(href).origin === base.origin) {
         assert.ok(href.startsWith(base.href), href);
@@ -36,6 +37,8 @@ try {
       assert.doesNotMatch(await page.locator('main').innerText(), /\d+\s*(?:[–—-]\s*\d+\s*)?минут|перв(?:ый|ого|ому|ом) час/i);
     }
     if (slug === '') {
+      assert.equal(await page.locator('#wiki-hero-title').innerText(), 'Вики Lumiko RPG');
+      assert.equal(await page.locator('.wiki-hero img').count(), 0);
       assert.equal(await page.getByRole('link', { name: /Первые шаги/ }).getAttribute('href'), new URL('start/', base).pathname);
       assert.equal(await page.locator('.wiki-grid .wiki-jump').count(), 6);
     }
@@ -56,7 +59,7 @@ try {
       await summary.click();
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     }
-    if (Object.hasOwn(shots, slug)) {
+    if (Object.hasOwn(shots, slug) && (!process.env.WIKI_SCREENSHOT || shots[slug] === process.env.WIKI_SCREENSHOT)) {
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({ path: 'shots/' + shots[slug] + '.png', fullPage: true });
     }
@@ -70,7 +73,7 @@ try {
   assert.equal(new URL(await result.getAttribute('href'), base).pathname, new URL('dungeons/', base).pathname);
   assert.deepEqual([...failures], []);
   console.log(`${routes.length} Russian routes; ${urls.size} internal destinations; icons and art decoded; gear tiers and Russian Pagefind search verified.`);
-  console.log(Object.values(shots).map((name) => 'shots/' + name + '.png').join('\n'));
+  console.log(Object.values(shots).filter((name) => !process.env.WIKI_SCREENSHOT || name === process.env.WIKI_SCREENSHOT).map((name) => 'shots/' + name + '.png').join('\n'));
 } finally {
   await browser.close();
 }

@@ -5,21 +5,19 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <div class="wiki-home not-content">
   <section class="wiki-hero" aria-labelledby="wiki-hero-title">
-    <img class="hero-land" src={base + '/art/realm.svg'} alt="" width="1440" height="650" fetchpriority="high" />
     <div class="hero-copy">
       <div class="hero-kicker"><span>✦</span> MINECRAFT RPG <span>·</span> ПУТЕВОДИТЕЛЬ</div>
-      <h1 id="wiki-hero-title">Вики <em>Limuko</em></h1>
-      <p>Освой ремесло, собери свой билд или отправься с кланом за редкой добычей. В Limuko ты сам выбираешь, к чему стремиться.</p>
+      <h1 id="wiki-hero-title">Вики <em>Lumiko RPG</em></h1>
+      <p>Освой ремесло, собери свой билд или отправься с кланом за редкой добычей. В Lumiko RPG ты сам выбираешь, к чему стремиться.</p>
       <div class="hero-actions">
         <a class="hero-primary" href={base + '/start/'}>Первые шаги <span aria-hidden="true">→</span></a>
         <a class="hero-secondary" href={base + '/spawn/'}>Карта спавна</a>
       </div>
     </div>
-    <span class="hero-caption">✦ &nbsp; НА ГРАНИЦЕ ЧЁРНЫХ ЗЕМЕЛЬ</span>
   </section>
   <div class="home-guide">
     <div class="home-guide-head">
-      <span class="hero-kicker">✦ &nbsp; ПУТЕВОДИТЕЛЬ ПО LIMUKO</span>
+      <span class="hero-kicker">✦ &nbsp; ПУТЕВОДИТЕЛЬ ПО LUMIKO RPG</span>
       <h2>Выбери своё направление</h2>
       <p>Эти пути можно совмещать. Прогресс по веткам и ранги до «Легенды Limuko» смотри в <a href={base + '/research/'}>Древе изучений</a>.</p>
     </div>
@@ -31,6 +29,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <Jump to="blacklands" title="Чёрные земли" label="Сражайся за базы фракций и рискуй ради редкой добычи" />
       <Jump to="dungeons" title="Подземелья" label="Собирай ключи, изучай боссов и ищи редкие награды" />
     </div>
-    <p class="home-footer">LIMUKO &nbsp; ✦ &nbsp; ВИКИ ИГРОКА</p>
+    <p class="home-footer">LUMIKO RPG &nbsp; ✦ &nbsp; ВИКИ ИГРОКА</p>
   </div>
 </div>

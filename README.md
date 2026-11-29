@@ -1,4 +1,4 @@
-# Вики Limuko RPG
+# Вики Lumiko RPG
 
 Русскоязычная статическая вики на Astro Starlight.
 
