@@ -1,0 +1,42 @@
+---
+title: Подземелья
+description: Ключи, порталы, правила инстансов, боссы и награды.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import ItemIcon from '../../components/ItemIcon.astro';
+import Tier from '../../components/Tier.astro';
+import { dungeons } from '../../data/world.json';
+
+<PageIntro section="03 / МИР И ПРИКЛЮЧЕНИЯ" description="Возьми ключ, собери друзей у портала и зачисти свою копию подземелья." />
+
+## Как войти и пройти
+
+1. Открой `/dungeon` и выбери подземелье. Ключ можно сделать командой `/dungeon craft <id>`.
+2. Подойди к нужному порталу с ключом. Можно идти одному; если идёшь в пати, соберите всех в радиусе **{dungeons.radius} блоков**.
+3. Зачисти **{dungeons.packs} группы мобов**, затем подойди к боссу. На прохождение есть **{dungeons.minutes} минут**.
+4. После победы забери награды: выход через **{dungeons.exitSeconds} секунд**. Для досрочного выхода есть `/dungeon leave`.
+
+За каждого дополнительного участника босс получает +{dungeons.bossScaling}% здоровья, обычные мобы — +{dungeons.packScaling}%.
+
+## Действующие подземелья
+
+{dungeons.entries.map((dungeon) => (
+  <article class="wiki-gear-card">
+    <p><Tier tier={dungeon.tier} /> <strong>{dungeon.name}</strong></p>
+    <p><ItemIcon icon={dungeon.keyIcon} /><code>{'/dungeon craft ' + dungeon.id}</code> — {dungeon.ingredients}.</p>
+    <p>{dungeon.portal}</p>
+    <p><strong>Босс:</strong> {dungeon.boss}, {dungeon.hp} HP без масштабирования.</p>
+    <p><strong>Гарантированно:</strong> {dungeon.guaranteed}. <strong>Шанс:</strong> {dungeon.chance}</p>
+  </article>
+))}
+
+## Ключи из Чёрных земель
+
+У фракционных стражей возможен ключ Странника (3%) и ключ Рыцаря (1%); у капитана — ключ Рыцаря (5%). Для гарантированного маршрута используй рецепт, а не рассчитывай на случайную добычу.
+
+## Скоро
+
+{dungeons.upcoming.map((dungeon) => (
+  <p><span class="wiki-badge">Скоро</span> <strong>{dungeon.name}.</strong> {dungeon.description}</p>
+))}

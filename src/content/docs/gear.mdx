@@ -1,0 +1,75 @@
+---
+title: Снаряжение и тиры
+description: Тиры, оружие, щиты, броня, управление и эффекты предметов.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import Tier from '../../components/Tier.astro';
+import ItemIcon from '../../components/ItemIcon.astro';
+import WikiLink from '../../components/WikiLink.astro';
+import arsenal from '../../data/arsenal.json';
+import { gear } from '../../data/world.json';
+
+<PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Сначала выбери роль и оружие, затем подбери броню и проверь, какой тир уже открыт." />
+
+## Как читать тиры
+
+{gear.tiers.map((tier) => <Fragment><Tier tier={tier} />{' '}</Fragment>)}
+
+**T1** — стартовые вещи из лавок или крафта. **T2–T3** — крафт, аукцион и редкая добыча из подземелий. Для боевых вещей этих тиров нужно соответствующее <WikiLink to="mastery">владение</WikiLink>.
+
+<span class="wiki-badge">T4–T5 · снаряжение обновляется</span>
+
+{gear.vanilla}
+
+## Управление и способности
+
+| Предмет | Что нажать |
+| --- | --- |
+| Посох, клинок, щит | ПКМ — применить режим. Shift + ПКМ — сменить режим. |
+| Лук или арбалет | Режим срабатывает при выстреле. |
+| Шлем | Shift + F. |
+| Нагрудник | Shift + Q или Shift + ПКМ по блоку пустой рукой. |
+| Ботинки | Двойной Shift (до 350 мс). |
+| Поножи | Нет активной способности. |
+
+### Посохи и вторая рука
+
+- **Огонь:** Пирозаряд, Стена пламени, Инферно и Метеор. Урон и поджог.
+- **Вода:** Родник, Ледяное копьё, Приливная волна и Ливень. Лечение себя и пати.
+- **Гроза:** Удар молнии, Цепная дуга, Грозовая зона и Статическая тюрьма. Контроль противников.
+
+На T1 доступны три режима посоха, на T2–T3 — четыре. Книга подходящей стихии во второй руке уменьшает перезарядку, руна добавляет эффект стихии. Щит во второй руке назначает роль танка даже с посохом.
+
+### Сетовые бонусы
+
+Пассив включается от **двух частей одного комплекта**. При комбинации 2+2 действует только один сетовый бонус. Например, ледяной комплект замедляет атакующих. Направление роли всё равно задают предметы в руках, а не название комплекта.
+
+## Каталог снаряжения
+
+В таблицах — эффекты из карточек Арсенала. Боевая формула и владение могут менять итоговое число урона, лечения и перезарядки. В игре сверяй актуальный режим и требования через `/arsenal`.
+
+{gear.tiers.map((tier) => {
+  const items = arsenal.items.filter((item) => item.tier === tier);
+  return (
+    <details open={tier === 'T1'}>
+      <summary><Tier tier={tier} /> {items.length ? 'Предметы и эффекты (' + items.length + ')' : 'Снаряжение обновляется'}</summary>
+      {items.length > 0 && <div class="wiki-data-table"><table>
+        <thead><tr><th>Предмет</th><th>Роль и эффекты</th></tr></thead>
+        <tbody>{items.map((item) => <tr>
+          <td><ItemIcon icon={item.icon} /><strong>{item.name}</strong>{item.armor_set && <><br /><small>{item.armor_set}</small></>}</td>
+          <td>{item.role && item.role !== 'none' && item.role !== '—' && <div>{item.role}</div>}{item.abilities.length > 0 && <ul>{item.abilities.map((ability) => <li>{ability.replace(/^▸\s*/, '')}</li>)}</ul>}</td>
+        </tr>)}</tbody>
+      </table></div>}
+    </details>
+  );
+})}
+
+## Расходники
+
+<details>
+  <summary>Бинты, зелья, руны и книги</summary>
+  <ul>{arsenal.items.filter((item) => item.category === 'consumables').map((item) => <li><ItemIcon icon={item.icon} /><strong>{item.name}</strong>{item.abilities.length > 0 && ' — ' + item.abilities.join(' · ')}</li>)}</ul>
+</details>
+
+Смотри также <WikiLink to="builds">готовые сборки</WikiLink> и <WikiLink to="craft">рецепты и цены мастеров</WikiLink>.

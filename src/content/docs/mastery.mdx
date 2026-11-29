@@ -1,0 +1,45 @@
+---
+title: Мастерство
+description: Шесть боевых веток, изучения, пороги и ремесленные бонусы.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import Tier from '../../components/Tier.astro';
+import WikiLink from '../../components/WikiLink.astro';
+import branches from '../../data/branches.json';
+import { research } from '../../data/world.json';
+
+<PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Владение отвечает за то, что можно экипировать. Изучение открывает рецепты. Это два разных вида прогресса." />
+
+## Шесть боевых веток
+
+{Object.entries(branches).filter(([key]) => key.startsWith('mastery_')).map(([,branch]) => branch.name).join(' · ')}
+
+<table>
+  <thead><tr><th>Тир</th><th>Накопленный опыт ветки</th></tr></thead>
+  <tbody>{research.tiers.map((xp, i) => <tr><td><Tier tier={'T' + (i + 1)} /></td><td>{xp} XP</td></tr>)}</tbody>
+</table>
+
+- Обычный моб — **1 XP**, босс — **15 XP**, игрок — **10 XP**. Повторная награда за того же игрока — через 10 минут. Мобы спавнеров не считаются.
+- Пати получает полный базовый опыт за моба в радиусе 32 блоков, каждый по своей экипировке. PvP-опыт не делится.
+- За каждый уровень после T1: оружие **+3% урона**, у посоха также **−4% перезарядки**, у брони или щита **−2% входящего урона** при подходящей экипировке.
+
+Пороги T4–T5 уже заданы; это не означает, что всё боевое снаряжение этих тиров доступно.
+
+## Дерево изучений
+
+<span class="wiki-badge">Интерфейс · {research.status}</span>
+
+Открой `/destiny`. Ветки добычи развиваются от сбора и переработки, а ремесленные — от изготовления вещей. Если уровень требует несколько условий, выполни все. Новый интерфейс и категории описаны на странице <WikiLink to="research">«Древо изучений»</WikiLink>.
+
+<details>
+  <summary>Десять ремесленных веток</summary>
+  <ul>{Object.entries(branches).filter(([key]) => !key.startsWith('mastery_')).map(([,branch]) => <li><strong>{branch.name}.</strong> {branch.description}</li>)}</ul>
+</details>
+
+## Бонусы ремесла T4–T5
+
+<table>
+  <thead><tr><th>Тир ветки</th><th>Скидка мастера</th><th>Шанс двойного результата</th></tr></thead>
+  <tbody>{research.perks.map(([tier, discount, chance]) => <tr><td><Tier tier={'T' + tier} /></td><td>{discount}%</td><td>{chance}%</td></tr>)}</tbody>
+</table>

@@ -1,0 +1,60 @@
+import assert from 'node:assert/strict';
+import { mkdir } from 'node:fs/promises';
+import { chromium } from 'playwright-core';
+
+const base = new URL(process.env.WIKI_PREVIEW_URL ?? 'http://localhost:4321/limuko-wiki/');
+const routes = ['', 'start', 'spawn', 'gear', 'builds', 'mastery', 'research', 'craft', 'economy', 'party', 'clans', 'blacklands', 'dungeons', 'commands', 'faq', 'glossary'];
+const shots = { '': 'home', start: 'pervye-shagi', gear: 'snaryazhenie', blacklands: 'chyornye-zemli', dungeons: 'podzemelya' };
+await mkdir('shots', { recursive: true });
+const browser = await chromium.launch();
+try {
+  const page = await browser.newPage({ viewport: { width: 1440, height: 980 }, colorScheme: 'light' });
+  const failures = new Set();
+  const urls = new Set();
+  page.on('pageerror', (error) => failures.add(error.message));
+
+  for (const slug of routes) {
+    const url = new URL(slug ? slug + '/' : '', base);
+    assert.equal((await page.goto(url.href)).status(), 200, url.href);
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ru');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    for (const href of await page.locator('a[href], link[rel=icon]').evaluateAll((els) => els.map((el) => el.href))) {
+      if (new URL(href).origin === base.origin) {
+        assert.ok(href.startsWith(base.href), href);
+        urls.add(href.split('#')[0]);
+      }
+    }
+    const broken = await page.locator('img').evaluateAll(async (images) => {
+      await Promise.allSettled(images.map((img) => {
+        img.loading = 'eager';
+        return img.decode();
+      }));
+      return images.filter((img) => !img.naturalWidth).map((img) => img.src);
+    });
+    assert.deepEqual(broken, [], url.href);
+    if (slug === 'gear') {
+      const tier = page.locator('.sl-markdown-content details').filter({ has: page.locator('summary .tier[data-tier=T2]') });
+      const summary = tier.locator('summary');
+      await summary.click();
+      assert.equal(await tier.evaluate((el) => el.open), true);
+      await summary.click();
+      await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
+    }
+    if (Object.hasOwn(shots, slug)) {
+      await page.evaluate(() => document.fonts.ready);
+      await page.screenshot({ path: 'shots/' + shots[slug] + '.png', fullPage: true });
+    }
+  }
+  for (const url of urls) assert.ok((await page.request.get(url)).ok(), url);
+  await page.goto(base.href);
+  await page.locator('site-search button[data-open-modal]').click();
+  await page.locator('site-search input').fill('Незерская');
+  const result = page.locator('site-search').getByRole('link', { name: /Подземелья/ }).first();
+  await result.waitFor({ timeout: 10_000 });
+  assert.equal(new URL(await result.getAttribute('href'), base).pathname, new URL('dungeons/', base).pathname);
+  assert.deepEqual([...failures], []);
+  console.log(`${routes.length} Russian routes; ${urls.size} internal destinations; icons and art decoded; gear tiers and Russian Pagefind search verified.`);
+  console.log(Object.values(shots).map((name) => 'shots/' + name + '.png').join('\n'));
+} finally {
+  await browser.close();
+}

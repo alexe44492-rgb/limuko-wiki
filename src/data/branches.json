@@ -1,0 +1,381 @@
+{
+  "wood": {
+    "name": "Древесина",
+    "description": "Рубка дерева, доски и древки. Открывает путь к магическим древкам.",
+    "tiers": {
+      "1": {
+        "wood_collected": 0
+      },
+      "2": {
+        "wood_collected": 64
+      },
+      "3": {
+        "wood_collected": 192,
+        "planks_created": 64
+      },
+      "4": {
+        "wood_collected": 512,
+        "staff_handles_created": 4
+      },
+      "5": {
+        "wood_collected": 1200,
+        "staff_handles_created": 12
+      }
+    }
+  },
+  "cloth": {
+    "name": "Ткань",
+    "description": "Цветы, лепестки, бинты и тканевые узлы. Нужна для алхимии и рунических связок.",
+    "tiers": {
+      "1": {
+        "fiber_collected": 0
+      },
+      "2": {
+        "fiber_collected": 16
+      },
+      "3": {
+        "fiber_collected": 64,
+        "cloth_created": 16
+      },
+      "4": {
+        "cloth_created": 48,
+        "enchanted_threads_created": 1
+      },
+      "5": {
+        "cloth_created": 96,
+        "enchanted_threads_created": 4
+      }
+    }
+  },
+  "arcana": {
+    "name": "Аркана",
+    "description": "Элементы, руны и книги стихий. Открывает магические компоненты.",
+    "tiers": {
+      "1": {
+        "arcane_dust_collected": 0
+      },
+      "2": {
+        "arcane_dust_collected": 1
+      },
+      "3": {
+        "arcane_dust_collected": 3,
+        "rune_fragments_collected": 3
+      },
+      "4": {
+        "arcane_cores_created": 1
+      },
+      "5": {
+        "arcane_cores_created": 6,
+        "rune_fragments_collected": 9
+      }
+    }
+  },
+  "staffs": {
+    "name": "Посохи",
+    "description": "T1 = старые базовые посохи. T2 = новые красивые боевые посохи. T3 = усиленные версии с более сильным кастом.",
+    "tiers": {
+      "1": {
+        "wood_tier": 2,
+        "cloth_tier": 2,
+        "arcana_tier": 1
+      },
+      "2": {
+        "staffs_t1_crafted": 1,
+        "staff_focuses_created": 3
+      },
+      "3": {
+        "staffs_t2_crafted": 1,
+        "arcane_cores_created": 2
+      },
+      "4": {
+        "staffs_t3_crafted": 1,
+        "rune_fragments_collected": 6
+      },
+      "5": {
+        "staffs_t3_crafted": 3,
+        "arcane_cores_created": 6,
+        "rune_fragments_collected": 12
+      }
+    }
+  },
+  "metal": {
+    "name": "Металл",
+    "description": "Слитки, ядра клинков и тяжёлые сплавы. Основа для кузнечных и мечевых веток.",
+    "tiers": {
+      "1": {
+        "metal_scraps_collected": 0
+      },
+      "2": {
+        "metal_scraps_collected": 32
+      },
+      "3": {
+        "ingots_refined": 32,
+        "blade_cores_created": 2
+      },
+      "4": {
+        "ingots_refined": 96,
+        "dark_alloys_created": 4
+      },
+      "5": {
+        "ingots_refined": 192,
+        "dark_alloys_created": 12
+      }
+    }
+  },
+  "blades": {
+    "name": "Клинки",
+    "description": "T1 = редкие боевые клинки. T2 = усиленные рунические и душевые мечи. T3 = тяжёлые императорские и легендарные клинки.",
+    "tiers": {
+      "1": {
+        "metal_tier": 2,
+        "arcana_tier": 2
+      },
+      "2": {
+        "blades_t1_crafted": 1,
+        "blade_cores_created": 2
+      },
+      "3": {
+        "blades_t2_crafted": 1,
+        "dark_alloys_created": 2
+      },
+      "4": {
+        "blades_t3_crafted": 1,
+        "dark_alloys_created": 6
+      },
+      "5": {
+        "blades_t3_crafted": 3,
+        "dark_alloys_created": 12
+      }
+    }
+  },
+  "bows": {
+    "name": "Луки",
+    "description": "Лёгкие дальние клинки и меткие выстрелы. Основаны на дереве, ткани и аркане.",
+    "tiers": {
+      "1": {
+        "wood_tier": 2,
+        "cloth_tier": 2
+      },
+      "2": {
+        "bows_t1_crafted": 1,
+        "cloth_created": 24
+      },
+      "3": {
+        "bows_t2_crafted": 1,
+        "arcane_cores_created": 2
+      },
+      "4": {
+        "bows_t3_crafted": 1,
+        "rune_fragments_collected": 6
+      },
+      "5": {
+        "bows_t3_crafted": 3,
+        "rune_fragments_collected": 12
+      }
+    }
+  },
+  "crossbows": {
+    "name": "Арбалеты",
+    "description": "Тяжёлые дальнобойные болты и взрывные выстрелы. Требуют дерево, металл и аркану.",
+    "tiers": {
+      "1": {
+        "wood_tier": 2,
+        "metal_tier": 2
+      },
+      "2": {
+        "crossbows_t1_crafted": 1,
+        "blade_cores_created": 2
+      },
+      "3": {
+        "crossbows_t2_crafted": 1,
+        "dark_alloys_created": 2
+      },
+      "4": {
+        "crossbows_t3_crafted": 1,
+        "dark_alloys_created": 6
+      },
+      "5": {
+        "crossbows_t3_crafted": 3,
+        "dark_alloys_created": 12
+      }
+    }
+  },
+  "shields": {
+    "name": "Щиты",
+    "description": "Защита, контрмеры и ауры поддержки. Опираются на металл, ткань и аркану.",
+    "tiers": {
+      "1": {
+        "metal_tier": 2,
+        "cloth_tier": 2
+      },
+      "2": {
+        "shields_t1_crafted": 1,
+        "enchanted_threads_created": 2
+      },
+      "3": {
+        "shields_t2_crafted": 1,
+        "dark_alloys_created": 2
+      },
+      "4": {
+        "shields_t3_crafted": 1,
+        "arcane_cores_created": 4
+      },
+      "5": {
+        "shields_t3_crafted": 3,
+        "arcane_cores_created": 8
+      }
+    }
+  },
+  "armor": {
+    "name": "Броня",
+    "description": "Наборы брони, шлемы, нагрудники, поножи и ботинки. Связь оружия и билдов как в Albion-стиле.",
+    "tiers": {
+      "1": {
+        "cloth_tier": 2,
+        "metal_tier": 2
+      },
+      "2": {
+        "armor_t1_crafted": 4,
+        "enchanted_threads_created": 2
+      },
+      "3": {
+        "armor_t2_crafted": 4,
+        "dark_alloys_created": 2
+      },
+      "4": {
+        "armor_t3_crafted": 2,
+        "arcane_cores_created": 4
+      },
+      "5": {
+        "armor_t3_crafted": 8,
+        "arcane_cores_created": 8
+      }
+    }
+  },
+  "mastery_staffs": {
+    "name": "Владение: Посохи",
+    "description": "Боевой опыт: убийства с посохом в руке. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_staffs_xp": 0
+      },
+      "2": {
+        "mastery_staffs_xp": 40
+      },
+      "3": {
+        "mastery_staffs_xp": 150
+      },
+      "4": {
+        "mastery_staffs_xp": 400
+      },
+      "5": {
+        "mastery_staffs_xp": 1000
+      }
+    }
+  },
+  "mastery_blades": {
+    "name": "Владение: Клинки",
+    "description": "Боевой опыт: убийства с мечом или топором в руке. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_blades_xp": 0
+      },
+      "2": {
+        "mastery_blades_xp": 40
+      },
+      "3": {
+        "mastery_blades_xp": 150
+      },
+      "4": {
+        "mastery_blades_xp": 400
+      },
+      "5": {
+        "mastery_blades_xp": 1000
+      }
+    }
+  },
+  "mastery_bows": {
+    "name": "Владение: Луки",
+    "description": "Боевой опыт: убийства с луком в руке. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_bows_xp": 0
+      },
+      "2": {
+        "mastery_bows_xp": 40
+      },
+      "3": {
+        "mastery_bows_xp": 150
+      },
+      "4": {
+        "mastery_bows_xp": 400
+      },
+      "5": {
+        "mastery_bows_xp": 1000
+      }
+    }
+  },
+  "mastery_crossbows": {
+    "name": "Владение: Арбалеты",
+    "description": "Боевой опыт: убийства с арбалетом в руке. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_crossbows_xp": 0
+      },
+      "2": {
+        "mastery_crossbows_xp": 40
+      },
+      "3": {
+        "mastery_crossbows_xp": 150
+      },
+      "4": {
+        "mastery_crossbows_xp": 400
+      },
+      "5": {
+        "mastery_crossbows_xp": 1000
+      }
+    }
+  },
+  "mastery_shields": {
+    "name": "Владение: Щиты",
+    "description": "Боевой опыт: убийства со щитом во второй руке. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_shields_xp": 0
+      },
+      "2": {
+        "mastery_shields_xp": 40
+      },
+      "3": {
+        "mastery_shields_xp": 150
+      },
+      "4": {
+        "mastery_shields_xp": 400
+      },
+      "5": {
+        "mastery_shields_xp": 1000
+      }
+    }
+  },
+  "mastery_armor": {
+    "name": "Владение: Броня",
+    "description": "Боевой опыт: убийства в надетой броне. Без владения T2–T3 использовать нельзя.",
+    "tiers": {
+      "1": {
+        "mastery_armor_xp": 0
+      },
+      "2": {
+        "mastery_armor_xp": 40
+      },
+      "3": {
+        "mastery_armor_xp": 150
+      },
+      "4": {
+        "mastery_armor_xp": 400
+      },
+      "5": {
+        "mastery_armor_xp": 1000
+      }
+    }
+  }
+}

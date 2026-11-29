@@ -1,0 +1,38 @@
+---
+title: Экономика
+description: Гемы, лавки, скупка, аукцион и комиссии.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import ItemIcon from '../../components/ItemIcon.astro';
+import WikiLink from '../../components/WikiLink.astro';
+import offers from '../../data/offers.json';
+import { economy } from '../../data/world.json';
+
+<PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Гемы идут на покупку припасов, работу мастеров и сделки с другими игроками." />
+
+## Деньги и магазины
+
+**Гемы** — основная игровая валюта. **Кристаллы** — отдельная валюта, которую можно обменять через `/exchange`: 1 кристалл = **{economy.exchangeRate} гемов**.
+
+NPC продают экипировку только **{economy.npcGearTier}**. У них также есть расходники и отдельные материалы. Некоторые NPC скупают ресурсы; **снаряжение продавай через аукцион**, а не NPC. Чтобы получить T2 и выше, <WikiLink to="craft">крафти</WikiLink>, проверяй лоты игроков или ищи редкую добычу подземелий.
+
+## Аукцион
+
+1. Открой `/ah`, чтобы посмотреть цены и чужие лоты.
+2. Возьми предмет в основную руку и введи `/ah sell <цена>`.
+3. Проверяй лоты в `/ah my`. Забери просроченный предмет через `/ah collect`.
+
+Лот живёт **24 часа**. Обычно доступно **5 лотов**, с VIP — **10**. Размещение стоит **2%** (от 5 до 750 гемов), с продажи удерживается **8%** (не более 3 500). Минимальная цена — 5 гемов; потолок зависит от категории: еда 350, ресурсы 6 000, ванильная экипировка 18 000, прочие ванильные предметы 2 500, разрешённые кастомные предметы 60 000. Квестовые, привязанные и некоторые кастомные вещи нельзя продать.
+
+## Предложения лавок
+
+<span class="wiki-badge">Цены текущих лавок · меню {economy.menuStatus}</span>
+
+{Object.entries(Object.groupBy(offers, (offer) => offer.panel)).map(([panel, rows]) => <details>
+  <summary>{{alchemist_shop:'Маг-алхимик',armor_master_shop:'Мастер брони',blacksmith_shop:'Кузнец',blade_master_shop:'Мастер клинков',bowyer_shop:'Мастер луков',butcher_shop:'Мясник',crossbow_master_shop:'Мастер арбалетов',farmer_shop:'Фермер',fisherman_shop:'Рыбак',medic_shop:'Медик',paladin_shop:'Целитель',shield_master_shop:'Мастер щитов',tinkerer_shop:'Алхимик'}[panel] ?? panel.replace(/_shop$/, '')}</summary>
+  <div class="wiki-data-table"><table>
+    <thead><tr><th>Предмет</th><th>Действие игрока</th><th>Кол-во</th><th>Цена</th></tr></thead>
+    <tbody>{rows.map((offer) => <tr><td><ItemIcon icon={offer.icon} />{offer.name}</td><td>{offer.action === 'buy' ? 'Купить' : 'Продать'}</td><td>{offer.count}</td><td>{offer.price} {offer.currency === 'gems' ? 'гемов' : 'кристаллов'}</td></tr>)}</tbody>
+  </table></div>
+</details>)}

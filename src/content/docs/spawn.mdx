@@ -1,0 +1,29 @@
+---
+title: Спавн и NPC
+description: Где найти Королеву, торговцев, мастеров и портал в Чёрные земли.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import WikiLink from '../../components/WikiLink.astro';
+import world from '../../data/world.json';
+
+<PageIntro section="01 / НАЧАЛО ПУТИ" description="Спавн — место, где начинается путь: задания, лавки, ремесло и выход к фракциям." />
+
+## Ориентиры
+
+<span class="wiki-badge">Карта спавна · {world.spawn.status}</span>
+
+Введи `/spawn`, затем `/nav` и выбери нужную точку. Для первой встречи с Королевой используй `/nav guide`. Если только вошёл, начни с её меню, а не с портала в PvP.
+
+<div class="wiki-data-table">
+  <table>
+    <thead><tr><th>Кого или что искать</th><th>Навигация</th><th>Зачем идти</th></tr></thead>
+    <tbody>{world.spawn.points.map(([name, id, purpose]) => <tr><td>{name}</td><td><code>{'/nav ' + id}</code></td><td>{purpose}</td></tr>)}</tbody>
+  </table>
+</div>
+
+## Маршрут по городу
+
+**Королева → ремесленная лавка или целитель → фракции и портал**, если собираешься в Чёрные земли. Набор лавок и их размещение уточняются; навигация полезнее старых координат. Крафт можно открыть и без поиска мастера: `/destiny stations`.
+
+Дальше: <WikiLink to="start">маршрут первого часа</WikiLink> · <WikiLink to="economy">экономика и торговля</WikiLink>.

@@ -1,0 +1,34 @@
+---
+title: Роли и билды
+description: Чем отличаются роли и как собрать комплект из Арсенала.
+---
+
+import PageIntro from '../../components/PageIntro.astro';
+import Tier from '../../components/Tier.astro';
+import arsenal from '../../data/arsenal.json';
+
+<PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="У персонажа нет фиксированного класса. Сменил оружие или взял щит — изменилась роль." />
+
+## Что взять в руки
+
+| Роль | Снаряжение | Что даёт |
+| --- | --- | --- |
+| Танк | Распознанный щит во второй руке (приоритет над оружием) | −6% входящего урона. |
+| Хил | Водный посох | +20% лечения. |
+| Контроль | Грозовой посох | Слабость I и подсветка на 40 тиков; окно 6 секунд на цель. |
+| Урон | Огненный посох, клинок, лук или арбалет | +5% исходящего урона. |
+
+Ледяное снаряжение может замедлять, но само по себе не даёт роль «Контроль».
+
+## Готовые сборки из Арсенала
+
+Открой `/arsenal` → сборки. Для первого подземелья начни со щита, водного посоха и источника урона. В одиночку выбери то, чем удобнее убивать мобов, и возьми лечение.
+
+{['T1','T2','T3'].map((tier) => <details open={tier === 'T1'}>
+  <summary><Tier tier={tier} /> Сборки</summary>
+  {arsenal.builds.filter((build) => build.tier === tier).map((build) => <article class="wiki-gear-card">
+    <strong>{build.name}</strong> · {build.why.join(' · ')}
+    <div>Владение: {build.mastery.join(', ')}</div>
+    <div>{Object.entries(build.slots).map(([slot, id]) => <div><small>{{main_hand:'Основная рука',off_hand:'Вторая рука',helmet:'Шлем',chest:'Нагрудник',leggings:'Поножи',boots:'Ботинки'}[slot] ?? slot}: {arsenal.items.find((item) => item.id === id)?.name ?? id}</small></div>)}</div>
+  </article>)}
+</details>)}
