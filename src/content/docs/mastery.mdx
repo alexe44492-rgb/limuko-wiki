@@ -28,12 +28,7 @@ import { research } from '../../data/world.json';
 
 ## Дерево изучений
 
-Открой `/destiny`. Ветки добычи развиваются от сбора и переработки, а ремесленные — от изготовления вещей. Если уровень требует несколько условий, выполни все. Интерфейс «Доска судьбы» и категории описаны на странице <WikiLink to="research">«Древо изучений»</WikiLink>.
-
-<details>
-  <summary>Десять ремесленных веток</summary>
-  <ul>{Object.entries(branches).filter(([key]) => !key.startsWith('mastery_')).map(([,branch]) => <li><strong>{branch.name}.</strong> {branch.description}</li>)}</ul>
-</details>
+Открой `/destinyboard`. Ветки добычи развиваются от сбора и переработки, а ремесленные — от изготовления вещей. Если уровень требует несколько условий, выполни все. Условия каждого тира собраны на странице <WikiLink to="research">«Древо изучений»</WikiLink>.
 
 ## Бонусы ремесла T4–T5
 

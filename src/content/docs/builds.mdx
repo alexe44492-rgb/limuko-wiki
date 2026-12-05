@@ -32,6 +32,6 @@ import arsenal from '../../data/arsenal.json';
   {arsenal.builds.filter((build) => build.tier === tier).map((build) => <article class="wiki-gear-card">
     <strong>{build.name}</strong> · {build.why.join(' · ')}
     <div>Владение: {build.mastery.join(', ')}</div>
-    <div>{Object.entries(build.slots).map(([slot, id]) => <div><small>{{main_hand:'Основная рука',off_hand:'Вторая рука',helmet:'Шлем',chest:'Нагрудник',leggings:'Поножи',boots:'Ботинки'}[slot] ?? slot}: {arsenal.items.find((item) => item.id === id)?.name ?? id}</small></div>)}</div>
+    <div>{Object.entries(build.slots).map(([slot, id]) => <div><small>{{main_hand:'Основная рука',off_hand:'Вторая рука',helmet:'Шлем',chest:'Нагрудник',leggings:'Поножи',boots:'Ботинки'}[slot] ?? slot}: {arsenal.items.find((item) => item.id === id)?.name ?? id ?? '—'}</small></div>)}</div>
   </article>)}
 </details>)}

@@ -37,15 +37,25 @@ try {
       assert.equal(await page.locator('img[src$="shop-buy.webp"], img[src$="shop-sell.webp"]').count(), 2);
       const beef = page.locator('tr').filter({ hasText: 'Сырая говядина x16' });
       assert.deepEqual(await beef.locator('td:nth-child(2)').allTextContents(), ['Купить', 'Продать']);
+      const mage = page.locator('details').filter({ has: page.getByText('Маг-алхимик', { exact: true }) });
+      assert.equal(await mage.locator('tr').filter({ hasText: /Базовый .* посох I.*Купить.*1600/ }).count(), 3);
     }
     if (slug === 'craft') {
       assert.equal(await page.locator('img[src$="craft-menu.webp"]').count(), 1);
-      assert.equal(await page.locator('.wiki-data-table').count(), 10);
+      assert.equal(await page.locator('.wiki-data-table').count(), 12);
       assert.equal(await page.getByRole('cell', { name: '5200', exact: true, includeHidden: true }).count() > 0, true);
+      for (const [name, count] of [['Мастерская брони', 28], ['Кузня брони T4', 8], ['Кузня брони T5', 8]]) {
+        const station = page.locator('details').filter({ has: page.getByText(name, { exact: true }) });
+        assert.equal(await station.locator('tbody tr').count(), count);
+      }
+      const starterStaff = page.locator('tr').filter({ hasText: 'Базовый огненный посох I' });
+      assert.equal(await starterStaff.locator('td').nth(2).textContent(), '—');
     }
     if (slug === 'research') {
       assert.equal(await page.locator('img[src$="research-board.webp"]').count(), 1);
       assert.match(await page.locator('main').innerText(), /Доска судьбы/);
+      const armor = page.locator('details').filter({ has: page.getByText('Броня', { exact: true }) });
+      assert.match(await armor.textContent(), /части брони T1 — 4 шт\./);
     }
     if (slug === 'dungeons') {
       assert.equal(await page.locator('article.wiki-gear-card').count(), 4);
@@ -83,11 +93,11 @@ try {
       await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     }
     if (slug === 'gear') {
-      assert.equal(await page.locator('.wiki-armor-tiers img').count(), 5);
       const gearText = await page.locator('main').textContent();
-      assert.match(gearText, /Латный шлем «Рунный» I/);
-      assert.doesNotMatch(gearText, /Шлем Ледяного|Посох Прилива II II/);
-      for (const [tier, count] of Object.entries({ T1: 21, T2: 28, T3: 30, T4: 26, T5: 26 })) {
+      assert.match(gearText, /Шлем «Римский воин» · T1/);
+      assert.match(gearText, /Нагрудник «Эмиссар» · T5/);
+      assert.doesNotMatch(gearText, /Шлем Ледяного|Посох Прилива II II|Латный шлем «Рунный» I/);
+      for (const [tier, count] of Object.entries({ T1: 17, T2: 24, T3: 26, T4: 18, T5: 18 })) {
         assert.equal(await page.locator('details').filter({ has: page.locator('summary .tier[data-tier=' + tier + ']') }).locator('tbody tr').count(), count);
       }
       const tier = page.locator('.sl-markdown-content details').filter({ has: page.locator('summary .tier[data-tier=T2]') });

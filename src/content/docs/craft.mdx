@@ -5,33 +5,18 @@ description: Станки, ингредиенты, требования и це�
 
 import PageIntro from '../../components/PageIntro.astro';
 import WikiLink from '../../components/WikiLink.astro';
-import arsenal from '../../data/arsenal.json';
 import craft from '../../data/craft.json';
-import ingredientLabels from '../../data/craft-ingredients.json';
+import { requirementLabel } from '../../data/requirement-labels.js';
 
 export const fees = craft.recipes.map(({ fee }) => fee);
-export const itemNames = new Map([
-  ...Object.entries(ingredientLabels),
-  ...arsenal.items.map(({ id, name }) => [id, name]),
-]);
-export const craftedKinds = {
-  armor: 'части брони',
-  bows: 'луки',
-  crossbows: 'арбалеты',
-  shields: 'щиты',
-};
-export const requirementLabel = (key, count) => {
-  const stat = /^(armor|bows|crossbows|shields)_t([1-5])_crafted$/.exec(key);
-  return stat ? `Изготовить: ${craftedKinds[stat[1]]} T${stat[2]} — ${count} шт.` : `${key} T${count}`;
-};
 
 <PageIntro section="02 / СНАРЯЖЕНИЕ И РЕМЕСЛО" description="Найди станок, открой рецепт в ветке изучений и принеси мастеру ингредиенты и гемы." />
 
 ## Как пользоваться станком
 
-На спавне {Object.keys(craft.stations).length} станков: для древесины, ткани, арканы, посохов, металла, клинков, луков, арбалетов, щитов и брони. У каждого — своё меню рецептов.
+В меню **{Object.keys(craft.stations).length} станков**. У каждого — свой список рецептов.
 
-1. Нажми ПКМ по мастеру нужного станка или открой список станков через `/destiny stations`.
+1. Нажми ПКМ по мастеру нужного станка или открой список станков через `/destinyboard stations`.
 2. Выбери рецепт и проверь, какой уровень изучения нужен, какие нужны ингредиенты и сколько гемов берёт мастер. Например, для **древка посоха** нужны «Древесина T2», **4 палки и 1 дубовое бревно**.
 3. Изготовь предмет через меню. Открытие меню бесплатно, а плата взимается за каждое изготовление: древко стоит **10 гемов**.
 
@@ -41,19 +26,17 @@ export const requirementLabel = (key, count) => {
 
 ## Рецепты по станкам
 
-Для брони T4 и T5 в меню кузни есть отдельные разделы. Оба используют ту же ветку «Броня». Если в таблице указано «В меню», требования лучше проверить на самом станке.
+Из **44 рецептов брони** 28 (**T1–T3**) находятся в основной мастерской брони. У **T4** и **T5** свои кузни по восемь рецептов. Ищи их через `/destinyboard stations`; обе используют ветку «Броня».
 
 {Object.entries(craft.stations).map(([id, name]) => <details>
   <summary>{name}</summary>
   <div class="wiki-data-table"><table>
     <thead><tr><th>Результат</th><th>Ингредиенты</th><th>Изучения</th><th>Гемы</th></tr></thead>
-    {[['', ''], ...Object.entries(craft.stationSections[id] ?? {})].map(([section, label]) => <tbody>
-    {label && <tr><th colspan="4">{label}</th></tr>}
-    {craft.recipes.filter((r) => r.station === id && (r.section ?? '') === section).map((r) => <tr>
+    <tbody>{craft.recipes.filter((r) => r.station === id).map((r) => <tr>
       <td><strong>{r.name}</strong> ×{r.amount}</td>
-      <td>{r.ingredients.map(([ingredient, amount]) => (itemNames.get(ingredient) ?? ingredient) + ' ×' + amount).join(', ')}</td>
-      <td>{r.requires ? (Object.entries(r.requires).map(([key, count]) => requirementLabel(key, count)).join(', ') || '—') : 'В меню'}</td>
+      <td>{r.ingredients.map(([ingredient, amount]) => ingredient + ' ×' + amount).join(', ')}</td>
+      <td>{Object.entries(r.requires).map(([key, count]) => requirementLabel(key, count)).join(', ') || '—'}</td>
       <td>{r.fee}</td>
-    </tr>)}</tbody>)}
+    </tr>)}</tbody>
   </table></div>
 </details>)}

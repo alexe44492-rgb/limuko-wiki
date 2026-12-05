@@ -64,28 +64,10 @@
   },
   {
     "panel": "alchemist_shop",
-    "name": "Малое зелье лечения",
-    "action": "sell",
-    "count": 1,
-    "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
     "name": "Среднее зелье лечения",
     "action": "buy",
     "count": 1,
     "price": 220,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
-    "name": "Среднее зелье лечения",
-    "action": "sell",
-    "count": 1,
-    "price": 30,
     "currency": "gems",
     "icon": null
   },
@@ -100,28 +82,10 @@
   },
   {
     "panel": "alchemist_shop",
-    "name": "Большое зелье лечения",
-    "action": "sell",
-    "count": 1,
-    "price": 55,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
     "name": "Зелье скорости работы",
     "action": "buy",
     "count": 1,
     "price": 420,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
-    "name": "Зелье скорости работы",
-    "action": "sell",
-    "count": 1,
-    "price": 55,
     "currency": "gems",
     "icon": null
   },
@@ -136,28 +100,10 @@
   },
   {
     "panel": "alchemist_shop",
-    "name": "Зелье регена и щита",
-    "action": "sell",
-    "count": 1,
-    "price": 65,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
     "name": "Зелье сопротивления огню",
     "action": "buy",
     "count": 1,
     "price": 520,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "alchemist_shop",
-    "name": "Зелье сопротивления огню",
-    "action": "sell",
-    "count": 1,
-    "price": 70,
     "currency": "gems",
     "icon": null
   },
@@ -198,17 +144,62 @@
     "icon": null
   },
   {
-    "panel": "armor_master_shop",
-    "name": "Латный шлем «Рунный» I",
-    "action": "buy",
+    "panel": "alchemist_shop",
+    "name": "Малое зелье лечения",
+    "action": "sell",
     "count": 1,
-    "price": 2800,
+    "price": 16,
     "currency": "gems",
-    "icon": "frostbitehelmet"
+    "icon": null
+  },
+  {
+    "panel": "alchemist_shop",
+    "name": "Среднее зелье лечения",
+    "action": "sell",
+    "count": 1,
+    "price": 30,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "alchemist_shop",
+    "name": "Большое зелье лечения",
+    "action": "sell",
+    "count": 1,
+    "price": 55,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "alchemist_shop",
+    "name": "Зелье скорости работы",
+    "action": "sell",
+    "count": 1,
+    "price": 55,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "alchemist_shop",
+    "name": "Зелье регена и щита",
+    "action": "sell",
+    "count": 1,
+    "price": 65,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "alchemist_shop",
+    "name": "Зелье сопротивления огню",
+    "action": "sell",
+    "count": 1,
+    "price": 70,
+    "currency": "gems",
+    "icon": null
   },
   {
     "panel": "armor_master_shop",
-    "name": "Латный нагрудник «Рунный» I",
+    "name": "Шлем «Римский воин» · T1",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -217,7 +208,7 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Латные поножи «Рунный» I",
+    "name": "Нагрудник «Римский воин» · T1",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -226,7 +217,52 @@
   },
   {
     "panel": "armor_master_shop",
-    "name": "Латные сапоги «Рунный» I",
+    "name": "Поножи «Римский воин» · T1",
+    "action": "buy",
+    "count": 1,
+    "price": 2800,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "armor_master_shop",
+    "name": "Ботинки «Римский воин» · T1",
+    "action": "buy",
+    "count": 1,
+    "price": 2800,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "armor_master_shop",
+    "name": "Шлем «Сакура» · T1",
+    "action": "buy",
+    "count": 1,
+    "price": 2800,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "armor_master_shop",
+    "name": "Нагрудник «Сакура» · T1",
+    "action": "buy",
+    "count": 1,
+    "price": 2800,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "armor_master_shop",
+    "name": "Поножи «Сакура» · T1",
+    "action": "buy",
+    "count": 1,
+    "price": 2800,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "armor_master_shop",
+    "name": "Ботинки «Сакура» · T1",
     "action": "buy",
     "count": 1,
     "price": 2800,
@@ -244,28 +280,10 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Сырое серебро",
-    "action": "sell",
-    "count": 1,
-    "price": 18,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Серебряный слиток",
     "action": "buy",
     "count": 1,
     "price": 220,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
-    "name": "Серебряный слиток",
-    "action": "sell",
-    "count": 1,
-    "price": 32,
     "currency": "gems",
     "icon": null
   },
@@ -280,28 +298,10 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Серебряная руда",
-    "action": "sell",
-    "count": 1,
-    "price": 45,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Серебро в сланце",
     "action": "buy",
     "count": 1,
     "price": 420,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
-    "name": "Серебро в сланце",
-    "action": "sell",
-    "count": 1,
-    "price": 55,
     "currency": "gems",
     "icon": null
   },
@@ -316,28 +316,10 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Сырой литий",
-    "action": "sell",
-    "count": 1,
-    "price": 25,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Литиевый слиток",
     "action": "buy",
     "count": 1,
     "price": 330,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
-    "name": "Литиевый слиток",
-    "action": "sell",
-    "count": 1,
-    "price": 45,
     "currency": "gems",
     "icon": null
   },
@@ -352,28 +334,10 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Литиевая руда",
-    "action": "sell",
-    "count": 1,
-    "price": 65,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Литий в сланце",
     "action": "buy",
     "count": 1,
     "price": 600,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
-    "name": "Литий в сланце",
-    "action": "sell",
-    "count": 1,
-    "price": 80,
     "currency": "gems",
     "icon": null
   },
@@ -388,15 +352,6 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Рубин",
-    "action": "sell",
-    "count": 1,
-    "price": 60,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Топаз",
     "action": "buy",
     "count": 1,
@@ -406,28 +361,10 @@
   },
   {
     "panel": "blacksmith_shop",
-    "name": "Топаз",
-    "action": "sell",
-    "count": 1,
-    "price": 50,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
     "name": "Аквамарин",
     "action": "buy",
     "count": 1,
     "price": 520,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "blacksmith_shop",
-    "name": "Аквамарин",
-    "action": "sell",
-    "count": 1,
-    "price": 70,
     "currency": "gems",
     "icon": null
   },
@@ -567,6 +504,105 @@
     "icon": null
   },
   {
+    "panel": "blacksmith_shop",
+    "name": "Сырое серебро",
+    "action": "sell",
+    "count": 1,
+    "price": 18,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Серебряный слиток",
+    "action": "sell",
+    "count": 1,
+    "price": 32,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Серебряная руда",
+    "action": "sell",
+    "count": 1,
+    "price": 45,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Серебро в сланце",
+    "action": "sell",
+    "count": 1,
+    "price": 55,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Сырой литий",
+    "action": "sell",
+    "count": 1,
+    "price": 25,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Литиевый слиток",
+    "action": "sell",
+    "count": 1,
+    "price": 45,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Литиевая руда",
+    "action": "sell",
+    "count": 1,
+    "price": 65,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Литий в сланце",
+    "action": "sell",
+    "count": 1,
+    "price": 80,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Рубин",
+    "action": "sell",
+    "count": 1,
+    "price": 60,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Топаз",
+    "action": "sell",
+    "count": 1,
+    "price": 50,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "blacksmith_shop",
+    "name": "Аквамарин",
+    "action": "sell",
+    "count": 1,
+    "price": 70,
+    "currency": "gems",
+    "icon": null
+  },
+  {
     "panel": "blade_master_shop",
     "name": "Клинок Магмы",
     "action": "buy",
@@ -613,28 +649,10 @@
   },
   {
     "panel": "butcher_shop",
-    "name": "Сырая говядина x16",
-    "action": "sellvanilla",
-    "count": 16,
-    "price": 14,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
     "name": "Жареная говядина x8",
     "action": "buyvanilla",
     "count": 8,
     "price": 128,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Жареная говядина x8",
-    "action": "sellvanilla",
-    "count": 8,
-    "price": 20,
     "currency": "gems",
     "icon": null
   },
@@ -649,28 +667,10 @@
   },
   {
     "panel": "butcher_shop",
-    "name": "Сырая курица x16",
-    "action": "sellvanilla",
-    "count": 16,
-    "price": 12,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
     "name": "Жареная курица x8",
     "action": "buyvanilla",
     "count": 8,
     "price": 112,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Жареная курица x8",
-    "action": "sellvanilla",
-    "count": 8,
-    "price": 18,
     "currency": "gems",
     "icon": null
   },
@@ -685,7 +685,61 @@
   },
   {
     "panel": "butcher_shop",
-    "name": "Сырая свинина x16",
+    "name": "Жареная свинина x8",
+    "action": "buyvanilla",
+    "count": 8,
+    "price": 128,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Сырая баранина x16",
+    "action": "buyvanilla",
+    "count": 16,
+    "price": 88,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Жареная баранина x8",
+    "action": "buyvanilla",
+    "count": 8,
+    "price": 112,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Крольчатина x8",
+    "action": "buyvanilla",
+    "count": 8,
+    "price": 80,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Жареный кролик x8",
+    "action": "buyvanilla",
+    "count": 8,
+    "price": 108,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Кожа x8",
+    "action": "buyvanilla",
+    "count": 8,
+    "price": 150,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Сырая говядина x16",
     "action": "sellvanilla",
     "count": 16,
     "price": 14,
@@ -694,10 +748,37 @@
   },
   {
     "panel": "butcher_shop",
-    "name": "Жареная свинина x8",
-    "action": "buyvanilla",
+    "name": "Жареная говядина x8",
+    "action": "sellvanilla",
     "count": 8,
-    "price": 128,
+    "price": 20,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Сырая курица x16",
+    "action": "sellvanilla",
+    "count": 16,
+    "price": 12,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Жареная курица x8",
+    "action": "sellvanilla",
+    "count": 8,
+    "price": 18,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "butcher_shop",
+    "name": "Сырая свинина x16",
+    "action": "sellvanilla",
+    "count": 16,
+    "price": 14,
     "currency": "gems",
     "icon": null
   },
@@ -713,15 +794,6 @@
   {
     "panel": "butcher_shop",
     "name": "Сырая баранина x16",
-    "action": "buyvanilla",
-    "count": 16,
-    "price": 88,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Сырая баранина x16",
     "action": "sellvanilla",
     "count": 16,
     "price": 12,
@@ -731,27 +803,9 @@
   {
     "panel": "butcher_shop",
     "name": "Жареная баранина x8",
-    "action": "buyvanilla",
-    "count": 8,
-    "price": 112,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Жареная баранина x8",
     "action": "sellvanilla",
     "count": 8,
     "price": 18,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Крольчатина x8",
-    "action": "buyvanilla",
-    "count": 8,
-    "price": 80,
     "currency": "gems",
     "icon": null
   },
@@ -767,27 +821,9 @@
   {
     "panel": "butcher_shop",
     "name": "Жареный кролик x8",
-    "action": "buyvanilla",
-    "count": 8,
-    "price": 108,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Жареный кролик x8",
     "action": "sellvanilla",
     "count": 8,
     "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "butcher_shop",
-    "name": "Кожа x8",
-    "action": "buyvanilla",
-    "count": 8,
-    "price": 150,
     "currency": "gems",
     "icon": null
   },
@@ -820,6 +856,141 @@
   },
   {
     "panel": "farmer_shop",
+    "name": "Зелёный цветок",
+    "action": "buy",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Оранжевый цветок",
+    "action": "buy",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Фиолетовый цветок",
+    "action": "buy",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Красный цветок",
+    "action": "buy",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Жёлтый цветок",
+    "action": "buy",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Синий лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Зелёный лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Оранжевый лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Фиолетовый лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Красный лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Жёлтый лепесток",
+    "action": "buy",
+    "count": 1,
+    "price": 10,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Пшеница x16",
+    "action": "buyvanilla",
+    "count": 16,
+    "price": 56,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Морковь x16",
+    "action": "buyvanilla",
+    "count": 16,
+    "price": 56,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Картофель x16",
+    "action": "buyvanilla",
+    "count": 16,
+    "price": 56,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
+    "name": "Свёкла x16",
+    "action": "buyvanilla",
+    "count": 16,
+    "price": 56,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "farmer_shop",
     "name": "Синий цветок",
     "action": "sell",
     "count": 1,
@@ -830,27 +1001,9 @@
   {
     "panel": "farmer_shop",
     "name": "Зелёный цветок",
-    "action": "buy",
-    "count": 1,
-    "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Зелёный цветок",
     "action": "sell",
     "count": 1,
     "price": 2,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Оранжевый цветок",
-    "action": "buy",
-    "count": 1,
-    "price": 16,
     "currency": "gems",
     "icon": null
   },
@@ -866,27 +1019,9 @@
   {
     "panel": "farmer_shop",
     "name": "Фиолетовый цветок",
-    "action": "buy",
-    "count": 1,
-    "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Фиолетовый цветок",
     "action": "sell",
     "count": 1,
     "price": 2,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Красный цветок",
-    "action": "buy",
-    "count": 1,
-    "price": 16,
     "currency": "gems",
     "icon": null
   },
@@ -902,15 +1037,6 @@
   {
     "panel": "farmer_shop",
     "name": "Жёлтый цветок",
-    "action": "buy",
-    "count": 1,
-    "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Жёлтый цветок",
     "action": "sell",
     "count": 1,
     "price": 2,
@@ -920,27 +1046,9 @@
   {
     "panel": "farmer_shop",
     "name": "Синий лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Синий лепесток",
     "action": "sell",
     "count": 1,
     "price": 1,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Зелёный лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
     "currency": "gems",
     "icon": null
   },
@@ -956,27 +1064,9 @@
   {
     "panel": "farmer_shop",
     "name": "Оранжевый лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Оранжевый лепесток",
     "action": "sell",
     "count": 1,
     "price": 1,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Фиолетовый лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
     "currency": "gems",
     "icon": null
   },
@@ -992,27 +1082,9 @@
   {
     "panel": "farmer_shop",
     "name": "Красный лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Красный лепесток",
     "action": "sell",
     "count": 1,
     "price": 1,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Жёлтый лепесток",
-    "action": "buy",
-    "count": 1,
-    "price": 10,
     "currency": "gems",
     "icon": null
   },
@@ -1028,27 +1100,9 @@
   {
     "panel": "farmer_shop",
     "name": "Пшеница x16",
-    "action": "buyvanilla",
-    "count": 16,
-    "price": 56,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Пшеница x16",
     "action": "sellvanilla",
     "count": 16,
     "price": 8,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Морковь x16",
-    "action": "buyvanilla",
-    "count": 16,
-    "price": 56,
     "currency": "gems",
     "icon": null
   },
@@ -1064,27 +1118,9 @@
   {
     "panel": "farmer_shop",
     "name": "Картофель x16",
-    "action": "buyvanilla",
-    "count": 16,
-    "price": 56,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Картофель x16",
     "action": "sellvanilla",
     "count": 16,
     "price": 8,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "farmer_shop",
-    "name": "Свёкла x16",
-    "action": "buyvanilla",
-    "count": 16,
-    "price": 56,
     "currency": "gems",
     "icon": null
   },
@@ -1108,28 +1144,10 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Сырая камбала",
-    "action": "sell",
-    "count": 1,
-    "price": 3,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Сырая кефаль",
     "action": "buy",
     "count": 1,
     "price": 18,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
-    "name": "Сырая кефаль",
-    "action": "sell",
-    "count": 1,
-    "price": 3,
     "currency": "gems",
     "icon": null
   },
@@ -1144,15 +1162,6 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Сырой кальмар",
-    "action": "sell",
-    "count": 1,
-    "price": 3,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Сырой угорь",
     "action": "buy",
     "count": 1,
@@ -1162,28 +1171,10 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Сырой угорь",
-    "action": "sell",
-    "count": 1,
-    "price": 4,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Сырая лакедра",
     "action": "buy",
     "count": 1,
     "price": 24,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
-    "name": "Сырая лакедра",
-    "action": "sell",
-    "count": 1,
-    "price": 4,
     "currency": "gems",
     "icon": null
   },
@@ -1198,28 +1189,10 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Сырой болак",
-    "action": "sell",
-    "count": 1,
-    "price": 3,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Камбала",
     "action": "buy",
     "count": 1,
     "price": 36,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
-    "name": "Камбала",
-    "action": "sell",
-    "count": 1,
-    "price": 6,
     "currency": "gems",
     "icon": null
   },
@@ -1234,15 +1207,6 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Кефаль",
-    "action": "sell",
-    "count": 1,
-    "price": 6,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Кальмар",
     "action": "buy",
     "count": 1,
@@ -1252,15 +1216,6 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Кальмар",
-    "action": "sell",
-    "count": 1,
-    "price": 6,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Угорь",
     "action": "buy",
     "count": 1,
@@ -1270,28 +1225,10 @@
   },
   {
     "panel": "fisherman_shop",
-    "name": "Угорь",
-    "action": "sell",
-    "count": 1,
-    "price": 8,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
     "name": "Лакедра",
     "action": "buy",
     "count": 1,
     "price": 44,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "fisherman_shop",
-    "name": "Лакедра",
-    "action": "sell",
-    "count": 1,
-    "price": 8,
     "currency": "gems",
     "icon": null
   },
@@ -1301,6 +1238,105 @@
     "action": "buy",
     "count": 1,
     "price": 44,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырая камбала",
+    "action": "sell",
+    "count": 1,
+    "price": 3,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырая кефаль",
+    "action": "sell",
+    "count": 1,
+    "price": 3,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырой кальмар",
+    "action": "sell",
+    "count": 1,
+    "price": 3,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырой угорь",
+    "action": "sell",
+    "count": 1,
+    "price": 4,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырая лакедра",
+    "action": "sell",
+    "count": 1,
+    "price": 4,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Сырой болак",
+    "action": "sell",
+    "count": 1,
+    "price": 3,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Камбала",
+    "action": "sell",
+    "count": 1,
+    "price": 6,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Кефаль",
+    "action": "sell",
+    "count": 1,
+    "price": 6,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Кальмар",
+    "action": "sell",
+    "count": 1,
+    "price": 6,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Угорь",
+    "action": "sell",
+    "count": 1,
+    "price": 8,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "fisherman_shop",
+    "name": "Лакедра",
+    "action": "sell",
+    "count": 1,
+    "price": 8,
     "currency": "gems",
     "icon": null
   },
@@ -1324,6 +1360,78 @@
   },
   {
     "panel": "medic_shop",
+    "name": "Аптечка",
+    "action": "buy",
+    "count": 1,
+    "price": 210,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Шприц",
+    "action": "buy",
+    "count": 1,
+    "price": 260,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Малое лечение",
+    "action": "buy",
+    "count": 1,
+    "price": 120,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Среднее лечение",
+    "action": "buy",
+    "count": 1,
+    "price": 220,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Большое лечение",
+    "action": "buy",
+    "count": 1,
+    "price": 380,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Реген и поглощение",
+    "action": "buy",
+    "count": 1,
+    "price": 460,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Сопротивление и огнестойкость",
+    "action": "buy",
+    "count": 1,
+    "price": 520,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
+    "name": "Свиток очищения",
+    "action": "buy",
+    "count": 1,
+    "price": 360,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "medic_shop",
     "name": "Бинт",
     "action": "sell",
     "count": 1,
@@ -1334,27 +1442,9 @@
   {
     "panel": "medic_shop",
     "name": "Аптечка",
-    "action": "buy",
-    "count": 1,
-    "price": 210,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Аптечка",
     "action": "sell",
     "count": 1,
     "price": 28,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Шприц",
-    "action": "buy",
-    "count": 1,
-    "price": 260,
     "currency": "gems",
     "icon": null
   },
@@ -1370,27 +1460,9 @@
   {
     "panel": "medic_shop",
     "name": "Малое лечение",
-    "action": "buy",
-    "count": 1,
-    "price": 120,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Малое лечение",
     "action": "sell",
     "count": 1,
     "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Среднее лечение",
-    "action": "buy",
-    "count": 1,
-    "price": 220,
     "currency": "gems",
     "icon": null
   },
@@ -1406,27 +1478,9 @@
   {
     "panel": "medic_shop",
     "name": "Большое лечение",
-    "action": "buy",
-    "count": 1,
-    "price": 380,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Большое лечение",
     "action": "sell",
     "count": 1,
     "price": 55,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Реген и поглощение",
-    "action": "buy",
-    "count": 1,
-    "price": 460,
     "currency": "gems",
     "icon": null
   },
@@ -1442,27 +1496,9 @@
   {
     "panel": "medic_shop",
     "name": "Сопротивление и огнестойкость",
-    "action": "buy",
-    "count": 1,
-    "price": 520,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Сопротивление и огнестойкость",
     "action": "sell",
     "count": 1,
     "price": 70,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "medic_shop",
-    "name": "Свиток очищения",
-    "action": "buy",
-    "count": 1,
-    "price": 360,
     "currency": "gems",
     "icon": null
   },
@@ -1486,6 +1522,51 @@
   },
   {
     "panel": "paladin_shop",
+    "name": "Аптечка",
+    "action": "buy",
+    "count": 1,
+    "price": 210,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "paladin_shop",
+    "name": "Шприц",
+    "action": "buy",
+    "count": 1,
+    "price": 260,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "paladin_shop",
+    "name": "Малое лечебное",
+    "action": "buy",
+    "count": 1,
+    "price": 120,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "paladin_shop",
+    "name": "Среднее лечебное",
+    "action": "buy",
+    "count": 1,
+    "price": 220,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "paladin_shop",
+    "name": "Большое лечебное",
+    "action": "buy",
+    "count": 1,
+    "price": 380,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "paladin_shop",
     "name": "Бинт",
     "action": "sell",
     "count": 1,
@@ -1496,27 +1577,9 @@
   {
     "panel": "paladin_shop",
     "name": "Аптечка",
-    "action": "buy",
-    "count": 1,
-    "price": 210,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "paladin_shop",
-    "name": "Аптечка",
     "action": "sell",
     "count": 1,
     "price": 28,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "paladin_shop",
-    "name": "Шприц",
-    "action": "buy",
-    "count": 1,
-    "price": 260,
     "currency": "gems",
     "icon": null
   },
@@ -1532,15 +1595,6 @@
   {
     "panel": "paladin_shop",
     "name": "Малое лечебное",
-    "action": "buy",
-    "count": 1,
-    "price": 120,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "paladin_shop",
-    "name": "Малое лечебное",
     "action": "sell",
     "count": 1,
     "price": 16,
@@ -1550,27 +1604,9 @@
   {
     "panel": "paladin_shop",
     "name": "Среднее лечебное",
-    "action": "buy",
-    "count": 1,
-    "price": 220,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "paladin_shop",
-    "name": "Среднее лечебное",
     "action": "sell",
     "count": 1,
     "price": 30,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "paladin_shop",
-    "name": "Большое лечебное",
-    "action": "buy",
-    "count": 1,
-    "price": 380,
     "currency": "gems",
     "icon": null
   },
@@ -1603,28 +1639,10 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Малое лечебное",
-    "action": "sell",
-    "count": 1,
-    "price": 16,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
     "name": "Среднее лечебное",
     "action": "buy",
     "count": 1,
     "price": 220,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
-    "name": "Среднее лечебное",
-    "action": "sell",
-    "count": 1,
-    "price": 30,
     "currency": "gems",
     "icon": null
   },
@@ -1639,28 +1657,10 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Большое лечебное",
-    "action": "sell",
-    "count": 1,
-    "price": 55,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
     "name": "Зелье ускорения",
     "action": "buy",
     "count": 1,
     "price": 420,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
-    "name": "Зелье ускорения",
-    "action": "sell",
-    "count": 1,
-    "price": 55,
     "currency": "gems",
     "icon": null
   },
@@ -1675,28 +1675,10 @@
   },
   {
     "panel": "tinkerer_shop",
-    "name": "Зелье восстановления",
-    "action": "sell",
-    "count": 1,
-    "price": 65,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
     "name": "Зелье стойкости",
     "action": "buy",
     "count": 1,
     "price": 520,
-    "currency": "gems",
-    "icon": null
-  },
-  {
-    "panel": "tinkerer_shop",
-    "name": "Зелье стойкости",
-    "action": "sell",
-    "count": 1,
-    "price": 70,
     "currency": "gems",
     "icon": null
   },
@@ -1816,5 +1798,59 @@
     "price": 1600,
     "currency": "gems",
     "icon": "thunder_staff"
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Малое лечебное",
+    "action": "sell",
+    "count": 1,
+    "price": 16,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Среднее лечебное",
+    "action": "sell",
+    "count": 1,
+    "price": 30,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Большое лечебное",
+    "action": "sell",
+    "count": 1,
+    "price": 55,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Зелье ускорения",
+    "action": "sell",
+    "count": 1,
+    "price": 55,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Зелье восстановления",
+    "action": "sell",
+    "count": 1,
+    "price": 65,
+    "currency": "gems",
+    "icon": null
+  },
+  {
+    "panel": "tinkerer_shop",
+    "name": "Зелье стойкости",
+    "action": "sell",
+    "count": 1,
+    "price": 70,
+    "currency": "gems",
+    "icon": null
   }
 ]
